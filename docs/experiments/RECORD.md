@@ -56,9 +56,11 @@ copies of the run outputs. Update this file whenever a result changes.
   (is/are, was/were, has/have, does/do); a/an 25; repetition 25 (short
   function word doubled); homophone 26 (its/it's, than->then,
   their->there).
-- Known issue: some agreement swaps stay correct English (collective
-  nouns). Owner check pending (`injection_check.csv`, 55 items); invalid
-  items are to be removed from recall.
+- Validity of agreement swaps (L2a): owner labelled all 55; after
+  discussion with Claude (not blind), 1 is still correct English ("a
+  population of players are"), 54 are errors. The invalid item is listed
+  in `bench/corpus/injection-invalid.json` and left out of recall: 277
+  gold errors. Other operators produce errors by construction.
 - Bias: errors are placed only where flagcheck's own scanner sees prose.
 
 ## 4. Invented markup (E6a)
@@ -118,8 +120,9 @@ copies of the run outputs. Update this file whenever a result changes.
 
 ## 8. Threats to validity (so far)
 
-- Injected errors are synthetic and mostly easy; some agreement
-  injections may be valid English (check pending).
+- Injected errors are synthetic and mostly easy; 1 of 55 agreement
+  injections was valid English (excluded); the validity check was settled
+  by discussion, not two blind labellers.
 - 10 papers, one domain (cs), LaTeX only.
 - Precision labels are from LLM labellers judging an LLM tool; owner
   labels pending. n = 30 per tool gives wide intervals.
@@ -158,7 +161,8 @@ settings, token usage and cost.
 
 ## 10. Pending
 
-- Owner labels: `labels-owner.csv` (flags) and `injection-owner.csv`
-  (injection validity), via `bench/label_server.py r1` (localhost:7385).
-- Then: precision with the owner as primary labeller; owner vs Claude
-  agreement; recall with invalid injections removed.
+- Owner flag labels: `labels-owner.csv`, via `bench/label_server.py r1`
+  (localhost:7385). Then precision with the owner as primary labeller and
+  owner vs Claude agreement (L2b).
+- Optional: blind second labeller for the 55 injections.
+- Recompute V1/V2 voting tables with the exclusion (changes <= 0.003).

@@ -88,10 +88,22 @@ def main() -> None:
     papers = [{**p, "file": f} for p, f in zip(manifest["papers"], files)]
     words = sum(p["prose_words"] for p in papers)
     tools = sorted(d.name for d in run.iterdir() if (d / "clean").is_dir() or (d / "injected").is_dir())
-    gold = {p["file"]: load(inj_dir / (p["file"] + ".gold.jsonl")) for p in papers}
+    # Injections judged still-correct English are left out of recall
+    # (corpus/injection-invalid.json; same gold order in every corpus copy).
+    inv_path = ROOT / "corpus" / "injection-invalid.json"
+    invalid = {(i["paper"], i["gold_index"]) for i in json.loads(inv_path.read_text())["items"]} if inv_path.exists() else set()
+    gold = {
+        p["file"]: [
+            g
+            for k, g in enumerate(load(inj_dir / (p["file"] + ".gold.jsonl")))
+            if (p["file"].rsplit(".", 1)[0], k) not in invalid
+        ]
+        for p in papers
+    }
     n_gold = sum(len(g) for g in gold.values())
 
-    scores: dict = {"run": run.name, "papers": len(papers), "prose_words": words, "injected": n_gold, "tools": {}}
+    scores: dict = {"run": run.name, "papers": len(papers), "prose_words": words, "injected": n_gold,
+                    "excluded_invalid": len(invalid), "tools": {}}
     for tool in tools:
         t: dict = {}
         for filt in ("raw", "masked"):

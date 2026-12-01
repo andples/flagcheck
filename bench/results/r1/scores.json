@@ -2,13 +2,14 @@
  "run": "r1",
  "papers": 10,
  "prose_words": 68201,
- "injected": 278,
+ "injected": 277,
+ "excluded_invalid": 1,
  "tools": {
   "fc-b1-r1": {
    "raw": {
-    "recall": 0.932,
+    "recall": 0.935,
     "recall_by_type": {
-     "agreement": "48/55",
+     "agreement": "48/54",
      "article": "20/25",
      "homophone": "22/26",
      "repetition": "25/25",
@@ -21,9 +22,9 @@
     "injected_other_flags": 439
    },
    "masked": {
-    "recall": 0.932,
+    "recall": 0.935,
     "recall_by_type": {
-     "agreement": "48/55",
+     "agreement": "48/54",
      "article": "20/25",
      "homophone": "22/26",
      "repetition": "25/25",
@@ -38,9 +39,9 @@
   },
   "fc-b4-nomask-r1": {
    "raw": {
-    "recall": 0.842,
+    "recall": 0.841,
     "recall_by_type": {
-     "agreement": "39/55",
+     "agreement": "38/54",
      "article": "17/25",
      "homophone": "21/26",
      "repetition": "22/25",
@@ -50,12 +51,12 @@
     },
     "clean_flags": 447,
     "clean_flags_per_1k_words": 6.55,
-    "injected_other_flags": 307
+    "injected_other_flags": 308
    },
    "masked": {
-    "recall": 0.842,
+    "recall": 0.841,
     "recall_by_type": {
-     "agreement": "39/55",
+     "agreement": "38/54",
      "article": "17/25",
      "homophone": "21/26",
      "repetition": "22/25",
@@ -65,14 +66,14 @@
     },
     "clean_flags": 416,
     "clean_flags_per_1k_words": 6.1,
-    "injected_other_flags": 263
+    "injected_other_flags": 264
    }
   },
   "fc-b4-r1": {
    "raw": {
-    "recall": 0.885,
+    "recall": 0.888,
     "recall_by_type": {
-     "agreement": "45/55",
+     "agreement": "45/54",
      "article": "18/25",
      "homophone": "20/26",
      "repetition": "23/25",
@@ -85,9 +86,9 @@
     "injected_other_flags": 288
    },
    "masked": {
-    "recall": 0.885,
+    "recall": 0.888,
     "recall_by_type": {
-     "agreement": "45/55",
+     "agreement": "45/54",
      "article": "18/25",
      "homophone": "20/26",
      "repetition": "23/25",
@@ -104,7 +105,7 @@
    "raw": {
     "recall": 0.874,
     "recall_by_type": {
-     "agreement": "46/55",
+     "agreement": "45/54",
      "article": "16/25",
      "homophone": "22/26",
      "repetition": "22/25",
@@ -114,12 +115,12 @@
     },
     "clean_flags": 448,
     "clean_flags_per_1k_words": 6.57,
-    "injected_other_flags": 308
+    "injected_other_flags": 309
    },
    "masked": {
     "recall": 0.874,
     "recall_by_type": {
-     "agreement": "46/55",
+     "agreement": "45/54",
      "article": "16/25",
      "homophone": "22/26",
      "repetition": "22/25",
@@ -129,14 +130,14 @@
     },
     "clean_flags": 448,
     "clean_flags_per_1k_words": 6.57,
-    "injected_other_flags": 308
+    "injected_other_flags": 309
    }
   },
   "fc-b4-r3": {
    "raw": {
-    "recall": 0.856,
+    "recall": 0.859,
     "recall_by_type": {
-     "agreement": "42/55",
+     "agreement": "42/54",
      "article": "20/25",
      "homophone": "20/26",
      "repetition": "20/25",
@@ -149,9 +150,9 @@
     "injected_other_flags": 303
    },
    "masked": {
-    "recall": 0.856,
+    "recall": 0.859,
     "recall_by_type": {
-     "agreement": "42/55",
+     "agreement": "42/54",
      "article": "20/25",
      "homophone": "20/26",
      "repetition": "20/25",
@@ -166,9 +167,9 @@
   },
   "fc-b8-r1": {
    "raw": {
-    "recall": 0.799,
+    "recall": 0.801,
     "recall_by_type": {
-     "agreement": "40/55",
+     "agreement": "40/54",
      "article": "13/25",
      "homophone": "17/26",
      "repetition": "19/25",
@@ -181,9 +182,9 @@
     "injected_other_flags": 190
    },
    "masked": {
-    "recall": 0.799,
+    "recall": 0.801,
     "recall_by_type": {
-     "agreement": "40/55",
+     "agreement": "40/54",
      "article": "13/25",
      "homophone": "17/26",
      "repetition": "19/25",
@@ -198,9 +199,9 @@
   },
   "flagcheck-r1": {
    "raw": {
-    "recall": 0.716,
+    "recall": 0.718,
     "recall_by_type": {
-     "agreement": "30/55",
+     "agreement": "30/54",
      "article": "13/25",
      "homophone": "18/26",
      "repetition": "19/25",
@@ -213,9 +214,9 @@
     "injected_other_flags": 120
    },
    "masked": {
-    "recall": 0.716,
+    "recall": 0.718,
     "recall_by_type": {
-     "agreement": "30/55",
+     "agreement": "30/54",
      "article": "13/25",
      "homophone": "18/26",
      "repetition": "19/25",
@@ -230,9 +231,9 @@
   },
   "flagcheck-r2": {
    "raw": {
-    "recall": 0.784,
+    "recall": 0.787,
     "recall_by_type": {
-     "agreement": "36/55",
+     "agreement": "36/54",
      "article": "16/25",
      "homophone": "20/26",
      "repetition": "18/25",
@@ -245,9 +246,9 @@
     "injected_other_flags": 165
    },
    "masked": {
-    "recall": 0.784,
+    "recall": 0.787,
     "recall_by_type": {
-     "agreement": "36/55",
+     "agreement": "36/54",
      "article": "16/25",
      "homophone": "20/26",
      "repetition": "18/25",
@@ -262,9 +263,9 @@
   },
   "flagcheck-r3": {
    "raw": {
-    "recall": 0.748,
+    "recall": 0.751,
     "recall_by_type": {
-     "agreement": "29/55",
+     "agreement": "29/54",
      "article": "17/25",
      "homophone": "22/26",
      "repetition": "15/25",
@@ -277,9 +278,9 @@
     "injected_other_flags": 115
    },
    "masked": {
-    "recall": 0.748,
+    "recall": 0.751,
     "recall_by_type": {
-     "agreement": "29/55",
+     "agreement": "29/54",
      "article": "17/25",
      "homophone": "22/26",
      "repetition": "15/25",
@@ -294,9 +295,9 @@
   },
   "harper-tuned": {
    "raw": {
-    "recall": 0.421,
+    "recall": 0.422,
     "recall_by_type": {
-     "agreement": "8/55",
+     "agreement": "8/54",
      "article": "16/25",
      "homophone": "7/26",
      "repetition": "10/25",
@@ -309,9 +310,9 @@
     "injected_other_flags": 1474
    },
    "masked": {
-    "recall": 0.421,
+    "recall": 0.422,
     "recall_by_type": {
-     "agreement": "8/55",
+     "agreement": "8/54",
      "article": "16/25",
      "homophone": "7/26",
      "repetition": "10/25",
@@ -326,9 +327,9 @@
   },
   "harper-us": {
    "raw": {
-    "recall": 0.421,
+    "recall": 0.422,
     "recall_by_type": {
-     "agreement": "8/55",
+     "agreement": "8/54",
      "article": "16/25",
      "homophone": "7/26",
      "repetition": "10/25",
@@ -341,9 +342,9 @@
     "injected_other_flags": 2736
    },
    "masked": {
-    "recall": 0.421,
+    "recall": 0.422,
     "recall_by_type": {
-     "agreement": "8/55",
+     "agreement": "8/54",
      "article": "16/25",
      "homophone": "7/26",
      "repetition": "10/25",
@@ -358,9 +359,9 @@
   },
   "ltex-default": {
    "raw": {
-    "recall": 0.755,
+    "recall": 0.758,
     "recall_by_type": {
-     "agreement": "12/55",
+     "agreement": "12/54",
      "article": "25/25",
      "homophone": "16/26",
      "repetition": "22/25",
@@ -373,9 +374,9 @@
     "injected_other_flags": 1738
    },
    "masked": {
-    "recall": 0.755,
+    "recall": 0.758,
     "recall_by_type": {
-     "agreement": "12/55",
+     "agreement": "12/54",
      "article": "25/25",
      "homophone": "16/26",
      "repetition": "22/25",
@@ -390,9 +391,9 @@
   },
   "ltex-tuned": {
    "raw": {
-    "recall": 0.755,
+    "recall": 0.758,
     "recall_by_type": {
-     "agreement": "12/55",
+     "agreement": "12/54",
      "article": "25/25",
      "homophone": "16/26",
      "repetition": "22/25",
@@ -405,9 +406,9 @@
     "injected_other_flags": 818
    },
    "masked": {
-    "recall": 0.755,
+    "recall": 0.758,
     "recall_by_type": {
-     "agreement": "12/55",
+     "agreement": "12/54",
      "article": "25/25",
      "homophone": "16/26",
      "repetition": "22/25",
@@ -423,15 +424,15 @@
  },
  "variance": {
   "fc-b4": {
-   "recall_mean": 0.872,
-   "recall_min": 0.856,
-   "recall_max": 0.885,
+   "recall_mean": 0.874,
+   "recall_min": 0.859,
+   "recall_max": 0.888,
    "clean_jaccard_mean": 0.158
   },
   "flagcheck": {
-   "recall_mean": 0.749,
-   "recall_min": 0.716,
-   "recall_max": 0.784,
+   "recall_mean": 0.752,
+   "recall_min": 0.718,
+   "recall_max": 0.787,
    "clean_jaccard_mean": 0.105
   }
  }

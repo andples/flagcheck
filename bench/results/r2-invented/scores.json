@@ -2,13 +2,14 @@
  "run": "r2-invented",
  "papers": 10,
  "prose_words": 68201,
- "injected": 278,
+ "injected": 277,
+ "excluded_invalid": 1,
  "tools": {
   "fc-b4-r1": {
    "raw": {
-    "recall": 0.784,
+    "recall": 0.787,
     "recall_by_type": {
-     "agreement": "36/55",
+     "agreement": "36/54",
      "article": "14/25",
      "homophone": "22/26",
      "repetition": "20/25",
@@ -21,9 +22,9 @@
     "injected_other_flags": 363
    },
    "masked": {
-    "recall": 0.784,
+    "recall": 0.787,
     "recall_by_type": {
-     "agreement": "36/55",
+     "agreement": "36/54",
      "article": "14/25",
      "homophone": "22/26",
      "repetition": "20/25",
@@ -38,9 +39,9 @@
   },
   "harper-tuned": {
    "raw": {
-    "recall": 0.827,
+    "recall": 0.83,
     "recall_by_type": {
-     "agreement": "16/55",
+     "agreement": "16/54",
      "article": "24/25",
      "homophone": "19/26",
      "repetition": "24/25",
@@ -53,9 +54,9 @@
     "injected_other_flags": 4268
    },
    "masked": {
-    "recall": 0.827,
+    "recall": 0.83,
     "recall_by_type": {
-     "agreement": "16/55",
+     "agreement": "16/54",
      "article": "24/25",
      "homophone": "19/26",
      "repetition": "24/25",
@@ -70,9 +71,9 @@
   },
   "harper-us": {
    "raw": {
-    "recall": 0.827,
+    "recall": 0.83,
     "recall_by_type": {
-     "agreement": "16/55",
+     "agreement": "16/54",
      "article": "24/25",
      "homophone": "19/26",
      "repetition": "24/25",
@@ -85,9 +86,9 @@
     "injected_other_flags": 11650
    },
    "masked": {
-    "recall": 0.827,
+    "recall": 0.83,
     "recall_by_type": {
-     "agreement": "16/55",
+     "agreement": "16/54",
      "article": "24/25",
      "homophone": "19/26",
      "repetition": "24/25",
@@ -102,9 +103,9 @@
   },
   "ltex-default": {
    "raw": {
-    "recall": 0.788,
+    "recall": 0.791,
     "recall_by_type": {
-     "agreement": "10/55",
+     "agreement": "10/54",
      "article": "24/25",
      "homophone": "15/26",
      "repetition": "24/25",
@@ -117,9 +118,9 @@
     "injected_other_flags": 12154
    },
    "masked": {
-    "recall": 0.788,
+    "recall": 0.791,
     "recall_by_type": {
-     "agreement": "10/55",
+     "agreement": "10/54",
      "article": "24/25",
      "homophone": "15/26",
      "repetition": "24/25",
@@ -134,9 +135,9 @@
   },
   "ltex-tuned": {
    "raw": {
-    "recall": 0.788,
+    "recall": 0.791,
     "recall_by_type": {
-     "agreement": "10/55",
+     "agreement": "10/54",
      "article": "24/25",
      "homophone": "15/26",
      "repetition": "24/25",
@@ -149,9 +150,9 @@
     "injected_other_flags": 2852
    },
    "masked": {
-    "recall": 0.788,
+    "recall": 0.791,
     "recall_by_type": {
-     "agreement": "10/55",
+     "agreement": "10/54",
      "article": "24/25",
      "homophone": "15/26",
      "repetition": "24/25",

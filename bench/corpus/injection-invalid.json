@@ -1,0 +1,11 @@
+{
+ "source": "runs/r1/injection-final.csv",
+ "items": [
+  {
+   "paper": "2609.39426",
+   "gold_index": 26,
+   "reason": "still correct English (owner + Claude, 2026-12-02)",
+   "text": "is -> are"
+  }
+ ]
+}

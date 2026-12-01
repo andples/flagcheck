@@ -474,3 +474,30 @@ pilots that shaped the tool, not as results.
 - Result summaries committed to `bench/results/` (8f54bb2).
 - `docs/experiments/RECORD.md` added: the paper-oriented record (methods,
   metrics, results index, threats, reproduction).
+
+## L2a - Injection validity check (2026-12-02, owner, then discussion)
+
+- Owner labelled all 55 agreement injections on the labelling page
+  (`injection-owner.csv`): 46 still an error, 9 correct English.
+- Owner then asked Claude whether it agreed (the injection task is
+  separate from the blind flags comparison, so this does not affect L1/L2).
+  Claude's view: 8 of the 9 are still errors, all of the same kind,
+  agreement attraction ("the average number of judge calls per case are
+  lower", "a substantial fraction of the variance are distributed",
+  "values X and Y ... has the same distribution", checked in full
+  context). One is acceptable English: "if a population of players are
+  sufficiently prosocial" (notional agreement with a collective noun).
+  Owner accepted this: final 54 errors, 1 invalid
+  (`injection-final.csv`, which keeps the owner's original label per
+  item).
+- Not a blind two-labeller adjudication: the final labels come from
+  discussion. A blind second labeller on the 55 items was offered and not
+  yet run.
+- `bench/corpus/injection-invalid.json` lists the invalid item;
+  `score.py` now leaves it out of recall for every corpus copy. Effect:
+  277 gold errors; recall changes by at most 0.003 (b4 0.885 -> 0.888,
+  LTeX+ tuned 0.755 -> 0.758); agreement denominators 54. Voting numbers
+  in V1/V2 were computed before the exclusion (shift of the same size).
+- Invalid rate of the agreement operator: 1/55 (about 2 %); other
+  operators not checked (a/an, doubling, non-words, than/then, its/it's,
+  their/there are errors by construction).
