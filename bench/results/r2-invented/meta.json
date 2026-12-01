@@ -1,0 +1,293 @@
+{
+ "corpus": "invented",
+ "run": "r2-invented",
+ "started": "2026-11-18T18:41:33",
+ "commit": "486fdc0",
+ "papers": [
+  "2608.17029.glyph",
+  "2609.39300.glyph",
+  "2609.38411.glyph",
+  "2609.39058.glyph",
+  "2609.38119.glyph",
+  "2609.28478.glyph",
+  "2609.39442.glyph",
+  "2609.37054.glyph",
+  "2609.39222.glyph",
+  "2609.39426.glyph"
+ ],
+ "injection_version": 2,
+ "harper": {
+  "version": "harper-cli 3.2.0",
+  "papers": {
+   "2608.17029.glyph": {
+    "dialect": "us",
+    "dictionary_words": 71,
+    "lint_counts": {
+     "us": 599,
+     "british": 612
+    }
+   },
+   "2609.39300.glyph": {
+    "dialect": "us",
+    "dictionary_words": 87,
+    "lint_counts": {
+     "us": 794,
+     "british": 847
+    }
+   },
+   "2609.38411.glyph": {
+    "dialect": "us",
+    "dictionary_words": 110,
+    "lint_counts": {
+     "us": 1099,
+     "british": 1113
+    }
+   },
+   "2609.39058.glyph": {
+    "dialect": "us",
+    "dictionary_words": 104,
+    "lint_counts": {
+     "us": 1390,
+     "british": 1399
+    }
+   },
+   "2609.38119.glyph": {
+    "dialect": "us",
+    "dictionary_words": 93,
+    "lint_counts": {
+     "us": 874,
+     "british": 879
+    }
+   },
+   "2609.28478.glyph": {
+    "dialect": "us",
+    "dictionary_words": 40,
+    "lint_counts": {
+     "us": 663,
+     "british": 677
+    }
+   },
+   "2609.39442.glyph": {
+    "dialect": "british",
+    "dictionary_words": 84,
+    "lint_counts": {
+     "us": 967,
+     "british": 772
+    }
+   },
+   "2609.37054.glyph": {
+    "dialect": "us",
+    "dictionary_words": 120,
+    "lint_counts": {
+     "us": 2317,
+     "british": 2334
+    }
+   },
+   "2609.39222.glyph": {
+    "dialect": "us",
+    "dictionary_words": 118,
+    "lint_counts": {
+     "us": 1321,
+     "british": 1326
+    }
+   },
+   "2609.39426.glyph": {
+    "dialect": "british",
+    "dictionary_words": 117,
+    "lint_counts": {
+     "us": 1682,
+     "british": 1614
+    }
+   }
+  }
+ },
+ "finished": "2026-11-18T19:00:37",
+ "ltex": {
+  "version": "ltex-ls-plus 18.7.0",
+  "papers": {
+   "2608.17029.glyph": {
+    "language": "en-US",
+    "dictionary_words": 78,
+    "counts": {
+     "en-US": 598,
+     "en-GB": 614
+    }
+   },
+   "2609.39300.glyph": {
+    "language": "en-US",
+    "dictionary_words": 68,
+    "counts": {
+     "en-US": 725,
+     "en-GB": 747
+    }
+   },
+   "2609.38411.glyph": {
+    "language": "en-US",
+    "dictionary_words": 126,
+    "counts": {
+     "en-US": 1150,
+     "en-GB": 1184
+    }
+   },
+   "2609.39058.glyph": {
+    "language": "en-US",
+    "dictionary_words": 129,
+    "counts": {
+     "en-US": 1803,
+     "en-GB": 1841
+    }
+   },
+   "2609.38119.glyph": {
+    "language": "en-US",
+    "dictionary_words": 162,
+    "counts": {
+     "en-US": 1315,
+     "en-GB": 1322
+    }
+   },
+   "2609.28478.glyph": {
+    "language": "en-US",
+    "dictionary_words": 51,
+    "counts": {
+     "en-US": 822,
+     "en-GB": 838
+    }
+   },
+   "2609.39442.glyph": {
+    "language": "en-GB",
+    "dictionary_words": 66,
+    "counts": {
+     "en-US": 725,
+     "en-GB": 645
+    }
+   },
+   "2609.37054.glyph": {
+    "language": "en-US",
+    "dictionary_words": 113,
+    "counts": {
+     "en-US": 2301,
+     "en-GB": 2324
+    }
+   },
+   "2609.39222.glyph": {
+    "language": "en-US",
+    "dictionary_words": 102,
+    "counts": {
+     "en-US": 939,
+     "en-GB": 954
+    }
+   },
+   "2609.39426.glyph": {
+    "language": "en-GB",
+    "dictionary_words": 120,
+    "counts": {
+     "en-US": 1777,
+     "en-GB": 1728
+    }
+   }
+  }
+ },
+ "flagcheck_runs": {
+  "fc-b4": {
+   "version": "flagcheck 0.1.0",
+   "commit": "486fdc0",
+   "settings": "{\"batch\":4}",
+   "format": "from file extension",
+   "repeats": 1,
+   "variants": "clean,injected",
+   "jobs": {
+    "fc-b4-r1/injected/2609.39300.glyph": {
+     "seconds": 11.7,
+     "flags": 34
+    },
+    "fc-b4-r1/injected/2608.17029.glyph": {
+     "seconds": 13.4,
+     "flags": 38
+    },
+    "fc-b4-r1/clean/2608.17029.glyph": {
+     "seconds": 13.5,
+     "flags": 61
+    },
+    "fc-b4-r1/clean/2609.39300.glyph": {
+     "seconds": 16.6,
+     "flags": 48
+    },
+    "fc-b4-r1/injected/2609.39058.glyph": {
+     "seconds": 15.8,
+     "flags": 68
+    },
+    "fc-b4-r1/clean/2609.38411.glyph": {
+     "seconds": 21.6,
+     "flags": 62
+    },
+    "fc-b4-r1/clean/2609.39058.glyph": {
+     "seconds": 20.3,
+     "flags": 58
+    },
+    "fc-b4-r1/injected/2609.38411.glyph": {
+     "seconds": 21.2,
+     "flags": 67
+    },
+    "fc-b4-r1/clean/2609.28478.glyph": {
+     "seconds": 14.0,
+     "flags": 38
+    },
+    "fc-b4-r1/clean/2609.38119.glyph": {
+     "seconds": 15.8,
+     "flags": 27
+    },
+    "fc-b4-r1/injected/2609.38119.glyph": {
+     "seconds": 14.9,
+     "flags": 43
+    },
+    "fc-b4-r1/injected/2609.28478.glyph": {
+     "seconds": 15.3,
+     "flags": 61
+    },
+    "fc-b4-r1/clean/2609.39442.glyph": {
+     "seconds": 20.9,
+     "flags": 44
+    },
+    "fc-b4-r1/injected/2609.39442.glyph": {
+     "seconds": 20.6,
+     "flags": 77
+    },
+    "fc-b4-r1/clean/2609.37054.glyph": {
+     "seconds": 28.6,
+     "flags": 64
+    },
+    "fc-b4-r1/injected/2609.37054.glyph": {
+     "seconds": 30.6,
+     "flags": 69
+    },
+    "fc-b4-r1/injected/2609.39222.glyph": {
+     "seconds": 18.6,
+     "flags": 33
+    },
+    "fc-b4-r1/clean/2609.39222.glyph": {
+     "seconds": 23.0,
+     "flags": 44
+    },
+    "fc-b4-r1/clean/2609.39426.glyph": {
+     "seconds": 23.5,
+     "flags": 71
+    },
+    "fc-b4-r1/injected/2609.39426.glyph": {
+     "seconds": 25.8,
+     "flags": 98
+    }
+   },
+   "usage": {
+    "requests": 680,
+    "tokens": {
+     "input": 725524,
+     "output": 120843,
+     "cache_read": 24702118,
+     "cache_write_5m": 688886,
+     "thinking": 0
+    },
+    "usd": 0.4661
+   }
+  }
+ }
+}

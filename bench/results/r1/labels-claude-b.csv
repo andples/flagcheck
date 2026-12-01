@@ -1,0 +1,80 @@
+id,label,note
+0012,F,
+0013,F,acronym
+0016,O,British spelling
+0017,F,
+0018,F,
+0020,F,"""A No or NA answer"" reads fine"
+0021,M,orcid option
+0023,F,
+0024,F,label name
+0025,M,table whitespace
+0027,O,British spelling
+0030,F,
+0031,O,wordy
+0032,F,name
+0035,O,dangling construction
+0037,F,
+0038,F,
+0047,F,
+0049,G,missing space after comma
+0053,M,orcid option
+0057,O,no Oxford comma
+0058,F,name
+0062,F,
+0063,F,
+0064,G,"""evidence are"" agreement / garbled clause"
+0075,F,
+0077,O,"heading: ""for"" better"
+0078,F,name
+0079,O,redundant pronoun
+0081,F,initial
+0093,F,acronym
+0096,M,LaTeX quote marks
+0102,M,URL
+0108,F,
+0109,F,verb use correct
+0110,G,These family -> This family
+0112,F,
+0117,M,table/macro
+0120,F,
+0128,F,
+0137,F,
+0139,O,tense shift
+0141,F,
+0142,F,
+0143,F,
+0144,M,table header
+0145,F,
+0147,M,quote markup
+0148,F,space before math
+0149,O,punctuation before list
+0150,F,acronym
+0159,F,
+0161,F,
+0162,F,
+0164,M,table whitespace
+0166,F,
+0175,M,table whitespace
+0179,F,plural subject
+0183,F,
+0188,M,table whitespace
+0199,F,
+0203,F,
+0209,F,
+0212,F,name
+0218,F,name
+0219,F,
+0220,G,"""A. F"" missing period"
+0223,F,
+0236,O,British spelling
+0237,F,
+0238,F,
+0239,F,
+0243,F,
+0245,F,
+0247,F,
+0253,F,
+0257,F,
+0260,F,
+0262,F,table entry name

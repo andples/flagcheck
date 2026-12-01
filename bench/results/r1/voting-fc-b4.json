@@ -1,0 +1,58 @@
+{
+ "1": {
+  "recall": 0.924,
+  "clean_per_1k": 15.34,
+  "kept": {
+   "F": 26,
+   "M": 1,
+   "O": 2,
+   "G": 1
+  },
+  "by_type": {
+   "agreement": "48/55",
+   "article": "19/25",
+   "homophone": "23/26",
+   "repetition": "24/25",
+   "spell-double": "29/30",
+   "spell-drop": "56/58",
+   "spell-swap": "58/59"
+  }
+ },
+ "2": {
+  "recall": 0.881,
+  "clean_per_1k": 3.65,
+  "kept": {
+   "F": 10,
+   "M": 1,
+   "O": 1,
+   "G": 1
+  },
+  "by_type": {
+   "agreement": "45/55",
+   "article": "18/25",
+   "homophone": "21/26",
+   "repetition": "22/25",
+   "spell-double": "29/30",
+   "spell-drop": "53/58",
+   "spell-swap": "57/59"
+  }
+ },
+ "3": {
+  "recall": 0.791,
+  "clean_per_1k": 0.98,
+  "kept": {
+   "O": 1,
+   "F": 1,
+   "G": 1
+  },
+  "by_type": {
+   "agreement": "41/55",
+   "article": "13/25",
+   "homophone": "16/26",
+   "repetition": "19/25",
+   "spell-double": "28/30",
+   "spell-drop": "49/58",
+   "spell-swap": "54/59"
+  }
+ }
+}

@@ -1,0 +1,266 @@
+id,label,note
+0001,M,table cell
+0002,O,""" as closing quote"
+0003,F,name
+0004,F,
+0005,F,
+0006,F,
+0007,M,table whitespace
+0008,O,compound subject agreement
+0009,F,
+0010,O,dangling participle?
+0011,F,
+0012,F,
+0013,F,acronym
+0014,F,
+0015,M,double space
+0016,O,British spelling
+0017,F,
+0018,M,macro
+0019,F,
+0020,F,
+0021,M,
+0022,F,
+0023,F,
+0024,F,
+0025,M,table whitespace
+0026,F,
+0027,O,British spelling
+0028,F,
+0029,F,
+0030,F,
+0031,O,wordy
+0032,F,name
+0033,F,
+0034,F,
+0035,O,dangling
+0036,F,
+0037,F,
+0038,F,
+0039,G,absence ... foreclose
+0040,F,
+0041,F,grant code
+0042,O,jargon
+0043,F,
+0044,F,
+0045,F,
+0046,F,name
+0047,F,
+0048,M,whole table
+0049,G,missing space after comma
+0050,F,
+0051,F,
+0052,F,
+0053,M,
+0054,F,
+0055,M,whitespace
+0056,F,
+0057,F,
+0058,F,name
+0059,O,long sentence
+0060,M,table header
+0061,F,
+0062,F,
+0063,F,
+0064,O,garden path
+0065,F,
+0066,M,table whitespace
+0067,F,
+0068,O,British spelling
+0069,F,
+0070,F,
+0071,F,
+0072,M,
+0073,M,
+0074,O,British spelling
+0075,F,
+0076,F,
+0077,O,of vs for
+0078,F,name
+0079,F,
+0080,F,
+0081,F,
+0082,F,
+0083,F,
+0084,F,adjacent error (safety-relevant)
+0085,F,name
+0086,O,long sentence
+0087,F,
+0088,M,
+0089,F,name
+0090,F,
+0091,F,
+0092,G,period creates fragment
+0093,F,
+0094,F,
+0095,M,
+0096,M,
+0097,M,
+0098,F,
+0099,O,British spelling
+0100,F,
+0101,O,long sentence
+0102,M,URL
+0103,M,
+0104,F,
+0105,M,
+0106,F,
+0107,F,
+0108,F,
+0109,F,
+0110,G,These family
+0111,M,table cell
+0112,M,maths
+0113,F,
+0114,O,show (that)
+0115,F,
+0116,F,
+0117,M,
+0118,O,British spelling
+0119,M,comment whitespace
+0120,F,
+0121,F,
+0122,G,missing article
+0123,F,
+0124,F,
+0125,M,
+0126,F,
+0127,O,slash
+0128,F,
+0129,F,
+0130,F,
+0131,F,
+0132,F,
+0133,F,
+0134,F,
+0135,F,
+0136,F,name
+0137,F,
+0138,F,
+0139,F,
+0140,M,
+0141,F,
+0142,F,
+0143,F,
+0144,M,
+0145,F,
+0146,F,adjacent error (comma after Take)
+0147,O,""" as closing quote"
+0148,M,
+0149,O,no colon before list
+0150,F,
+0151,F,
+0152,F,
+0153,F,
+0154,M,
+0155,O,British spelling
+0156,F,
+0157,F,
+0158,M,maths
+0159,F,
+0160,F,
+0161,F,
+0162,F,
+0163,F,
+0164,M,
+0165,F,
+0166,F,
+0167,M,
+0168,F,part of 3GPP
+0169,F,
+0170,F,
+0171,O,awkward compound
+0172,F,
+0173,G,doubled word
+0174,F,
+0175,M,
+0176,O,British spelling
+0177,M,
+0178,F,
+0179,F,
+0180,F,
+0181,O,awkward
+0182,F,
+0183,F,
+0184,F,reference title
+0185,M,double space
+0186,F,
+0187,F,
+0188,M,
+0189,M,
+0190,O,British spelling
+0191,F,name
+0192,F,
+0193,M,double space
+0194,F,
+0195,F,
+0196,O,colon before display
+0197,F,
+0198,F,
+0199,F,
+0200,M,comment
+0201,F,
+0202,F,
+0203,F,
+0204,F,
+0205,F,
+0206,O,""" as closing quote"
+0207,O,long sentence
+0208,O,""" as closing quote"
+0209,F,
+0210,F,
+0211,F,
+0212,F,
+0213,F,
+0214,F,
+0215,F,
+0216,F,
+0217,O,orchestration vs orchestrator
+0218,F,name
+0219,F,
+0220,G,A.F missing period
+0221,F,
+0222,F,
+0223,F,
+0224,F,reference title
+0225,F,
+0226,F,
+0227,O,long; RIS specific unhyphenated
+0228,F,
+0229,F,
+0230,F,
+0231,F,
+0232,F,
+0233,F,
+0234,M,
+0235,O,British spelling
+0236,O,British spelling
+0237,F,
+0238,F,
+0239,F,
+0240,F,
+0241,F,
+0242,O,""" as closing quote"
+0243,F,
+0244,O,""" as closing quote"
+0245,F,
+0246,F,
+0247,F,
+0248,F,
+0249,F,
+0250,F,
+0251,O,neologism
+0252,M,
+0253,F,
+0254,F,
+0255,F,
+0256,F,
+0257,F,
+0258,M,
+0259,F,
+0260,F,
+0261,O,hyphenation
+0262,M,table cell
+0263,O,""" as closing quote"
+0264,M,
+0265,M,
