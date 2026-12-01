@@ -20,6 +20,10 @@ Rules:
 - If the span is next to an error but does not include it, label by what
   it does include (usually F), and note "adjacent error".
 - Errors in the context outside the span do not count.
+- Extra spaces or line breaks in the source are invisible in the typeset
+  paper (LaTeX collapses them): a flag only about source whitespace is F.
+  (Older sheets padded the span with one space on each side for display;
+  that padding is not in the paper.)
 - When unsure between G and O, choose O. When unsure between O and F,
   choose O.
 - The `note` column is free text; use it for anything ambiguous.

@@ -501,3 +501,9 @@ pilots that shaped the tool, not as results.
 - Invalid rate of the agreement operator: 1/55 (about 2 %); other
   operators not checked (a/an, doubling, non-words, than/then, its/it's,
   their/there are errors by construction).
+- 2026-12-02: owner asked whether spaces around the highlighted span
+  count. They were display padding added by `sheet.py` (one space each
+  side of the span). Page fixed to drop the padding (saved labels
+  unaffected); guideline added: flags only about source whitespace are F,
+  since LaTeX collapses spaces. Owner had labelled 3 flag items before
+  the fix.

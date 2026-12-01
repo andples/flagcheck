@@ -63,7 +63,8 @@ function render(){
     +` <span>${Object.keys(labels).length} / ${items.length}</span>`;
   const it=items[i]; if(!it){$('ctx').textContent='';return}
   $('meta').textContent=`${i+1} / ${items.length} · ${it.paper}`+(it.changed?` · ${it.changed}`:'');
-  const c=it.context, a=c.indexOf('⟦'), b=c.indexOf('⟧');
+  // sheet.py pads the span with one space on each side; drop the padding.
+  const c=it.context.replace(' ⟦','⟦').replace('⟧ ','⟧'), a=c.indexOf('⟦'), b=c.indexOf('⟧');
   const esc=s=>s.replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m])).replaceAll(' ⏎ ','\\n');
   $('ctx').innerHTML=esc(c.slice(0,a))+'<mark>'+esc(c.slice(a+1,b))+'</mark>'+esc(c.slice(b+1));
   const cur=labels[it.id]||{};
