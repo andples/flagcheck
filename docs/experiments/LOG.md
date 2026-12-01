@@ -460,3 +460,17 @@ pilots that shaped the tool, not as results.
   2-of-3 ~3.1, 3-of-3 ~0.3; LTeX+ tuned ~7.0. The surviving samples are
   small (13 and 3), so these are rough.
 - Cost in the editor: 3 requests per check instead of 1.
+
+## T1 - Owner labelling set up (2026-12-02, Claude)
+
+- Commit ec18663: `bench/label_server.py`, a local page (localhost:7385)
+  for blind labelling. Flags task: the 265-item sheet from L1, the 79
+  items labelled by Claude labeller B shown first, keys G/O/F/M, writes
+  `bench/runs/r1/labels-owner.csv` after every key. Injections task: the
+  55 agreement injections (shows the change, e.g. "is -> are"), keys
+  E (still an error) / C (correct English), writes `injection-owner.csv`
+  keyed `paper:byte_offset`. The page receives only id, paper, context
+  (and the change for injections), never tool names.
+- Result summaries committed to `bench/results/` (8f54bb2).
+- `docs/experiments/RECORD.md` added: the paper-oriented record (methods,
+  metrics, results index, threats, reproduction).
