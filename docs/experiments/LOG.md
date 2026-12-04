@@ -522,3 +522,59 @@ pilots that shaped the tool, not as results.
   page or exported sheet) to validate the Claude labellers; otherwise
   Claude labellers plus a different-model judge, with the limitation
   stated.
+
+## A2 - Flag-only vs suggest-then-diff, run 1 (2026-12-04, Claude)
+
+- Commit 1a0e8de, `bench/suggest.py` (bench only; calls the API directly so
+  the server and CLI can never produce corrections). Same model and settings
+  as fc-b4: Haiku 5.5, batch 4, effort medium, thinking off, max_tokens
+  8000, whole document as cached context, first batch per paper alone then
+  4 at a time. Prompt: flagcheck's prompt v2 scope rules word for word, task
+  changed to "return every listed paragraph with only its spelling and
+  grammar errors corrected; change nothing else" (JSON: paragraph, text).
+  flag-only prompt untouched (PROMPT_VERSION 2).
+- Flags: word-level `difflib` diff (whitespace tokens) of each rewrite
+  against the paragraph source; each changed region flags the original
+  tokens, a pure insertion flags the token before it. No anchoring or shape
+  filters; shared markup filter in score.py.
+- Pilot on 2608.17029 injected: 11/11, 2 other edits, $0.013.
+- Run sg-b4-r1, both variants: 722 requests, 0 errors, 0 missing
+  paragraphs, $0.58 (output 503k tokens vs ~105k per flag-only pass).
+- Results (masked; 277 gold):
+
+  | config | recall | clean flags / 1k | injected flags off gold |
+  |---|---|---|---|
+  | fc-b4 single runs | 0.859-0.888 | 6.57-6.8 | 288-309 |
+  | fc-b4 2-of-3 voting | 0.884 | 3.61 | - |
+  | fc-b4 3-of-3 voting | 0.791 | 0.95 | - |
+  | sg-b4-r1 (one run) | 0.910 | 0.66 | 32 |
+  | LTeX+ tuned | 0.758 | 10.44 | 708 |
+
+  By type, sg vs fc-b4-r1: agreement 39/54 vs 45/54, a/an 21/25 vs 18,
+  homophone 26/26 vs 20, repetition 24/25 vs 23, spelling 142/147 vs 140.
+- Edit rate (`summary-sg-b4.json`): clean 34/1423 paragraphs changed,
+  55 changed words (0.81 per 1k); injected 256 paragraphs changed, 28 of
+  them with a change outside any injected error; 290 changed words (4.25
+  per 1k). No region fell entirely inside markup.
+- Clean-paper edits read by Claude (not blind, all 45): several look like
+  real errors ("boarder" -> border, "principle" -> principal, "under
+  performs", "participants review", a -> an); others are over-correction
+  ("wherein" -> "in which", "it" -> "they", dataset -> datasets).
+- Bug class unique to rewriting: 4 paragraphs had `\ref` returned as a
+  carriage return + "ef" (JSON escape slip), producing 3 flags on correct
+  markup; also curly apostrophe -> straight. Rewrites can damage markup;
+  spans do not.
+- Finding: contrary to the hypothesis, asking for a minimal rewrite and
+  diffing gave higher recall AND about a tenth of the clean flags of
+  flag-only from one call, beating flag-only even with 2-of-3 voting.
+  Only flag-only's agreement recall is higher. One run; needs repeats
+  before any claim.
+- Outputs: `bench/runs/r1/sg-b4-r1/` (flags, logs, rewrites);
+  `bench/results/r1/summary-sg-b4.json`, `scores.json`.
+
+## V3 - fc-b4 voting recomputed with the exclusion (2026-12-04, Claude)
+
+- `bench/vote.py` (committed; V1/V2 used an uncommitted script). 2-of-3:
+  recall 0.884, 3.61 clean flags/1k (was 0.881, 3.65); 3-of-3: 0.791,
+  0.95. `bench/results/r1/voting-fc-b4-excl.json`. The older
+  `voting-fc-b4.json` keeps the labelled-sample counts.
