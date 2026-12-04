@@ -507,3 +507,18 @@ pilots that shaped the tool, not as results.
   unaffected); guideline added: flags only about source whitespace are F,
   since LaTeX collapses spaces. Owner had labelled 3 flag items before
   the fix.
+
+## D1 - Decision on human labelling (2026-12-04, owner)
+
+- Owner will not label the flags sheet: not confident in their grammar
+  judgement (the L2a discussion showed agreement-attraction cases where
+  they differed from a copy editor). Their 3 flag labels are kept in
+  `labels-owner.csv` but not used.
+- Plan agreed: the paper's main claims rest on label-free measures
+  (recall on injected errors, flags per 1k words on clean published papers
+  as an upper bound on false flags, invented-format results measured
+  automatically, voting and stability). Precision labels: preferably one
+  person with strong English labels at least the 79-item subset (labelling
+  page or exported sheet) to validate the Claude labellers; otherwise
+  Claude labellers plus a different-model judge, with the limitation
+  stated.

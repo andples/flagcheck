@@ -124,8 +124,8 @@ copies of the run outputs. Update this file whenever a result changes.
   injections was valid English (excluded); the validity check was settled
   by discussion, not two blind labellers.
 - 10 papers, one domain (cs), LaTeX only.
-- Precision labels are from LLM labellers judging an LLM tool; owner
-  labels pending. n = 30 per tool gives wide intervals.
+- Precision labels are from LLM labellers judging an LLM tool; no human
+  labels yet (owner declined, D1). n = 30 per tool gives wide intervals.
 - One model (Haiku 5.5); single runs for b8, b1, no-mask, invented.
 - Injection placement uses flagcheck's mask.
 - The model will retire; raw responses are kept for re-scoring
@@ -161,8 +161,9 @@ settings, token usage and cost.
 
 ## 10. Pending
 
-- Owner flag labels: `labels-owner.csv`, via `bench/label_server.py r1`
-  (localhost:7385). Then precision with the owner as primary labeller and
-  owner vs Claude agreement (L2b).
+- Human precision check (D1): the owner will not label. Find one person
+  with strong English to label at least the 79-item subset (labelling
+  page, or export `sheet.csv`); else add a different-model judge and state
+  the limitation. Main claims rest on label-free measures.
 - Optional: blind second labeller for the 55 injections.
 - Recompute V1/V2 voting tables with the exclusion (changes <= 0.003).
