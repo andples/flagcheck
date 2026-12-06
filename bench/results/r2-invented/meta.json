@@ -476,5 +476,385 @@
    },
    "finished": "2026-12-06T17:55:22"
   }
+ },
+ "gector_runs": {
+  "gector-roberta-large-5k": {
+   "commit": "d3b4085",
+   "finished": "2026-12-06T18:38:01",
+   "implementation": "gotutiyan/gector a4a342ed7c4733a34263443b605b7edffbef7099",
+   "model": "gotutiyan/gector-roberta-large-5k",
+   "revision": "21257faa75501dc12291ee3614bf568a73d0450e",
+   "base_encoder": "FacebookAI/roberta-large 722cf37b1afa9454edce342e7895e588b6ff1d59 (config and tokenizer only; weights from the checkpoint)",
+   "config": "default",
+   "n_iteration": 5,
+   "keep_confidence": 0.0,
+   "min_error_prob": 0.0,
+   "batch_size": 64,
+   "max_length_subwords": 80,
+   "input": "raw paragraph source (flagcheck segment), sentence split, GEC-tokenized, chunked to the window",
+   "device": "cuda",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "seconds": 144.9,
+   "jobs": {
+    "clean/2608.17029.glyph": {
+     "seconds": 4.6,
+     "flags": 55,
+     "chunks": 316,
+     "chunks_changed": 41
+    },
+    "injected/2608.17029.glyph": {
+     "seconds": 4.3,
+     "flags": 60,
+     "chunks": 316,
+     "chunks_changed": 46
+    },
+    "clean/2609.39300.glyph": {
+     "seconds": 4.9,
+     "flags": 18,
+     "chunks": 403,
+     "chunks_changed": 16
+    },
+    "injected/2609.39300.glyph": {
+     "seconds": 5.0,
+     "flags": 28,
+     "chunks": 403,
+     "chunks_changed": 26
+    },
+    "clean/2609.38411.glyph": {
+     "seconds": 8.0,
+     "flags": 49,
+     "chunks": 633,
+     "chunks_changed": 43
+    },
+    "injected/2609.38411.glyph": {
+     "seconds": 8.1,
+     "flags": 65,
+     "chunks": 633,
+     "chunks_changed": 59
+    },
+    "clean/2609.39058.glyph": {
+     "seconds": 8.1,
+     "flags": 64,
+     "chunks": 640,
+     "chunks_changed": 52
+    },
+    "injected/2609.39058.glyph": {
+     "seconds": 8.2,
+     "flags": 79,
+     "chunks": 640,
+     "chunks_changed": 63
+    },
+    "clean/2609.38119.glyph": {
+     "seconds": 4.9,
+     "flags": 19,
+     "chunks": 401,
+     "chunks_changed": 17
+    },
+    "injected/2609.38119.glyph": {
+     "seconds": 5.0,
+     "flags": 26,
+     "chunks": 401,
+     "chunks_changed": 24
+    },
+    "clean/2609.28478.glyph": {
+     "seconds": 6.0,
+     "flags": 59,
+     "chunks": 456,
+     "chunks_changed": 47
+    },
+    "injected/2609.28478.glyph": {
+     "seconds": 6.3,
+     "flags": 75,
+     "chunks": 456,
+     "chunks_changed": 59
+    },
+    "clean/2609.39442.glyph": {
+     "seconds": 9.4,
+     "flags": 33,
+     "chunks": 797,
+     "chunks_changed": 29
+    },
+    "injected/2609.39442.glyph": {
+     "seconds": 9.6,
+     "flags": 51,
+     "chunks": 797,
+     "chunks_changed": 47
+    },
+    "clean/2609.37054.glyph": {
+     "seconds": 9.2,
+     "flags": 47,
+     "chunks": 710,
+     "chunks_changed": 39
+    },
+    "injected/2609.37054.glyph": {
+     "seconds": 9.2,
+     "flags": 62,
+     "chunks": 710,
+     "chunks_changed": 54
+    },
+    "clean/2609.39222.glyph": {
+     "seconds": 5.2,
+     "flags": 11,
+     "chunks": 429,
+     "chunks_changed": 11
+    },
+    "injected/2609.39222.glyph": {
+     "seconds": 5.3,
+     "flags": 22,
+     "chunks": 429,
+     "chunks_changed": 22
+    },
+    "clean/2609.39426.glyph": {
+     "seconds": 11.6,
+     "flags": 89,
+     "chunks": 892,
+     "chunks_changed": 78
+    },
+    "injected/2609.39426.glyph": {
+     "seconds": 11.9,
+     "flags": 115,
+     "chunks": 892,
+     "chunks_changed": 101
+    }
+   }
+  },
+  "gector-roberta-large-5k-bea": {
+   "commit": "d3b4085",
+   "finished": "2026-12-06T18:40:28",
+   "implementation": "gotutiyan/gector a4a342ed7c4733a34263443b605b7edffbef7099",
+   "model": "gotutiyan/gector-roberta-large-5k",
+   "revision": "21257faa75501dc12291ee3614bf568a73d0450e",
+   "base_encoder": "FacebookAI/roberta-large 722cf37b1afa9454edce342e7895e588b6ff1d59 (config and tokenizer only; weights from the checkpoint)",
+   "config": "bea",
+   "n_iteration": 5,
+   "keep_confidence": 0.0,
+   "min_error_prob": 0.6,
+   "batch_size": 64,
+   "max_length_subwords": 80,
+   "input": "raw paragraph source (flagcheck segment), sentence split, GEC-tokenized, chunked to the window",
+   "device": "cuda",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "seconds": 138.9,
+   "jobs": {
+    "clean/2608.17029.glyph": {
+     "seconds": 4.2,
+     "flags": 20,
+     "chunks": 316,
+     "chunks_changed": 17
+    },
+    "injected/2608.17029.glyph": {
+     "seconds": 3.9,
+     "flags": 22,
+     "chunks": 316,
+     "chunks_changed": 19
+    },
+    "clean/2609.39300.glyph": {
+     "seconds": 4.7,
+     "flags": 4,
+     "chunks": 403,
+     "chunks_changed": 3
+    },
+    "injected/2609.39300.glyph": {
+     "seconds": 4.8,
+     "flags": 12,
+     "chunks": 403,
+     "chunks_changed": 11
+    },
+    "clean/2609.38411.glyph": {
+     "seconds": 7.5,
+     "flags": 17,
+     "chunks": 633,
+     "chunks_changed": 15
+    },
+    "injected/2609.38411.glyph": {
+     "seconds": 7.7,
+     "flags": 31,
+     "chunks": 633,
+     "chunks_changed": 29
+    },
+    "clean/2609.39058.glyph": {
+     "seconds": 7.8,
+     "flags": 21,
+     "chunks": 640,
+     "chunks_changed": 20
+    },
+    "injected/2609.39058.glyph": {
+     "seconds": 7.9,
+     "flags": 31,
+     "chunks": 640,
+     "chunks_changed": 28
+    },
+    "clean/2609.38119.glyph": {
+     "seconds": 4.9,
+     "flags": 6,
+     "chunks": 401,
+     "chunks_changed": 5
+    },
+    "injected/2609.38119.glyph": {
+     "seconds": 5.0,
+     "flags": 12,
+     "chunks": 401,
+     "chunks_changed": 11
+    },
+    "clean/2609.28478.glyph": {
+     "seconds": 5.7,
+     "flags": 19,
+     "chunks": 456,
+     "chunks_changed": 17
+    },
+    "injected/2609.28478.glyph": {
+     "seconds": 5.8,
+     "flags": 32,
+     "chunks": 456,
+     "chunks_changed": 27
+    },
+    "clean/2609.39442.glyph": {
+     "seconds": 9.3,
+     "flags": 14,
+     "chunks": 797,
+     "chunks_changed": 12
+    },
+    "injected/2609.39442.glyph": {
+     "seconds": 9.5,
+     "flags": 26,
+     "chunks": 797,
+     "chunks_changed": 24
+    },
+    "clean/2609.37054.glyph": {
+     "seconds": 8.6,
+     "flags": 14,
+     "chunks": 710,
+     "chunks_changed": 12
+    },
+    "injected/2609.37054.glyph": {
+     "seconds": 9.0,
+     "flags": 27,
+     "chunks": 710,
+     "chunks_changed": 25
+    },
+    "clean/2609.39222.glyph": {
+     "seconds": 5.1,
+     "flags": 2,
+     "chunks": 429,
+     "chunks_changed": 2
+    },
+    "injected/2609.39222.glyph": {
+     "seconds": 5.2,
+     "flags": 11,
+     "chunks": 429,
+     "chunks_changed": 11
+    },
+    "clean/2609.39426.glyph": {
+     "seconds": 10.9,
+     "flags": 30,
+     "chunks": 892,
+     "chunks_changed": 26
+    },
+    "injected/2609.39426.glyph": {
+     "seconds": 11.2,
+     "flags": 54,
+     "chunks": 892,
+     "chunks_changed": 49
+    }
+   }
+  }
+ },
+ "ltex_ngram": {
+  "version": "ltex-ls-plus 18.7.0",
+  "languageModel": "/home/andples-oma/.local/opt/lt-ngrams",
+  "papers": {
+   "2608.17029.glyph": {
+    "language": "en-US",
+    "dictionary_words": 78,
+    "counts": {
+     "en-US": 602,
+     "en-GB": 618
+    },
+    "confusion_rule_flags_default_clean": 0
+   },
+   "2609.39300.glyph": {
+    "language": "en-US",
+    "dictionary_words": 68,
+    "counts": {
+     "en-US": 730,
+     "en-GB": 752
+    },
+    "confusion_rule_flags_default_clean": 5
+   },
+   "2609.38411.glyph": {
+    "language": "en-US",
+    "dictionary_words": 126,
+    "counts": {
+     "en-US": 1153,
+     "en-GB": 1187
+    },
+    "confusion_rule_flags_default_clean": 3
+   },
+   "2609.39058.glyph": {
+    "language": "en-US",
+    "dictionary_words": 129,
+    "counts": {
+     "en-US": 1809,
+     "en-GB": 1847
+    },
+    "confusion_rule_flags_default_clean": 7
+   },
+   "2609.38119.glyph": {
+    "language": "en-US",
+    "dictionary_words": 162,
+    "counts": {
+     "en-US": 1316,
+     "en-GB": 1323
+    },
+    "confusion_rule_flags_default_clean": 1
+   },
+   "2609.28478.glyph": {
+    "language": "en-US",
+    "dictionary_words": 51,
+    "counts": {
+     "en-US": 824,
+     "en-GB": 840
+    },
+    "confusion_rule_flags_default_clean": 0
+   },
+   "2609.39442.glyph": {
+    "language": "en-GB",
+    "dictionary_words": 66,
+    "counts": {
+     "en-US": 727,
+     "en-GB": 647
+    },
+    "confusion_rule_flags_default_clean": 1
+   },
+   "2609.37054.glyph": {
+    "language": "en-US",
+    "dictionary_words": 113,
+    "counts": {
+     "en-US": 2325,
+     "en-GB": 2348
+    },
+    "confusion_rule_flags_default_clean": 23
+   },
+   "2609.39222.glyph": {
+    "language": "en-US",
+    "dictionary_words": 102,
+    "counts": {
+     "en-US": 942,
+     "en-GB": 957
+    },
+    "confusion_rule_flags_default_clean": 3
+   },
+   "2609.39426.glyph": {
+    "language": "en-GB",
+    "dictionary_words": 120,
+    "counts": {
+     "en-US": 1778,
+     "en-GB": 1729
+    },
+    "confusion_rule_flags_default_clean": 3
+   }
+  }
  }
 }

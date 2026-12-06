@@ -1660,5 +1660,385 @@
    },
    "finished": "2026-12-06T18:00:05"
   }
+ },
+ "gector_runs": {
+  "gector-roberta-large-5k": {
+   "commit": "d3b4085",
+   "finished": "2026-12-06T18:33:31",
+   "implementation": "gotutiyan/gector a4a342ed7c4733a34263443b605b7edffbef7099",
+   "model": "gotutiyan/gector-roberta-large-5k",
+   "revision": "21257faa75501dc12291ee3614bf568a73d0450e",
+   "base_encoder": "FacebookAI/roberta-large 722cf37b1afa9454edce342e7895e588b6ff1d59 (config and tokenizer only; weights from the checkpoint)",
+   "config": "default",
+   "n_iteration": 5,
+   "keep_confidence": 0.0,
+   "min_error_prob": 0.0,
+   "batch_size": 64,
+   "max_length_subwords": 80,
+   "input": "raw paragraph source (flagcheck segment), sentence split, GEC-tokenized, chunked to the window",
+   "device": "cuda",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "seconds": 121.5,
+   "jobs": {
+    "clean/2608.17029.tex": {
+     "seconds": 3.2,
+     "flags": 76,
+     "chunks": 215,
+     "chunks_changed": 37
+    },
+    "injected/2608.17029.tex": {
+     "seconds": 2.8,
+     "flags": 81,
+     "chunks": 215,
+     "chunks_changed": 40
+    },
+    "clean/2609.39300.tex": {
+     "seconds": 4.4,
+     "flags": 113,
+     "chunks": 318,
+     "chunks_changed": 70
+    },
+    "injected/2609.39300.tex": {
+     "seconds": 4.4,
+     "flags": 122,
+     "chunks": 318,
+     "chunks_changed": 77
+    },
+    "clean/2609.38411.tex": {
+     "seconds": 5.6,
+     "flags": 137,
+     "chunks": 389,
+     "chunks_changed": 91
+    },
+    "injected/2609.38411.tex": {
+     "seconds": 5.7,
+     "flags": 155,
+     "chunks": 389,
+     "chunks_changed": 108
+    },
+    "clean/2609.39058.tex": {
+     "seconds": 6.5,
+     "flags": 167,
+     "chunks": 478,
+     "chunks_changed": 97
+    },
+    "injected/2609.39058.tex": {
+     "seconds": 6.6,
+     "flags": 179,
+     "chunks": 478,
+     "chunks_changed": 105
+    },
+    "clean/2609.38119.tex": {
+     "seconds": 4.0,
+     "flags": 160,
+     "chunks": 256,
+     "chunks_changed": 82
+    },
+    "injected/2609.38119.tex": {
+     "seconds": 4.0,
+     "flags": 167,
+     "chunks": 256,
+     "chunks_changed": 86
+    },
+    "clean/2609.28478.tex": {
+     "seconds": 5.4,
+     "flags": 134,
+     "chunks": 384,
+     "chunks_changed": 84
+    },
+    "injected/2609.28478.tex": {
+     "seconds": 5.6,
+     "flags": 150,
+     "chunks": 384,
+     "chunks_changed": 95
+    },
+    "clean/2609.39442.tex": {
+     "seconds": 8.5,
+     "flags": 39,
+     "chunks": 740,
+     "chunks_changed": 34
+    },
+    "injected/2609.39442.tex": {
+     "seconds": 8.9,
+     "flags": 56,
+     "chunks": 740,
+     "chunks_changed": 51
+    },
+    "clean/2609.37054.tex": {
+     "seconds": 7.3,
+     "flags": 217,
+     "chunks": 490,
+     "chunks_changed": 125
+    },
+    "injected/2609.37054.tex": {
+     "seconds": 7.4,
+     "flags": 231,
+     "chunks": 490,
+     "chunks_changed": 138
+    },
+    "clean/2609.39222.tex": {
+     "seconds": 4.4,
+     "flags": 71,
+     "chunks": 342,
+     "chunks_changed": 45
+    },
+    "injected/2609.39222.tex": {
+     "seconds": 4.5,
+     "flags": 81,
+     "chunks": 343,
+     "chunks_changed": 55
+    },
+    "clean/2609.39426.tex": {
+     "seconds": 10.9,
+     "flags": 349,
+     "chunks": 745,
+     "chunks_changed": 182
+    },
+    "injected/2609.39426.tex": {
+     "seconds": 11.1,
+     "flags": 374,
+     "chunks": 745,
+     "chunks_changed": 199
+    }
+   }
+  },
+  "gector-roberta-large-5k-bea": {
+   "commit": "d3b4085",
+   "finished": "2026-12-06T18:35:28",
+   "implementation": "gotutiyan/gector a4a342ed7c4733a34263443b605b7edffbef7099",
+   "model": "gotutiyan/gector-roberta-large-5k",
+   "revision": "21257faa75501dc12291ee3614bf568a73d0450e",
+   "base_encoder": "FacebookAI/roberta-large 722cf37b1afa9454edce342e7895e588b6ff1d59 (config and tokenizer only; weights from the checkpoint)",
+   "config": "bea",
+   "n_iteration": 5,
+   "keep_confidence": 0.0,
+   "min_error_prob": 0.6,
+   "batch_size": 64,
+   "max_length_subwords": 80,
+   "input": "raw paragraph source (flagcheck segment), sentence split, GEC-tokenized, chunked to the window",
+   "device": "cuda",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "seconds": 104.9,
+   "jobs": {
+    "clean/2608.17029.tex": {
+     "seconds": 2.9,
+     "flags": 19,
+     "chunks": 215,
+     "chunks_changed": 11
+    },
+    "injected/2608.17029.tex": {
+     "seconds": 2.6,
+     "flags": 23,
+     "chunks": 215,
+     "chunks_changed": 14
+    },
+    "clean/2609.39300.tex": {
+     "seconds": 3.6,
+     "flags": 2,
+     "chunks": 318,
+     "chunks_changed": 2
+    },
+    "injected/2609.39300.tex": {
+     "seconds": 3.7,
+     "flags": 17,
+     "chunks": 318,
+     "chunks_changed": 12
+    },
+    "clean/2609.38411.tex": {
+     "seconds": 4.7,
+     "flags": 24,
+     "chunks": 389,
+     "chunks_changed": 19
+    },
+    "injected/2609.38411.tex": {
+     "seconds": 4.8,
+     "flags": 39,
+     "chunks": 389,
+     "chunks_changed": 34
+    },
+    "clean/2609.39058.tex": {
+     "seconds": 5.6,
+     "flags": 27,
+     "chunks": 478,
+     "chunks_changed": 18
+    },
+    "injected/2609.39058.tex": {
+     "seconds": 5.7,
+     "flags": 40,
+     "chunks": 478,
+     "chunks_changed": 26
+    },
+    "clean/2609.38119.tex": {
+     "seconds": 3.1,
+     "flags": 17,
+     "chunks": 256,
+     "chunks_changed": 8
+    },
+    "injected/2609.38119.tex": {
+     "seconds": 3.1,
+     "flags": 26,
+     "chunks": 256,
+     "chunks_changed": 16
+    },
+    "clean/2609.28478.tex": {
+     "seconds": 4.7,
+     "flags": 23,
+     "chunks": 384,
+     "chunks_changed": 17
+    },
+    "injected/2609.28478.tex": {
+     "seconds": 4.7,
+     "flags": 34,
+     "chunks": 384,
+     "chunks_changed": 24
+    },
+    "clean/2609.39442.tex": {
+     "seconds": 8.3,
+     "flags": 8,
+     "chunks": 740,
+     "chunks_changed": 8
+    },
+    "injected/2609.39442.tex": {
+     "seconds": 8.7,
+     "flags": 20,
+     "chunks": 740,
+     "chunks_changed": 20
+    },
+    "clean/2609.37054.tex": {
+     "seconds": 6.0,
+     "flags": 21,
+     "chunks": 490,
+     "chunks_changed": 17
+    },
+    "injected/2609.37054.tex": {
+     "seconds": 6.1,
+     "flags": 34,
+     "chunks": 490,
+     "chunks_changed": 30
+    },
+    "clean/2609.39222.tex": {
+     "seconds": 3.9,
+     "flags": 2,
+     "chunks": 342,
+     "chunks_changed": 2
+    },
+    "injected/2609.39222.tex": {
+     "seconds": 4.0,
+     "flags": 11,
+     "chunks": 343,
+     "chunks_changed": 11
+    },
+    "clean/2609.39426.tex": {
+     "seconds": 9.1,
+     "flags": 60,
+     "chunks": 745,
+     "chunks_changed": 42
+    },
+    "injected/2609.39426.tex": {
+     "seconds": 9.4,
+     "flags": 90,
+     "chunks": 745,
+     "chunks_changed": 65
+    }
+   }
+  }
+ },
+ "ltex_ngram": {
+  "version": "ltex-ls-plus 18.7.0",
+  "languageModel": "/home/andples-oma/.local/opt/lt-ngrams",
+  "papers": {
+   "2608.17029.tex": {
+    "language": "en-US",
+    "dictionary_words": 12,
+    "counts": {
+     "en-US": 53,
+     "en-GB": 66
+    },
+    "confusion_rule_flags_default_clean": 0
+   },
+   "2609.39300.tex": {
+    "language": "en-US",
+    "dictionary_words": 12,
+    "counts": {
+     "en-US": 130,
+     "en-GB": 152
+    },
+    "confusion_rule_flags_default_clean": 0
+   },
+   "2609.38411.tex": {
+    "language": "en-US",
+    "dictionary_words": 15,
+    "counts": {
+     "en-US": 155,
+     "en-GB": 182
+    },
+    "confusion_rule_flags_default_clean": 3
+   },
+   "2609.39058.tex": {
+    "language": "en-US",
+    "dictionary_words": 9,
+    "counts": {
+     "en-US": 67,
+     "en-GB": 74
+    },
+    "confusion_rule_flags_default_clean": 1
+   },
+   "2609.38119.tex": {
+    "language": "en-US",
+    "dictionary_words": 12,
+    "counts": {
+     "en-US": 149,
+     "en-GB": 153
+    },
+    "confusion_rule_flags_default_clean": 1
+   },
+   "2609.28478.tex": {
+    "language": "en-US",
+    "dictionary_words": 8,
+    "counts": {
+     "en-US": 98,
+     "en-GB": 113
+    },
+    "confusion_rule_flags_default_clean": 0
+   },
+   "2609.39442.tex": {
+    "language": "en-GB",
+    "dictionary_words": 37,
+    "counts": {
+     "en-US": 429,
+     "en-GB": 374
+    },
+    "confusion_rule_flags_default_clean": 1
+   },
+   "2609.37054.tex": {
+    "language": "en-US",
+    "dictionary_words": 14,
+    "counts": {
+     "en-US": 233,
+     "en-GB": 256
+    },
+    "confusion_rule_flags_default_clean": 21
+   },
+   "2609.39222.tex": {
+    "language": "en-US",
+    "dictionary_words": 25,
+    "counts": {
+     "en-US": 206,
+     "en-GB": 221
+    },
+    "confusion_rule_flags_default_clean": 4
+   },
+   "2609.39426.tex": {
+    "language": "en-GB",
+    "dictionary_words": 10,
+    "counts": {
+     "en-US": 289,
+     "en-GB": 239
+    },
+    "confusion_rule_flags_default_clean": 3
+   }
+  }
  }
 }

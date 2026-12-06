@@ -37,6 +37,70 @@
     "injected_other_flags": 363
    }
   },
+  "gector-roberta-large-5k": {
+   "raw": {
+    "recall": 0.505,
+    "recall_by_type": {
+     "agreement": "43/54",
+     "article": "23/25",
+     "homophone": "24/26",
+     "repetition": "10/25",
+     "spell-double": "5/30",
+     "spell-drop": "17/58",
+     "spell-swap": "18/59"
+    },
+    "clean_flags": 444,
+    "clean_flags_per_1k_words": 6.51,
+    "injected_other_flags": 443
+   },
+   "masked": {
+    "recall": 0.505,
+    "recall_by_type": {
+     "agreement": "43/54",
+     "article": "23/25",
+     "homophone": "24/26",
+     "repetition": "10/25",
+     "spell-double": "5/30",
+     "spell-drop": "17/58",
+     "spell-swap": "18/59"
+    },
+    "clean_flags": 444,
+    "clean_flags_per_1k_words": 6.51,
+    "injected_other_flags": 443
+   }
+  },
+  "gector-roberta-large-5k-bea": {
+   "raw": {
+    "recall": 0.401,
+    "recall_by_type": {
+     "agreement": "37/54",
+     "article": "20/25",
+     "homophone": "18/26",
+     "repetition": "8/25",
+     "spell-double": "4/30",
+     "spell-drop": "13/58",
+     "spell-swap": "11/59"
+    },
+    "clean_flags": 147,
+    "clean_flags_per_1k_words": 2.16,
+    "injected_other_flags": 147
+   },
+   "masked": {
+    "recall": 0.401,
+    "recall_by_type": {
+     "agreement": "37/54",
+     "article": "20/25",
+     "homophone": "18/26",
+     "repetition": "8/25",
+     "spell-double": "4/30",
+     "spell-drop": "13/58",
+     "spell-swap": "11/59"
+    },
+    "clean_flags": 147,
+    "clean_flags_per_1k_words": 2.16,
+    "injected_other_flags": 147
+   }
+  },
   "harper-tuned": {
    "raw": {
     "recall": 0.83,
@@ -131,6 +195,70 @@
     "clean_flags": 12155,
     "clean_flags_per_1k_words": 178.22,
     "injected_other_flags": 12154
+   }
+  },
+  "ltex-ngram-default": {
+   "raw": {
+    "recall": 0.791,
+    "recall_by_type": {
+     "agreement": "10/54",
+     "article": "24/25",
+     "homophone": "15/26",
+     "repetition": "24/25",
+     "spell-double": "29/30",
+     "spell-drop": "58/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 12206,
+    "clean_flags_per_1k_words": 178.97,
+    "injected_other_flags": 12206
+   },
+   "masked": {
+    "recall": 0.791,
+    "recall_by_type": {
+     "agreement": "10/54",
+     "article": "24/25",
+     "homophone": "15/26",
+     "repetition": "24/25",
+     "spell-double": "29/30",
+     "spell-drop": "58/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 12206,
+    "clean_flags_per_1k_words": 178.97,
+    "injected_other_flags": 12206
+   }
+  },
+  "ltex-ngram-tuned": {
+   "raw": {
+    "recall": 0.791,
+    "recall_by_type": {
+     "agreement": "10/54",
+     "article": "24/25",
+     "homophone": "15/26",
+     "repetition": "24/25",
+     "spell-double": "29/30",
+     "spell-drop": "58/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 2903,
+    "clean_flags_per_1k_words": 42.57,
+    "injected_other_flags": 2905
+   },
+   "masked": {
+    "recall": 0.791,
+    "recall_by_type": {
+     "agreement": "10/54",
+     "article": "24/25",
+     "homophone": "15/26",
+     "repetition": "24/25",
+     "spell-double": "29/30",
+     "spell-drop": "58/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 2903,
+    "clean_flags_per_1k_words": 42.57,
+    "injected_other_flags": 2905
    }
   },
   "ltex-tuned": {
