@@ -134,6 +134,7 @@ copies of the run outputs. Update this file whenever a result changes.
 | Hybrid: rewrite + flag-only voting | sg 2-of-3 + fc 3-of-3: 0.957, 1.26/1k (6 calls) | A2b |
 | Suggest-then-diff on unknown markup | 0.874, 0.40/1k (fc 0.787, 7.58); one rewrite deleted markup | E6b |
 | Flag-only prompt variants do not close the gap | base-rate 0.856, 3.77/1k; fix-check 0.809, 5.15/1k; sg 0.91-0.93, 0.51-0.62 | A4 |
+| Real learner errors (W&I dev) | sg 0.485 recall, 5.9 flags/1k; fc 0.294, 16.0; GECToR (in-domain) 0.604, 15.9 / bea 0.466, 7.7; Harper 0.28, 23.5; LTeX+ 0.21, 19.0 | E3 |
 | Document context lowers false flags, not recall | paragraph-only: fc 0.892, 8.93/1k; sg 0.910, 0.79/1k | A3 |
 | LanguageTool n-grams add nothing | ltex-ngram-tuned 0.758, 11.35/1k vs ltex-tuned 0.758, 10.44; invented 0.791, 42.6 vs 41.8 | B1 |
 | GECToR: strong on agreement, weak on spelling | default 0.523, 17.99/1k (invented 0.505, 6.51); bea 0.401, 2.57; agreement 47/54, spelling 40/147 | B2 |

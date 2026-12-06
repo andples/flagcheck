@@ -103,6 +103,10 @@ def usage_totals(logs: list[Path]) -> dict:
 
 def harper_lints(src: Path, dialect: str, dictionary: Path) -> list[dict]:
     out = sh(HARPER, "lint", "--quiet", "--no-color", "--format", "json", "-d", dialect, "-u", dictionary, src)
+    # harper-cli 3.2.0 sometimes prints debug lines ("gerund_form: ...")
+    # to stdout before the JSON (seen on W&I essays): skip to the array.
+    if out.strip() and not out.lstrip().startswith("["):
+        out = out[out.index("\n[") + 1 :]
     files = json.loads(out) if out.strip() else []
     text = src.read_text()
     # Harper spans count characters; convert to byte offsets.

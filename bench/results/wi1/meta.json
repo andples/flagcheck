@@ -1,0 +1,8495 @@
+{
+ "corpus": "wi",
+ "run": "wi1",
+ "commit": "f3688e7",
+ "flagcheck_runs": {
+  "fc-b4": {
+   "version": "flagcheck 0.1.0",
+   "commit": "f3688e7",
+   "settings": "{\"batch\":4}",
+   "format": "from file extension",
+   "repeats": 1,
+   "variants": "clean,injected",
+   "usage": {
+    "requests": 810,
+    "tokens": {
+     "input": 303124,
+     "output": 258862,
+     "cache_read": 174278,
+     "cache_write_5m": 993694,
+     "thinking": 0
+    },
+    "usd": 0.2857
+   }
+  }
+ },
+ "suggest_runs": {
+  "sg-b4": {
+   "commit": "f3688e7",
+   "model": "claude-haiku-5-5",
+   "batch": 4,
+   "effort": "medium",
+   "thinking": "disabled",
+   "max_tokens": 8000,
+   "context": "document",
+   "suggest_prompt_version": 1,
+   "repeats": 1,
+   "usage": {
+    "requests": 810,
+    "tokens": {
+     "input": 303124,
+     "output": 295498,
+     "cache_read": 140702,
+     "cache_write_5m": 788320,
+     "thinking": 0
+    },
+    "usd": 0.278
+   },
+   "finished": "2026-12-06T21:17:50"
+  }
+ },
+ "gector_runs": {
+  "gector-roberta-large-5k": {
+   "commit": "aaf69de",
+   "finished": "2026-12-06T23:15:17",
+   "implementation": "gotutiyan/gector a4a342ed7c4733a34263443b605b7edffbef7099",
+   "model": "gotutiyan/gector-roberta-large-5k",
+   "revision": "21257faa75501dc12291ee3614bf568a73d0450e",
+   "base_encoder": "FacebookAI/roberta-large 722cf37b1afa9454edce342e7895e588b6ff1d59 (config and tokenizer only; weights from the checkpoint)",
+   "config": "default",
+   "n_iteration": 5,
+   "keep_confidence": 0.0,
+   "min_error_prob": 0.0,
+   "batch_size": 64,
+   "max_length_subwords": 80,
+   "input": "raw paragraph source (flagcheck segment), sentence split, GEC-tokenized, chunked to the window",
+   "device": "cuda",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "seconds": 172.7,
+   "jobs": {
+    "clean/1-352420.txt": {
+     "seconds": 0.7,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-352420.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-57917.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-57917.txt": {
+     "seconds": 0.2,
+     "flags": 19,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-91130.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 9,
+     "chunks_changed": 3
+    },
+    "injected/1-91130.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 9,
+     "chunks_changed": 8
+    },
+    "clean/1-114700.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-114700.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-194416.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-194416.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-216146.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/1-216146.txt": {
+     "seconds": 0.4,
+     "flags": 21,
+     "chunks": 16,
+     "chunks_changed": 10
+    },
+    "clean/1-92096.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-92096.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-41334.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-41334.txt": {
+     "seconds": 0.2,
+     "flags": 29,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-103736.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-103736.txt": {
+     "seconds": 0.1,
+     "flags": 12,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-31095.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-31095.txt": {
+     "seconds": 0.1,
+     "flags": 10,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-276170.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "injected/1-276170.txt": {
+     "seconds": 0.4,
+     "flags": 42,
+     "chunks": 14,
+     "chunks_changed": 10
+    },
+    "clean/1-59585.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 13,
+     "chunks_changed": 4
+    },
+    "injected/1-59585.txt": {
+     "seconds": 0.3,
+     "flags": 31,
+     "chunks": 11,
+     "chunks_changed": 9
+    },
+    "clean/1-122397.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-122397.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-268078.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-268078.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-231693.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 3,
+     "chunks_changed": 2
+    },
+    "injected/1-231693.txt": {
+     "seconds": 0.1,
+     "flags": 20,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-284771.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-284771.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-168950.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-168950.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-123881.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 18,
+     "chunks_changed": 3
+    },
+    "injected/1-123881.txt": {
+     "seconds": 0.3,
+     "flags": 65,
+     "chunks": 9,
+     "chunks_changed": 8
+    },
+    "clean/1-47434.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-47434.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-187328.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "injected/1-187328.txt": {
+     "seconds": 0.3,
+     "flags": 20,
+     "chunks": 9,
+     "chunks_changed": 7
+    },
+    "clean/1-166835.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 19,
+     "chunks_changed": 2
+    },
+    "injected/1-166835.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 17,
+     "chunks_changed": 8
+    },
+    "clean/1-231049.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "injected/1-231049.txt": {
+     "seconds": 0.2,
+     "flags": 45,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-237996.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "injected/1-237996.txt": {
+     "seconds": 0.0,
+     "flags": 9,
+     "chunks": 1,
+     "chunks_changed": 1
+    },
+    "clean/1-306232.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-306232.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-309722.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "injected/1-309722.txt": {
+     "seconds": 0.3,
+     "flags": 46,
+     "chunks": 7,
+     "chunks_changed": 7
+    },
+    "clean/1-117150.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-117150.txt": {
+     "seconds": 0.3,
+     "flags": 20,
+     "chunks": 14,
+     "chunks_changed": 11
+    },
+    "clean/1-2065.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 6,
+     "chunks_changed": 2
+    },
+    "injected/1-2065.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-257482.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-257482.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 15,
+     "chunks_changed": 7
+    },
+    "clean/1-121726.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-121726.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-184926.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-184926.txt": {
+     "seconds": 0.1,
+     "flags": 15,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-69967.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-69967.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-31815.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-31815.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "clean/1-195263.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 17,
+     "chunks_changed": 7
+    },
+    "injected/1-195263.txt": {
+     "seconds": 0.4,
+     "flags": 30,
+     "chunks": 16,
+     "chunks_changed": 14
+    },
+    "clean/1-194450.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "injected/1-194450.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "clean/1-74853.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-74853.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/5-127330.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/5-127330.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-189211.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-189211.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-138875.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-138875.txt": {
+     "seconds": 0.1,
+     "flags": 20,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-25038.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 18,
+     "chunks_changed": 5
+    },
+    "injected/1-25038.txt": {
+     "seconds": 0.4,
+     "flags": 26,
+     "chunks": 12,
+     "chunks_changed": 11
+    },
+    "clean/5-150714.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/5-150714.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/5-53757.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "injected/5-53757.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 3,
+     "chunks_changed": 2
+    },
+    "clean/1-198780.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "injected/1-198780.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-60346.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-60346.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-280761.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "injected/1-280761.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 9,
+     "chunks_changed": 7
+    },
+    "clean/1-233389.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-233389.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-82885.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-82885.txt": {
+     "seconds": 0.2,
+     "flags": 20,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-284912.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-284912.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 6,
+     "chunks_changed": 2
+    },
+    "clean/1-192375.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-192375.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-232450.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-232450.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-173248.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-173248.txt": {
+     "seconds": 0.1,
+     "flags": 19,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-61738.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-61738.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-317472.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "injected/1-317472.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-148408.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-148408.txt": {
+     "seconds": 0.1,
+     "flags": 11,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-108702.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "injected/1-108702.txt": {
+     "seconds": 0.3,
+     "flags": 30,
+     "chunks": 9,
+     "chunks_changed": 8
+    },
+    "clean/1-305631.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-305631.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-309093.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-309093.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "clean/5-152185.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/5-152185.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-57503.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 15,
+     "chunks_changed": 7
+    },
+    "injected/1-57503.txt": {
+     "seconds": 0.3,
+     "flags": 26,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-63244.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-63244.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 12,
+     "chunks_changed": 8
+    },
+    "clean/1-212533.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-212533.txt": {
+     "seconds": 0.2,
+     "flags": 26,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-300742.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-300742.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-89818.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-89818.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-354400.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-354400.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "clean/1-185259.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "injected/1-185259.txt": {
+     "seconds": 0.1,
+     "flags": 18,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-302957.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-302957.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-45413.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "injected/1-45413.txt": {
+     "seconds": 0.1,
+     "flags": 26,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-309238.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "injected/1-309238.txt": {
+     "seconds": 0.2,
+     "flags": 44,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-144902.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "injected/1-144902.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-101994.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "injected/1-101994.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 5,
+     "chunks_changed": 4
+    },
+    "clean/1-305261.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-305261.txt": {
+     "seconds": 0.2,
+     "flags": 20,
+     "chunks": 9,
+     "chunks_changed": 6
+    },
+    "clean/1-82745.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-82745.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-302089.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-302089.txt": {
+     "seconds": 0.1,
+     "flags": 11,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-146492.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-146492.txt": {
+     "seconds": 0.1,
+     "flags": 28,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-73963.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "injected/1-73963.txt": {
+     "seconds": 0.2,
+     "flags": 17,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-55240.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 16,
+     "chunks_changed": 6
+    },
+    "injected/1-55240.txt": {
+     "seconds": 0.4,
+     "flags": 24,
+     "chunks": 13,
+     "chunks_changed": 11
+    },
+    "clean/1-321475.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-321475.txt": {
+     "seconds": 0.4,
+     "flags": 28,
+     "chunks": 15,
+     "chunks_changed": 14
+    },
+    "clean/1-287067.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-287067.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-21597.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-21597.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-144625.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-144625.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-268298.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-268298.txt": {
+     "seconds": 0.1,
+     "flags": 21,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-159752.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 20,
+     "chunks_changed": 2
+    },
+    "injected/1-159752.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 20,
+     "chunks_changed": 8
+    },
+    "clean/1-237333.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-237333.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 12,
+     "chunks_changed": 9
+    },
+    "clean/1-193503.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-193503.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-61534.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-61534.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-169052.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-169052.txt": {
+     "seconds": 0.1,
+     "flags": 10,
+     "chunks": 1,
+     "chunks_changed": 1
+    },
+    "clean/1-1833.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "injected/1-1833.txt": {
+     "seconds": 0.2,
+     "flags": 26,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-103225.txt": {
+     "seconds": 0.3,
+     "flags": 0,
+     "chunks": 23,
+     "chunks_changed": 0
+    },
+    "injected/1-103225.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 19,
+     "chunks_changed": 7
+    },
+    "clean/1-112328.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 22,
+     "chunks_changed": 4
+    },
+    "injected/1-112328.txt": {
+     "seconds": 0.5,
+     "flags": 43,
+     "chunks": 19,
+     "chunks_changed": 18
+    },
+    "clean/1-293130.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "injected/1-293130.txt": {
+     "seconds": 0.4,
+     "flags": 15,
+     "chunks": 14,
+     "chunks_changed": 9
+    },
+    "clean/4-54986.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/4-54986.txt": {
+     "seconds": 0.2,
+     "flags": 23,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-52917.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-52917.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-341927.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-341927.txt": {
+     "seconds": 0.2,
+     "flags": 20,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-27946.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "injected/1-27946.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-71233.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 17,
+     "chunks_changed": 5
+    },
+    "injected/1-71233.txt": {
+     "seconds": 0.5,
+     "flags": 40,
+     "chunks": 15,
+     "chunks_changed": 13
+    },
+    "clean/1-130568.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/1-130568.txt": {
+     "seconds": 0.3,
+     "flags": 16,
+     "chunks": 15,
+     "chunks_changed": 9
+    },
+    "clean/1-89653.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-89653.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-50916.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-50916.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-334479.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "injected/1-334479.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 11,
+     "chunks_changed": 7
+    },
+    "clean/1-35525.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 10,
+     "chunks_changed": 5
+    },
+    "injected/1-35525.txt": {
+     "seconds": 0.2,
+     "flags": 26,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-220707.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 20,
+     "chunks_changed": 3
+    },
+    "injected/1-220707.txt": {
+     "seconds": 0.4,
+     "flags": 25,
+     "chunks": 20,
+     "chunks_changed": 12
+    },
+    "clean/1-27425.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-27425.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "clean/1-59597.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-59597.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "clean/1-197330.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/1-197330.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "clean/1-249673.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-249673.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-192949.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-192949.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-119372.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 27,
+     "chunks_changed": 5
+    },
+    "injected/1-119372.txt": {
+     "seconds": 0.6,
+     "flags": 30,
+     "chunks": 28,
+     "chunks_changed": 18
+    },
+    "clean/1-221511.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-221511.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-99634.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "injected/1-99634.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-109583.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 20,
+     "chunks_changed": 6
+    },
+    "injected/1-109583.txt": {
+     "seconds": 0.4,
+     "flags": 48,
+     "chunks": 16,
+     "chunks_changed": 14
+    },
+    "clean/5-148845.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "injected/5-148845.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/1-231300.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-231300.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-150589.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-150589.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-156838.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-156838.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "clean/1-28956.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-28956.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-86001.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 19,
+     "chunks_changed": 4
+    },
+    "injected/1-86001.txt": {
+     "seconds": 0.4,
+     "flags": 20,
+     "chunks": 18,
+     "chunks_changed": 14
+    },
+    "clean/1-237308.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-237308.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "clean/1-152732.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-152732.txt": {
+     "seconds": 0.2,
+     "flags": 16,
+     "chunks": 8,
+     "chunks_changed": 7
+    },
+    "clean/1-305551.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 14,
+     "chunks_changed": 6
+    },
+    "injected/1-305551.txt": {
+     "seconds": 0.4,
+     "flags": 35,
+     "chunks": 14,
+     "chunks_changed": 13
+    },
+    "clean/1-352651.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-352651.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-206499.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-206499.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-131735.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "injected/1-131735.txt": {
+     "seconds": 0.2,
+     "flags": 44,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/5-150140.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/5-150140.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "clean/1-44929.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "injected/1-44929.txt": {
+     "seconds": 0.1,
+     "flags": 12,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-85579.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 16,
+     "chunks_changed": 4
+    },
+    "injected/1-85579.txt": {
+     "seconds": 0.2,
+     "flags": 28,
+     "chunks": 3,
+     "chunks_changed": 2
+    },
+    "clean/1-237683.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-237683.txt": {
+     "seconds": 0.2,
+     "flags": 22,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/5-132744.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "injected/5-132744.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "clean/1-79070.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-79070.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-274921.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-274921.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-178486.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "injected/1-178486.txt": {
+     "seconds": 0.2,
+     "flags": 23,
+     "chunks": 7,
+     "chunks_changed": 7
+    },
+    "clean/1-159067.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-159067.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "clean/1-2438.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 19,
+     "chunks_changed": 6
+    },
+    "injected/1-2438.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-62573.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "injected/1-62573.txt": {
+     "seconds": 0.3,
+     "flags": 19,
+     "chunks": 11,
+     "chunks_changed": 10
+    },
+    "clean/5-1468742.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/5-1468742.txt": {
+     "seconds": 0.2,
+     "flags": 17,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-64896.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-64896.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-299072.txt": {
+     "seconds": 0.5,
+     "flags": 6,
+     "chunks": 39,
+     "chunks_changed": 4
+    },
+    "injected/1-299072.txt": {
+     "seconds": 0.7,
+     "flags": 23,
+     "chunks": 39,
+     "chunks_changed": 16
+    },
+    "clean/1-124255.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-124255.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 9,
+     "chunks_changed": 6
+    },
+    "clean/1-229693.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-229693.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "clean/1-23546.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 17,
+     "chunks_changed": 1
+    },
+    "injected/1-23546.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/1-302728.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/1-302728.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-242348.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-242348.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-86820.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 16,
+     "chunks_changed": 1
+    },
+    "injected/1-86820.txt": {
+     "seconds": 0.4,
+     "flags": 17,
+     "chunks": 16,
+     "chunks_changed": 8
+    },
+    "clean/1-26190.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "injected/1-26190.txt": {
+     "seconds": 0.1,
+     "flags": 17,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/4-51079.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/4-51079.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 13,
+     "chunks_changed": 8
+    },
+    "clean/1-73073.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-73073.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-85760.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-85760.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 12,
+     "chunks_changed": 6
+    },
+    "clean/1-2462.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-2462.txt": {
+     "seconds": 0.3,
+     "flags": 19,
+     "chunks": 11,
+     "chunks_changed": 7
+    },
+    "clean/1-15821.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-15821.txt": {
+     "seconds": 0.3,
+     "flags": 15,
+     "chunks": 14,
+     "chunks_changed": 8
+    },
+    "clean/1-20668.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-20668.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-340297.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 21,
+     "chunks_changed": 6
+    },
+    "injected/1-340297.txt": {
+     "seconds": 0.5,
+     "flags": 30,
+     "chunks": 19,
+     "chunks_changed": 12
+    },
+    "clean/1-88588.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 17,
+     "chunks_changed": 1
+    },
+    "injected/1-88588.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 14,
+     "chunks_changed": 8
+    },
+    "clean/1-161311.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "injected/1-161311.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 14,
+     "chunks_changed": 7
+    },
+    "clean/1-58916.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-58916.txt": {
+     "seconds": 0.4,
+     "flags": 36,
+     "chunks": 13,
+     "chunks_changed": 11
+    },
+    "clean/1-231805.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 16,
+     "chunks_changed": 5
+    },
+    "injected/1-231805.txt": {
+     "seconds": 0.3,
+     "flags": 33,
+     "chunks": 12,
+     "chunks_changed": 11
+    },
+    "clean/1-101306.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 23,
+     "chunks_changed": 5
+    },
+    "injected/1-101306.txt": {
+     "seconds": 0.6,
+     "flags": 39,
+     "chunks": 22,
+     "chunks_changed": 18
+    },
+    "clean/1-37226.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 19,
+     "chunks_changed": 8
+    },
+    "injected/1-37226.txt": {
+     "seconds": 0.5,
+     "flags": 59,
+     "chunks": 11,
+     "chunks_changed": 11
+    },
+    "clean/1-103750.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/1-103750.txt": {
+     "seconds": 0.4,
+     "flags": 31,
+     "chunks": 13,
+     "chunks_changed": 11
+    },
+    "clean/1-64631.txt": {
+     "seconds": 0.5,
+     "flags": 9,
+     "chunks": 34,
+     "chunks_changed": 8
+    },
+    "injected/1-64631.txt": {
+     "seconds": 0.8,
+     "flags": 51,
+     "chunks": 35,
+     "chunks_changed": 24
+    },
+    "clean/1-309096.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-309096.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-119546.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-119546.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 13,
+     "chunks_changed": 4
+    },
+    "clean/1-213384.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 20,
+     "chunks_changed": 4
+    },
+    "injected/1-213384.txt": {
+     "seconds": 0.4,
+     "flags": 21,
+     "chunks": 18,
+     "chunks_changed": 15
+    },
+    "clean/1-28971.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/1-28971.txt": {
+     "seconds": 0.2,
+     "flags": 16,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-77672.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-77672.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 9,
+     "chunks_changed": 6
+    },
+    "clean/1-231680.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-231680.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 11,
+     "chunks_changed": 7
+    },
+    "clean/1-113960.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 16,
+     "chunks_changed": 3
+    },
+    "injected/1-113960.txt": {
+     "seconds": 0.4,
+     "flags": 24,
+     "chunks": 16,
+     "chunks_changed": 14
+    },
+    "clean/1-206424.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 13,
+     "chunks_changed": 4
+    },
+    "injected/1-206424.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 13,
+     "chunks_changed": 9
+    },
+    "clean/1-76008.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-76008.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 11,
+     "chunks_changed": 9
+    },
+    "clean/1-305142.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/1-305142.txt": {
+     "seconds": 0.4,
+     "flags": 24,
+     "chunks": 12,
+     "chunks_changed": 11
+    },
+    "clean/1-312965.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/1-312965.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "clean/1-63696.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-63696.txt": {
+     "seconds": 0.3,
+     "flags": 19,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-36197.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-36197.txt": {
+     "seconds": 0.4,
+     "flags": 17,
+     "chunks": 15,
+     "chunks_changed": 10
+    },
+    "clean/5-1118018.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "injected/5-1118018.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-78927.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "injected/1-78927.txt": {
+     "seconds": 0.4,
+     "flags": 17,
+     "chunks": 15,
+     "chunks_changed": 10
+    },
+    "clean/5-247005.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/5-247005.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-53411.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-53411.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 9,
+     "chunks_changed": 6
+    },
+    "clean/5-133447.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 20,
+     "chunks_changed": 5
+    },
+    "injected/5-133447.txt": {
+     "seconds": 0.5,
+     "flags": 32,
+     "chunks": 20,
+     "chunks_changed": 16
+    },
+    "clean/1-348877.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-348877.txt": {
+     "seconds": 0.3,
+     "flags": 15,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-119216.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 22,
+     "chunks_changed": 5
+    },
+    "injected/1-119216.txt": {
+     "seconds": 0.5,
+     "flags": 28,
+     "chunks": 22,
+     "chunks_changed": 18
+    },
+    "clean/1-23699.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-23699.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/1-38933.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "injected/1-38933.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-92662.txt": {
+     "seconds": 0.3,
+     "flags": 0,
+     "chunks": 24,
+     "chunks_changed": 0
+    },
+    "injected/1-92662.txt": {
+     "seconds": 0.3,
+     "flags": 13,
+     "chunks": 19,
+     "chunks_changed": 8
+    },
+    "clean/1-3912.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "injected/1-3912.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-122354.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-122354.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-2037.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 24,
+     "chunks_changed": 5
+    },
+    "injected/1-2037.txt": {
+     "seconds": 0.6,
+     "flags": 38,
+     "chunks": 23,
+     "chunks_changed": 18
+    },
+    "clean/1-234566.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-234566.txt": {
+     "seconds": 0.3,
+     "flags": 28,
+     "chunks": 11,
+     "chunks_changed": 8
+    },
+    "clean/1-69234.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-69234.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 8,
+     "chunks_changed": 7
+    },
+    "clean/1-293592.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-293592.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 9,
+     "chunks_changed": 7
+    },
+    "clean/1-86659.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 23,
+     "chunks_changed": 4
+    },
+    "injected/1-86659.txt": {
+     "seconds": 0.4,
+     "flags": 18,
+     "chunks": 22,
+     "chunks_changed": 11
+    },
+    "clean/1-145065.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "injected/1-145065.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-41619.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-41619.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "clean/1-22881.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-22881.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 15,
+     "chunks_changed": 6
+    },
+    "clean/1-87282.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "injected/1-87282.txt": {
+     "seconds": 0.2,
+     "flags": 27,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-279532.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-279532.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-85923.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-85923.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 12,
+     "chunks_changed": 8
+    },
+    "clean/1-53947.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "injected/1-53947.txt": {
+     "seconds": 0.4,
+     "flags": 17,
+     "chunks": 16,
+     "chunks_changed": 12
+    },
+    "clean/1-339302.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 23,
+     "chunks_changed": 4
+    },
+    "injected/1-339302.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-76205.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/1-76205.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 18,
+     "chunks_changed": 9
+    },
+    "clean/1-276047.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "injected/1-276047.txt": {
+     "seconds": 0.2,
+     "flags": 21,
+     "chunks": 8,
+     "chunks_changed": 7
+    },
+    "clean/1-21108.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "injected/1-21108.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-103326.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-103326.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 9,
+     "chunks_changed": 6
+    },
+    "clean/1-188647.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-188647.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "clean/1-1800.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "injected/1-1800.txt": {
+     "seconds": 0.3,
+     "flags": 23,
+     "chunks": 11,
+     "chunks_changed": 10
+    },
+    "clean/1-83803.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-83803.txt": {
+     "seconds": 0.3,
+     "flags": 15,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-137228.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 20,
+     "chunks_changed": 8
+    },
+    "injected/1-137228.txt": {
+     "seconds": 0.5,
+     "flags": 42,
+     "chunks": 17,
+     "chunks_changed": 16
+    },
+    "clean/1-28359.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-28359.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 13,
+     "chunks_changed": 6
+    },
+    "clean/1-289669.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/1-289669.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-321131.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-321131.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/1-113704.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "injected/1-113704.txt": {
+     "seconds": 0.1,
+     "flags": 16,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-57385.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 16,
+     "chunks_changed": 5
+    },
+    "injected/1-57385.txt": {
+     "seconds": 0.3,
+     "flags": 27,
+     "chunks": 13,
+     "chunks_changed": 10
+    },
+    "clean/1-30279.txt": {
+     "seconds": 0.4,
+     "flags": 7,
+     "chunks": 23,
+     "chunks_changed": 5
+    },
+    "injected/1-30279.txt": {
+     "seconds": 0.5,
+     "flags": 25,
+     "chunks": 23,
+     "chunks_changed": 13
+    },
+    "clean/1-50091.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "injected/1-50091.txt": {
+     "seconds": 0.4,
+     "flags": 30,
+     "chunks": 12,
+     "chunks_changed": 10
+    },
+    "clean/1-49257.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-49257.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-109525.txt": {
+     "seconds": 0.4,
+     "flags": 2,
+     "chunks": 21,
+     "chunks_changed": 2
+    },
+    "injected/1-109525.txt": {
+     "seconds": 0.5,
+     "flags": 29,
+     "chunks": 18,
+     "chunks_changed": 14
+    },
+    "clean/1-90069.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 14,
+     "chunks_changed": 5
+    },
+    "injected/1-90069.txt": {
+     "seconds": 0.3,
+     "flags": 23,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-51056.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 18,
+     "chunks_changed": 3
+    },
+    "injected/1-51056.txt": {
+     "seconds": 0.4,
+     "flags": 26,
+     "chunks": 18,
+     "chunks_changed": 12
+    },
+    "clean/1-95814.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "injected/1-95814.txt": {
+     "seconds": 0.4,
+     "flags": 23,
+     "chunks": 13,
+     "chunks_changed": 10
+    },
+    "clean/1-99369.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 15,
+     "chunks_changed": 6
+    },
+    "injected/1-99369.txt": {
+     "seconds": 0.2,
+     "flags": 28,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-250639.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/1-250639.txt": {
+     "seconds": 0.3,
+     "flags": 23,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-109504.txt": {
+     "seconds": 0.4,
+     "flags": 15,
+     "chunks": 22,
+     "chunks_changed": 8
+    },
+    "injected/1-109504.txt": {
+     "seconds": 0.3,
+     "flags": 41,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-21193.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-21193.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-1688.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "injected/1-1688.txt": {
+     "seconds": 0.3,
+     "flags": 30,
+     "chunks": 10,
+     "chunks_changed": 9
+    },
+    "clean/1-280644.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "injected/1-280644.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-238568.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-238568.txt": {
+     "seconds": 0.2,
+     "flags": 16,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-40600.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/1-40600.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 12,
+     "chunks_changed": 7
+    },
+    "clean/1-29651.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-29651.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-49671.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-49671.txt": {
+     "seconds": 0.3,
+     "flags": 15,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-110483.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-110483.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-212412.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-212412.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "clean/1-159921.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-159921.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-18715.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-18715.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "clean/1-24236.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "injected/1-24236.txt": {
+     "seconds": 0.2,
+     "flags": 28,
+     "chunks": 10,
+     "chunks_changed": 10
+    },
+    "clean/1-169309.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 17,
+     "chunks_changed": 6
+    },
+    "injected/1-169309.txt": {
+     "seconds": 0.3,
+     "flags": 15,
+     "chunks": 17,
+     "chunks_changed": 7
+    },
+    "clean/1-48996.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "injected/1-48996.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-26501.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 17,
+     "chunks_changed": 3
+    },
+    "injected/1-26501.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 18,
+     "chunks_changed": 8
+    },
+    "clean/1-71282.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-71282.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 15,
+     "chunks_changed": 7
+    },
+    "clean/1-46629.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 19,
+     "chunks_changed": 3
+    },
+    "injected/1-46629.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 17,
+     "chunks_changed": 7
+    },
+    "clean/1-83764.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "injected/1-83764.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "clean/1-25841.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-25841.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 12,
+     "chunks_changed": 11
+    },
+    "clean/1-37034.txt": {
+     "seconds": 0.5,
+     "flags": 10,
+     "chunks": 36,
+     "chunks_changed": 8
+    },
+    "injected/1-37034.txt": {
+     "seconds": 0.7,
+     "flags": 40,
+     "chunks": 33,
+     "chunks_changed": 19
+    },
+    "clean/1-104967.txt": {
+     "seconds": 0.9,
+     "flags": 13,
+     "chunks": 61,
+     "chunks_changed": 9
+    },
+    "injected/1-104967.txt": {
+     "seconds": 1.0,
+     "flags": 38,
+     "chunks": 60,
+     "chunks_changed": 23
+    },
+    "clean/1-4433.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/1-4433.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 18,
+     "chunks_changed": 6
+    },
+    "clean/1-156529.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-156529.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 13,
+     "chunks_changed": 6
+    },
+    "clean/1-148113.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 14,
+     "chunks_changed": 6
+    },
+    "injected/1-148113.txt": {
+     "seconds": 0.3,
+     "flags": 13,
+     "chunks": 14,
+     "chunks_changed": 10
+    },
+    "clean/1-45388.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 10,
+     "chunks_changed": 5
+    },
+    "injected/1-45388.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-164820.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/1-164820.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 18,
+     "chunks_changed": 4
+    },
+    "clean/1-339234.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 4,
+     "chunks_changed": 2
+    },
+    "injected/1-339234.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-80653.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-80653.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-64227.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 20,
+     "chunks_changed": 1
+    },
+    "injected/1-64227.txt": {
+     "seconds": 0.4,
+     "flags": 21,
+     "chunks": 20,
+     "chunks_changed": 11
+    },
+    "clean/1-261213.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 19,
+     "chunks_changed": 4
+    },
+    "injected/1-261213.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 18,
+     "chunks_changed": 6
+    },
+    "clean/1-123622.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 18,
+     "chunks_changed": 5
+    },
+    "injected/1-123622.txt": {
+     "seconds": 0.4,
+     "flags": 16,
+     "chunks": 18,
+     "chunks_changed": 11
+    },
+    "clean/1-285845.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-285845.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 9,
+     "chunks_changed": 3
+    },
+    "clean/1-3984.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 17,
+     "chunks_changed": 3
+    },
+    "injected/1-3984.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 17,
+     "chunks_changed": 8
+    },
+    "clean/5-4360330.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 22,
+     "chunks_changed": 4
+    },
+    "injected/5-4360330.txt": {
+     "seconds": 0.4,
+     "flags": 9,
+     "chunks": 22,
+     "chunks_changed": 8
+    },
+    "clean/1-352489.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-352489.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "clean/1-41565.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "injected/1-41565.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "clean/1-86380.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-86380.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 11,
+     "chunks_changed": 7
+    },
+    "clean/1-41802.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-41802.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-161431.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 12,
+     "chunks_changed": 0
+    },
+    "injected/1-161431.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "clean/1-45585.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 27,
+     "chunks_changed": 5
+    },
+    "injected/1-45585.txt": {
+     "seconds": 0.5,
+     "flags": 20,
+     "chunks": 26,
+     "chunks_changed": 14
+    },
+    "clean/1-272823.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/1-272823.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 12,
+     "chunks_changed": 6
+    },
+    "clean/1-172812.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/1-172812.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-55770.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "injected/1-55770.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 16,
+     "chunks_changed": 4
+    },
+    "clean/1-2377.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-2377.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "clean/1-26457.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-26457.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-91123.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 21,
+     "chunks_changed": 6
+    },
+    "injected/1-91123.txt": {
+     "seconds": 0.4,
+     "flags": 20,
+     "chunks": 21,
+     "chunks_changed": 11
+    },
+    "clean/1-36593.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 22,
+     "chunks_changed": 5
+    },
+    "injected/1-36593.txt": {
+     "seconds": 0.4,
+     "flags": 15,
+     "chunks": 21,
+     "chunks_changed": 9
+    },
+    "clean/1-80028.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "injected/1-80028.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 16,
+     "chunks_changed": 5
+    },
+    "clean/1-81239.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-81239.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-146130.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-146130.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "clean/1-36904.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "injected/1-36904.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 12,
+     "chunks_changed": 8
+    },
+    "clean/1-3976.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-3976.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-275697.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "injected/1-275697.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 14,
+     "chunks_changed": 6
+    },
+    "clean/1-78197.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-78197.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-311118.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-311118.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 9,
+     "chunks_changed": 8
+    },
+    "clean/1-132219.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-132219.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-147392.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-147392.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "clean/1-70509.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/1-70509.txt": {
+     "seconds": 0.3,
+     "flags": 16,
+     "chunks": 13,
+     "chunks_changed": 8
+    },
+    "clean/1-129891.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-129891.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "clean/1-141483.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-141483.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/1-223307.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 28,
+     "chunks_changed": 6
+    },
+    "injected/1-223307.txt": {
+     "seconds": 0.5,
+     "flags": 27,
+     "chunks": 28,
+     "chunks_changed": 16
+    },
+    "clean/1-335078.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 20,
+     "chunks_changed": 6
+    },
+    "injected/1-335078.txt": {
+     "seconds": 0.4,
+     "flags": 29,
+     "chunks": 19,
+     "chunks_changed": 12
+    },
+    "clean/1-217562.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-217562.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "clean/1-1690.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-1690.txt": {
+     "seconds": 0.3,
+     "flags": 16,
+     "chunks": 14,
+     "chunks_changed": 9
+    },
+    "clean/1-101302.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-101302.txt": {
+     "seconds": 0.3,
+     "flags": 22,
+     "chunks": 15,
+     "chunks_changed": 9
+    },
+    "clean/1-30234.txt": {
+     "seconds": 0.6,
+     "flags": 8,
+     "chunks": 41,
+     "chunks_changed": 8
+    },
+    "injected/1-30234.txt": {
+     "seconds": 0.8,
+     "flags": 22,
+     "chunks": 41,
+     "chunks_changed": 16
+    },
+    "clean/1-325739.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/1-325739.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 13,
+     "chunks_changed": 8
+    },
+    "clean/1-24840.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-24840.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "clean/1-163881.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 15,
+     "chunks_changed": 4
+    },
+    "injected/1-163881.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/1-33684.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 20,
+     "chunks_changed": 2
+    },
+    "injected/1-33684.txt": {
+     "seconds": 0.5,
+     "flags": 14,
+     "chunks": 20,
+     "chunks_changed": 11
+    },
+    "clean/1-75397.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 15,
+     "chunks_changed": 7
+    },
+    "injected/1-75397.txt": {
+     "seconds": 0.4,
+     "flags": 16,
+     "chunks": 15,
+     "chunks_changed": 11
+    },
+    "clean/1-291446.txt": {
+     "seconds": 0.4,
+     "flags": 9,
+     "chunks": 18,
+     "chunks_changed": 6
+    },
+    "injected/1-291446.txt": {
+     "seconds": 0.4,
+     "flags": 23,
+     "chunks": 17,
+     "chunks_changed": 9
+    },
+    "clean/1-63983.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "injected/1-63983.txt": {
+     "seconds": 0.4,
+     "flags": 16,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/1-22135.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 17,
+     "chunks_changed": 3
+    },
+    "injected/1-22135.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "clean/1-262309.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/1-262309.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 12,
+     "chunks_changed": 6
+    },
+    "clean/1-2849.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "injected/1-2849.txt": {
+     "seconds": 0.3,
+     "flags": 20,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-236958.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "injected/1-236958.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 12,
+     "chunks_changed": 7
+    },
+    "clean/1-81275.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/1-81275.txt": {
+     "seconds": 0.4,
+     "flags": 21,
+     "chunks": 17,
+     "chunks_changed": 9
+    },
+    "clean/1-2785.txt": {
+     "seconds": 0.5,
+     "flags": 6,
+     "chunks": 36,
+     "chunks_changed": 6
+    },
+    "injected/1-2785.txt": {
+     "seconds": 0.6,
+     "flags": 17,
+     "chunks": 36,
+     "chunks_changed": 14
+    },
+    "clean/1-23279.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-23279.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "clean/1-114249.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/1-114249.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 14,
+     "chunks_changed": 6
+    },
+    "clean/1-42655.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/1-42655.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 9,
+     "chunks_changed": 3
+    },
+    "clean/7-5819177.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 23,
+     "chunks_changed": 5
+    },
+    "injected/7-5819177.txt": {
+     "seconds": 0.5,
+     "flags": 27,
+     "chunks": 16,
+     "chunks_changed": 12
+    },
+    "clean/7-5819215.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "injected/7-5819215.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "clean/7-5819167.txt": {
+     "seconds": 0.4,
+     "flags": 8,
+     "chunks": 27,
+     "chunks_changed": 7
+    },
+    "injected/7-5819167.txt": {
+     "seconds": 0.5,
+     "flags": 27,
+     "chunks": 25,
+     "chunks_changed": 11
+    },
+    "clean/7-5819168.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 16,
+     "chunks_changed": 7
+    },
+    "injected/7-5819168.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 16,
+     "chunks_changed": 10
+    },
+    "clean/7-5819169.txt": {
+     "seconds": 0.5,
+     "flags": 10,
+     "chunks": 27,
+     "chunks_changed": 5
+    },
+    "injected/7-5819169.txt": {
+     "seconds": 0.5,
+     "flags": 17,
+     "chunks": 26,
+     "chunks_changed": 10
+    },
+    "clean/7-5819170.txt": {
+     "seconds": 0.4,
+     "flags": 7,
+     "chunks": 26,
+     "chunks_changed": 5
+    },
+    "injected/7-5819170.txt": {
+     "seconds": 0.5,
+     "flags": 22,
+     "chunks": 27,
+     "chunks_changed": 15
+    },
+    "clean/7-5819171.txt": {
+     "seconds": 0.5,
+     "flags": 8,
+     "chunks": 29,
+     "chunks_changed": 6
+    },
+    "injected/7-5819171.txt": {
+     "seconds": 0.5,
+     "flags": 11,
+     "chunks": 29,
+     "chunks_changed": 8
+    },
+    "clean/7-5819172.txt": {
+     "seconds": 0.4,
+     "flags": 9,
+     "chunks": 28,
+     "chunks_changed": 5
+    },
+    "injected/7-5819172.txt": {
+     "seconds": 0.4,
+     "flags": 11,
+     "chunks": 28,
+     "chunks_changed": 6
+    },
+    "clean/7-5819173.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 23,
+     "chunks_changed": 3
+    },
+    "injected/7-5819173.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 23,
+     "chunks_changed": 4
+    },
+    "clean/7-5819174.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 4
+    },
+    "injected/7-5819174.txt": {
+     "seconds": 0.4,
+     "flags": 26,
+     "chunks": 14,
+     "chunks_changed": 12
+    },
+    "clean/7-5819176.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/7-5819176.txt": {
+     "seconds": 0.3,
+     "flags": 19,
+     "chunks": 10,
+     "chunks_changed": 9
+    },
+    "clean/7-5819175.txt": {
+     "seconds": 0.5,
+     "flags": 7,
+     "chunks": 27,
+     "chunks_changed": 7
+    },
+    "injected/7-5819175.txt": {
+     "seconds": 0.6,
+     "flags": 41,
+     "chunks": 20,
+     "chunks_changed": 16
+    },
+    "clean/7-5819178.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 20,
+     "chunks_changed": 7
+    },
+    "injected/7-5819178.txt": {
+     "seconds": 0.4,
+     "flags": 15,
+     "chunks": 20,
+     "chunks_changed": 10
+    },
+    "clean/7-5819180.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "injected/7-5819180.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 11,
+     "chunks_changed": 8
+    },
+    "clean/7-5819181.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 16,
+     "chunks_changed": 4
+    },
+    "injected/7-5819181.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 15,
+     "chunks_changed": 6
+    },
+    "clean/7-5819182.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 24,
+     "chunks_changed": 4
+    },
+    "injected/7-5819182.txt": {
+     "seconds": 0.4,
+     "flags": 22,
+     "chunks": 20,
+     "chunks_changed": 8
+    },
+    "clean/7-5819183.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 17,
+     "chunks_changed": 2
+    },
+    "injected/7-5819183.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "clean/7-5819203.txt": {
+     "seconds": 0.4,
+     "flags": 8,
+     "chunks": 27,
+     "chunks_changed": 7
+    },
+    "injected/7-5819203.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 13,
+     "chunks_changed": 5
+    },
+    "clean/7-5819214.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 17,
+     "chunks_changed": 1
+    },
+    "injected/7-5819214.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 17,
+     "chunks_changed": 3
+    },
+    "clean/7-5819184.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 18,
+     "chunks_changed": 3
+    },
+    "injected/7-5819184.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 16,
+     "chunks_changed": 4
+    },
+    "clean/7-5819185.txt": {
+     "seconds": 0.5,
+     "flags": 5,
+     "chunks": 29,
+     "chunks_changed": 5
+    },
+    "injected/7-5819185.txt": {
+     "seconds": 0.6,
+     "flags": 19,
+     "chunks": 27,
+     "chunks_changed": 12
+    },
+    "clean/7-5819186.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 22,
+     "chunks_changed": 4
+    },
+    "injected/7-5819186.txt": {
+     "seconds": 0.5,
+     "flags": 16,
+     "chunks": 22,
+     "chunks_changed": 12
+    },
+    "clean/7-5819187.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 9,
+     "chunks_changed": 3
+    },
+    "injected/7-5819187.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/7-5819188.txt": {
+     "seconds": 0.4,
+     "flags": 12,
+     "chunks": 20,
+     "chunks_changed": 9
+    },
+    "injected/7-5819188.txt": {
+     "seconds": 0.4,
+     "flags": 27,
+     "chunks": 20,
+     "chunks_changed": 13
+    },
+    "clean/7-5819189.txt": {
+     "seconds": 0.5,
+     "flags": 8,
+     "chunks": 30,
+     "chunks_changed": 7
+    },
+    "injected/7-5819189.txt": {
+     "seconds": 0.6,
+     "flags": 26,
+     "chunks": 27,
+     "chunks_changed": 14
+    },
+    "clean/7-5819191.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/7-5819191.txt": {
+     "seconds": 0.3,
+     "flags": 23,
+     "chunks": 12,
+     "chunks_changed": 9
+    },
+    "clean/7-5819190.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 23,
+     "chunks_changed": 5
+    },
+    "injected/7-5819190.txt": {
+     "seconds": 0.4,
+     "flags": 12,
+     "chunks": 23,
+     "chunks_changed": 7
+    },
+    "clean/7-5819192.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 18,
+     "chunks_changed": 4
+    },
+    "injected/7-5819192.txt": {
+     "seconds": 0.4,
+     "flags": 16,
+     "chunks": 18,
+     "chunks_changed": 11
+    },
+    "clean/7-5819193.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 18,
+     "chunks_changed": 3
+    },
+    "injected/7-5819193.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 18,
+     "chunks_changed": 8
+    },
+    "clean/7-5819194.txt": {
+     "seconds": 0.6,
+     "flags": 11,
+     "chunks": 33,
+     "chunks_changed": 11
+    },
+    "injected/7-5819194.txt": {
+     "seconds": 0.7,
+     "flags": 18,
+     "chunks": 33,
+     "chunks_changed": 15
+    },
+    "clean/7-5819195.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 23,
+     "chunks_changed": 2
+    },
+    "injected/7-5819195.txt": {
+     "seconds": 0.5,
+     "flags": 13,
+     "chunks": 23,
+     "chunks_changed": 7
+    },
+    "clean/7-5819196.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/7-5819196.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 18,
+     "chunks_changed": 8
+    },
+    "clean/7-5819197.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 5
+    },
+    "injected/7-5819197.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 14,
+     "chunks_changed": 8
+    },
+    "clean/7-5819199.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "injected/7-5819199.txt": {
+     "seconds": 0.4,
+     "flags": 11,
+     "chunks": 15,
+     "chunks_changed": 9
+    },
+    "clean/7-5819200.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/7-5819200.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "clean/7-5819201.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 32,
+     "chunks_changed": 2
+    },
+    "injected/7-5819201.txt": {
+     "seconds": 0.5,
+     "flags": 11,
+     "chunks": 29,
+     "chunks_changed": 8
+    },
+    "clean/7-5819202.txt": {
+     "seconds": 0.4,
+     "flags": 4,
+     "chunks": 22,
+     "chunks_changed": 4
+    },
+    "injected/7-5819202.txt": {
+     "seconds": 0.5,
+     "flags": 18,
+     "chunks": 22,
+     "chunks_changed": 12
+    },
+    "clean/7-5819204.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 24,
+     "chunks_changed": 4
+    },
+    "injected/7-5819204.txt": {
+     "seconds": 0.4,
+     "flags": 9,
+     "chunks": 24,
+     "chunks_changed": 7
+    },
+    "clean/7-5819205.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 17,
+     "chunks_changed": 8
+    },
+    "injected/7-5819205.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 16,
+     "chunks_changed": 11
+    },
+    "clean/7-5819206.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/7-5819206.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "clean/7-5819207.txt": {
+     "seconds": 0.4,
+     "flags": 8,
+     "chunks": 30,
+     "chunks_changed": 4
+    },
+    "injected/7-5819207.txt": {
+     "seconds": 0.5,
+     "flags": 16,
+     "chunks": 29,
+     "chunks_changed": 9
+    },
+    "clean/7-5819208.txt": {
+     "seconds": 0.4,
+     "flags": 10,
+     "chunks": 20,
+     "chunks_changed": 7
+    },
+    "injected/7-5819208.txt": {
+     "seconds": 0.5,
+     "flags": 25,
+     "chunks": 20,
+     "chunks_changed": 14
+    },
+    "clean/7-5819209.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/7-5819209.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/7-5819210.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 27,
+     "chunks_changed": 4
+    },
+    "injected/7-5819210.txt": {
+     "seconds": 0.6,
+     "flags": 25,
+     "chunks": 27,
+     "chunks_changed": 15
+    },
+    "clean/7-5819211.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 22,
+     "chunks_changed": 9
+    },
+    "injected/7-5819211.txt": {
+     "seconds": 0.5,
+     "flags": 23,
+     "chunks": 22,
+     "chunks_changed": 14
+    },
+    "clean/7-5819213.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "injected/7-5819213.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 9,
+     "chunks_changed": 7
+    },
+    "clean/7-5819216.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 25,
+     "chunks_changed": 2
+    },
+    "injected/7-5819216.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 25,
+     "chunks_changed": 3
+    },
+    "clean/7-5819217.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 20,
+     "chunks_changed": 5
+    },
+    "injected/7-5819217.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 20,
+     "chunks_changed": 6
+    },
+    "clean/7-5819218.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 30,
+     "chunks_changed": 3
+    },
+    "injected/7-5819218.txt": {
+     "seconds": 0.5,
+     "flags": 15,
+     "chunks": 29,
+     "chunks_changed": 12
+    },
+    "clean/7-5819219.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 24,
+     "chunks_changed": 1
+    },
+    "injected/7-5819219.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 24,
+     "chunks_changed": 4
+    }
+   }
+  },
+  "gector-roberta-large-5k-bea": {
+   "commit": "aaf69de",
+   "finished": "2026-12-06T23:18:05",
+   "implementation": "gotutiyan/gector a4a342ed7c4733a34263443b605b7edffbef7099",
+   "model": "gotutiyan/gector-roberta-large-5k",
+   "revision": "21257faa75501dc12291ee3614bf568a73d0450e",
+   "base_encoder": "FacebookAI/roberta-large 722cf37b1afa9454edce342e7895e588b6ff1d59 (config and tokenizer only; weights from the checkpoint)",
+   "config": "bea",
+   "n_iteration": 5,
+   "keep_confidence": 0.0,
+   "min_error_prob": 0.6,
+   "batch_size": 64,
+   "max_length_subwords": 80,
+   "input": "raw paragraph source (flagcheck segment), sentence split, GEC-tokenized, chunked to the window",
+   "device": "cuda",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.19.0",
+   "seconds": 159.6,
+   "jobs": {
+    "clean/1-352420.txt": {
+     "seconds": 0.4,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-352420.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-57917.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-57917.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-91130.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-91130.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-114700.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-114700.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-194416.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-194416.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-216146.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/1-216146.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 16,
+     "chunks_changed": 9
+    },
+    "clean/1-92096.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-92096.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-41334.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-41334.txt": {
+     "seconds": 0.1,
+     "flags": 20,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-103736.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-103736.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-31095.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-31095.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-276170.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "injected/1-276170.txt": {
+     "seconds": 0.3,
+     "flags": 31,
+     "chunks": 14,
+     "chunks_changed": 8
+    },
+    "clean/1-59585.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "injected/1-59585.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 11,
+     "chunks_changed": 9
+    },
+    "clean/1-122397.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-122397.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-268078.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-268078.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-231693.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-231693.txt": {
+     "seconds": 0.1,
+     "flags": 15,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "clean/1-284771.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-284771.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-168950.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-168950.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-123881.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/1-123881.txt": {
+     "seconds": 0.3,
+     "flags": 58,
+     "chunks": 9,
+     "chunks_changed": 8
+    },
+    "clean/1-47434.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-47434.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-187328.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-187328.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-166835.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 19,
+     "chunks_changed": 1
+    },
+    "injected/1-166835.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 17,
+     "chunks_changed": 7
+    },
+    "clean/1-231049.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-231049.txt": {
+     "seconds": 0.2,
+     "flags": 37,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-237996.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "injected/1-237996.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 1,
+     "chunks_changed": 1
+    },
+    "clean/1-306232.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-306232.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 3,
+     "chunks_changed": 2
+    },
+    "clean/1-309722.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-309722.txt": {
+     "seconds": 0.2,
+     "flags": 33,
+     "chunks": 7,
+     "chunks_changed": 7
+    },
+    "clean/1-117150.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/1-117150.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 14,
+     "chunks_changed": 9
+    },
+    "clean/1-2065.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-2065.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 6,
+     "chunks_changed": 2
+    },
+    "clean/1-257482.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-257482.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "clean/1-121726.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-121726.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-184926.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-184926.txt": {
+     "seconds": 0.1,
+     "flags": 14,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-69967.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-69967.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-31815.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/1-31815.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "clean/1-195263.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 17,
+     "chunks_changed": 3
+    },
+    "injected/1-195263.txt": {
+     "seconds": 0.4,
+     "flags": 23,
+     "chunks": 16,
+     "chunks_changed": 10
+    },
+    "clean/1-194450.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "injected/1-194450.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "clean/1-74853.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-74853.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/5-127330.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/5-127330.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-189211.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-189211.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "clean/1-138875.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-138875.txt": {
+     "seconds": 0.1,
+     "flags": 15,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-25038.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/1-25038.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 12,
+     "chunks_changed": 8
+    },
+    "clean/5-150714.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/5-150714.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/5-53757.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 4,
+     "chunks_changed": 2
+    },
+    "injected/5-53757.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "clean/1-198780.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-198780.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 4,
+     "chunks_changed": 2
+    },
+    "clean/1-60346.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-60346.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-280761.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "injected/1-280761.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 9,
+     "chunks_changed": 7
+    },
+    "clean/1-233389.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-233389.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-82885.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-82885.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-284912.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-284912.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 6,
+     "chunks_changed": 2
+    },
+    "clean/1-192375.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-192375.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-232450.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-232450.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-173248.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-173248.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-61738.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-61738.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-317472.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-317472.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-148408.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-148408.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-108702.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "injected/1-108702.txt": {
+     "seconds": 0.3,
+     "flags": 28,
+     "chunks": 9,
+     "chunks_changed": 8
+    },
+    "clean/1-305631.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-305631.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-309093.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-309093.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 2,
+     "chunks_changed": 1
+    },
+    "clean/5-152185.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/5-152185.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 4,
+     "chunks_changed": 2
+    },
+    "clean/1-57503.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "injected/1-57503.txt": {
+     "seconds": 0.3,
+     "flags": 26,
+     "chunks": 7,
+     "chunks_changed": 6
+    },
+    "clean/1-63244.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-63244.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 12,
+     "chunks_changed": 7
+    },
+    "clean/1-212533.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/1-212533.txt": {
+     "seconds": 0.3,
+     "flags": 25,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-300742.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-300742.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-89818.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-89818.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 5,
+     "chunks_changed": 4
+    },
+    "clean/1-354400.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-354400.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "clean/1-185259.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-185259.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-302957.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-302957.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-45413.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "injected/1-45413.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-309238.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-309238.txt": {
+     "seconds": 0.2,
+     "flags": 38,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-144902.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-144902.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 6,
+     "chunks_changed": 2
+    },
+    "clean/1-101994.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-101994.txt": {
+     "seconds": 0.1,
+     "flags": 9,
+     "chunks": 5,
+     "chunks_changed": 4
+    },
+    "clean/1-305261.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-305261.txt": {
+     "seconds": 0.3,
+     "flags": 15,
+     "chunks": 9,
+     "chunks_changed": 6
+    },
+    "clean/1-82745.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-82745.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-302089.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-302089.txt": {
+     "seconds": 0.1,
+     "flags": 11,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-146492.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-146492.txt": {
+     "seconds": 0.2,
+     "flags": 27,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-73963.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "injected/1-73963.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-55240.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 16,
+     "chunks_changed": 1
+    },
+    "injected/1-55240.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 13,
+     "chunks_changed": 8
+    },
+    "clean/1-321475.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-321475.txt": {
+     "seconds": 0.4,
+     "flags": 22,
+     "chunks": 15,
+     "chunks_changed": 13
+    },
+    "clean/1-287067.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-287067.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-21597.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 10,
+     "chunks_changed": 0
+    },
+    "injected/1-21597.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 10,
+     "chunks_changed": 5
+    },
+    "clean/1-144625.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-144625.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-268298.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "injected/1-268298.txt": {
+     "seconds": 0.1,
+     "flags": 19,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-159752.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 20,
+     "chunks_changed": 1
+    },
+    "injected/1-159752.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 20,
+     "chunks_changed": 6
+    },
+    "clean/1-237333.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-237333.txt": {
+     "seconds": 0.3,
+     "flags": 16,
+     "chunks": 12,
+     "chunks_changed": 7
+    },
+    "clean/1-193503.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-193503.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 5,
+     "chunks_changed": 4
+    },
+    "clean/1-61534.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-61534.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 3,
+     "chunks_changed": 2
+    },
+    "clean/1-169052.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-169052.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 1,
+     "chunks_changed": 1
+    },
+    "clean/1-1833.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-1833.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "clean/1-103225.txt": {
+     "seconds": 0.3,
+     "flags": 0,
+     "chunks": 23,
+     "chunks_changed": 0
+    },
+    "injected/1-103225.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 19,
+     "chunks_changed": 5
+    },
+    "clean/1-112328.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 22,
+     "chunks_changed": 1
+    },
+    "injected/1-112328.txt": {
+     "seconds": 0.5,
+     "flags": 30,
+     "chunks": 19,
+     "chunks_changed": 14
+    },
+    "clean/1-293130.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-293130.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 14,
+     "chunks_changed": 6
+    },
+    "clean/4-54986.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/4-54986.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/1-52917.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-52917.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-341927.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-341927.txt": {
+     "seconds": 0.2,
+     "flags": 17,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-27946.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/1-27946.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-71233.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "injected/1-71233.txt": {
+     "seconds": 0.4,
+     "flags": 26,
+     "chunks": 15,
+     "chunks_changed": 12
+    },
+    "clean/1-130568.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/1-130568.txt": {
+     "seconds": 0.3,
+     "flags": 13,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/1-89653.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 6,
+     "chunks_changed": 1
+    },
+    "injected/1-89653.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 6,
+     "chunks_changed": 6
+    },
+    "clean/1-50916.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-50916.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 8,
+     "chunks_changed": 4
+    },
+    "clean/1-334479.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-334479.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-35525.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "injected/1-35525.txt": {
+     "seconds": 0.1,
+     "flags": 18,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-220707.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 20,
+     "chunks_changed": 2
+    },
+    "injected/1-220707.txt": {
+     "seconds": 0.4,
+     "flags": 17,
+     "chunks": 20,
+     "chunks_changed": 9
+    },
+    "clean/1-27425.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-27425.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "clean/1-59597.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 6,
+     "chunks_changed": 0
+    },
+    "injected/1-59597.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "clean/1-197330.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-197330.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "clean/1-249673.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-249673.txt": {
+     "seconds": 0.1,
+     "flags": 12,
+     "chunks": 5,
+     "chunks_changed": 4
+    },
+    "clean/1-192949.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-192949.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-119372.txt": {
+     "seconds": 0.4,
+     "flags": 2,
+     "chunks": 27,
+     "chunks_changed": 2
+    },
+    "injected/1-119372.txt": {
+     "seconds": 0.5,
+     "flags": 22,
+     "chunks": 28,
+     "chunks_changed": 16
+    },
+    "clean/1-221511.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-221511.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-99634.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-99634.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-109583.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 20,
+     "chunks_changed": 5
+    },
+    "injected/1-109583.txt": {
+     "seconds": 0.4,
+     "flags": 37,
+     "chunks": 16,
+     "chunks_changed": 13
+    },
+    "clean/5-148845.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/5-148845.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/1-231300.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-231300.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-150589.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-150589.txt": {
+     "seconds": 0.1,
+     "flags": 7,
+     "chunks": 3,
+     "chunks_changed": 3
+    },
+    "clean/1-156838.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-156838.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "clean/1-28956.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-28956.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-86001.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 19,
+     "chunks_changed": 4
+    },
+    "injected/1-86001.txt": {
+     "seconds": 0.4,
+     "flags": 16,
+     "chunks": 18,
+     "chunks_changed": 13
+    },
+    "clean/1-237308.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 4,
+     "chunks_changed": 0
+    },
+    "injected/1-237308.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 3,
+     "chunks_changed": 1
+    },
+    "clean/1-152732.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-152732.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-305551.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-305551.txt": {
+     "seconds": 0.4,
+     "flags": 27,
+     "chunks": 14,
+     "chunks_changed": 11
+    },
+    "clean/1-352651.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-352651.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-206499.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-206499.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-131735.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "injected/1-131735.txt": {
+     "seconds": 0.2,
+     "flags": 43,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/5-150140.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/5-150140.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "clean/1-44929.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "injected/1-44929.txt": {
+     "seconds": 0.1,
+     "flags": 10,
+     "chunks": 2,
+     "chunks_changed": 2
+    },
+    "clean/1-85579.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "injected/1-85579.txt": {
+     "seconds": 0.2,
+     "flags": 18,
+     "chunks": 3,
+     "chunks_changed": 2
+    },
+    "clean/1-237683.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-237683.txt": {
+     "seconds": 0.2,
+     "flags": 20,
+     "chunks": 5,
+     "chunks_changed": 5
+    },
+    "clean/5-132744.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/5-132744.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 5,
+     "chunks_changed": 3
+    },
+    "clean/1-79070.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-79070.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-274921.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-274921.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-178486.txt": {
+     "seconds": 0.1,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-178486.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 7,
+     "chunks_changed": 7
+    },
+    "clean/1-159067.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 5,
+     "chunks_changed": 0
+    },
+    "injected/1-159067.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 5,
+     "chunks_changed": 2
+    },
+    "clean/1-2438.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 19,
+     "chunks_changed": 3
+    },
+    "injected/1-2438.txt": {
+     "seconds": 0.1,
+     "flags": 8,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-62573.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-62573.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 11,
+     "chunks_changed": 9
+    },
+    "clean/5-1468742.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/5-1468742.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-64896.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-64896.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-299072.txt": {
+     "seconds": 0.5,
+     "flags": 3,
+     "chunks": 39,
+     "chunks_changed": 2
+    },
+    "injected/1-299072.txt": {
+     "seconds": 0.6,
+     "flags": 14,
+     "chunks": 39,
+     "chunks_changed": 10
+    },
+    "clean/1-124255.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-124255.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-229693.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-229693.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "clean/1-23546.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 17,
+     "chunks_changed": 0
+    },
+    "injected/1-23546.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "clean/1-302728.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-302728.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "clean/1-242348.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-242348.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-86820.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 16,
+     "chunks_changed": 0
+    },
+    "injected/1-86820.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 16,
+     "chunks_changed": 8
+    },
+    "clean/1-26190.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 5,
+     "chunks_changed": 1
+    },
+    "injected/1-26190.txt": {
+     "seconds": 0.1,
+     "flags": 13,
+     "chunks": 4,
+     "chunks_changed": 2
+    },
+    "clean/4-51079.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/4-51079.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 13,
+     "chunks_changed": 7
+    },
+    "clean/1-73073.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-73073.txt": {
+     "seconds": 0.2,
+     "flags": 10,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-85760.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 12,
+     "chunks_changed": 0
+    },
+    "injected/1-85760.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "clean/1-2462.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-2462.txt": {
+     "seconds": 0.2,
+     "flags": 15,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-15821.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-15821.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "clean/1-20668.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-20668.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-340297.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 21,
+     "chunks_changed": 2
+    },
+    "injected/1-340297.txt": {
+     "seconds": 0.5,
+     "flags": 21,
+     "chunks": 19,
+     "chunks_changed": 10
+    },
+    "clean/1-88588.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 17,
+     "chunks_changed": 0
+    },
+    "injected/1-88588.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 14,
+     "chunks_changed": 8
+    },
+    "clean/1-161311.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-161311.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 14,
+     "chunks_changed": 7
+    },
+    "clean/1-58916.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-58916.txt": {
+     "seconds": 0.4,
+     "flags": 23,
+     "chunks": 13,
+     "chunks_changed": 11
+    },
+    "clean/1-231805.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "injected/1-231805.txt": {
+     "seconds": 0.3,
+     "flags": 24,
+     "chunks": 12,
+     "chunks_changed": 10
+    },
+    "clean/1-101306.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 23,
+     "chunks_changed": 3
+    },
+    "injected/1-101306.txt": {
+     "seconds": 0.5,
+     "flags": 28,
+     "chunks": 22,
+     "chunks_changed": 14
+    },
+    "clean/1-37226.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 19,
+     "chunks_changed": 4
+    },
+    "injected/1-37226.txt": {
+     "seconds": 0.4,
+     "flags": 49,
+     "chunks": 11,
+     "chunks_changed": 11
+    },
+    "clean/1-103750.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-103750.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 13,
+     "chunks_changed": 10
+    },
+    "clean/1-64631.txt": {
+     "seconds": 0.5,
+     "flags": 5,
+     "chunks": 34,
+     "chunks_changed": 5
+    },
+    "injected/1-64631.txt": {
+     "seconds": 0.7,
+     "flags": 36,
+     "chunks": 35,
+     "chunks_changed": 19
+    },
+    "clean/1-309096.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-309096.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-119546.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-119546.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "clean/1-213384.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 20,
+     "chunks_changed": 2
+    },
+    "injected/1-213384.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 18,
+     "chunks_changed": 11
+    },
+    "clean/1-28971.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/1-28971.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-77672.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-77672.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-231680.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-231680.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 11,
+     "chunks_changed": 7
+    },
+    "clean/1-113960.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 16,
+     "chunks_changed": 0
+    },
+    "injected/1-113960.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 16,
+     "chunks_changed": 9
+    },
+    "clean/1-206424.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "injected/1-206424.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 13,
+     "chunks_changed": 7
+    },
+    "clean/1-76008.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-76008.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 11,
+     "chunks_changed": 8
+    },
+    "clean/1-305142.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-305142.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 12,
+     "chunks_changed": 11
+    },
+    "clean/1-312965.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/1-312965.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 13,
+     "chunks_changed": 2
+    },
+    "clean/1-63696.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-63696.txt": {
+     "seconds": 0.3,
+     "flags": 13,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-36197.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/1-36197.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 15,
+     "chunks_changed": 7
+    },
+    "clean/5-1118018.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/5-1118018.txt": {
+     "seconds": 0.2,
+     "flags": 14,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-78927.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "injected/1-78927.txt": {
+     "seconds": 0.4,
+     "flags": 12,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/5-247005.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/5-247005.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-53411.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-53411.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/5-133447.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 20,
+     "chunks_changed": 2
+    },
+    "injected/5-133447.txt": {
+     "seconds": 0.5,
+     "flags": 22,
+     "chunks": 20,
+     "chunks_changed": 12
+    },
+    "clean/1-348877.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-348877.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-119216.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 22,
+     "chunks_changed": 4
+    },
+    "injected/1-119216.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 22,
+     "chunks_changed": 11
+    },
+    "clean/1-23699.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-23699.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-38933.txt": {
+     "seconds": 0.1,
+     "flags": 3,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "injected/1-38933.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-92662.txt": {
+     "seconds": 0.3,
+     "flags": 0,
+     "chunks": 24,
+     "chunks_changed": 0
+    },
+    "injected/1-92662.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 19,
+     "chunks_changed": 6
+    },
+    "clean/1-3912.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-3912.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 10,
+     "chunks_changed": 5
+    },
+    "clean/1-122354.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-122354.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 7,
+     "chunks_changed": 4
+    },
+    "clean/1-2037.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 24,
+     "chunks_changed": 2
+    },
+    "injected/1-2037.txt": {
+     "seconds": 0.5,
+     "flags": 28,
+     "chunks": 23,
+     "chunks_changed": 16
+    },
+    "clean/1-234566.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-234566.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 11,
+     "chunks_changed": 7
+    },
+    "clean/1-69234.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-69234.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-293592.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-293592.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-86659.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 23,
+     "chunks_changed": 3
+    },
+    "injected/1-86659.txt": {
+     "seconds": 0.4,
+     "flags": 14,
+     "chunks": 22,
+     "chunks_changed": 9
+    },
+    "clean/1-145065.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 2
+    },
+    "injected/1-145065.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-41619.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-41619.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "clean/1-22881.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/1-22881.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "clean/1-87282.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "injected/1-87282.txt": {
+     "seconds": 0.2,
+     "flags": 24,
+     "chunks": 6,
+     "chunks_changed": 5
+    },
+    "clean/1-279532.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-279532.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-85923.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 11,
+     "chunks_changed": 1
+    },
+    "injected/1-85923.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-53947.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 16,
+     "chunks_changed": 0
+    },
+    "injected/1-53947.txt": {
+     "seconds": 0.4,
+     "flags": 15,
+     "chunks": 16,
+     "chunks_changed": 11
+    },
+    "clean/1-339302.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 23,
+     "chunks_changed": 1
+    },
+    "injected/1-339302.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 6,
+     "chunks_changed": 4
+    },
+    "clean/1-76205.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 18,
+     "chunks_changed": 0
+    },
+    "injected/1-76205.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 18,
+     "chunks_changed": 4
+    },
+    "clean/1-276047.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-276047.txt": {
+     "seconds": 0.2,
+     "flags": 17,
+     "chunks": 8,
+     "chunks_changed": 6
+    },
+    "clean/1-21108.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-21108.txt": {
+     "seconds": 0.2,
+     "flags": 9,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "clean/1-103326.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-103326.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/1-188647.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/1-188647.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "clean/1-1800.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 2
+    },
+    "injected/1-1800.txt": {
+     "seconds": 0.3,
+     "flags": 16,
+     "chunks": 11,
+     "chunks_changed": 10
+    },
+    "clean/1-83803.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-83803.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-137228.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 20,
+     "chunks_changed": 3
+    },
+    "injected/1-137228.txt": {
+     "seconds": 0.5,
+     "flags": 25,
+     "chunks": 17,
+     "chunks_changed": 15
+    },
+    "clean/1-28359.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-28359.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 13,
+     "chunks_changed": 5
+    },
+    "clean/1-289669.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/1-289669.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-321131.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-321131.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-113704.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "injected/1-113704.txt": {
+     "seconds": 0.2,
+     "flags": 13,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-57385.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 16,
+     "chunks_changed": 1
+    },
+    "injected/1-57385.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 13,
+     "chunks_changed": 9
+    },
+    "clean/1-30279.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 23,
+     "chunks_changed": 4
+    },
+    "injected/1-30279.txt": {
+     "seconds": 0.5,
+     "flags": 22,
+     "chunks": 23,
+     "chunks_changed": 11
+    },
+    "clean/1-50091.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "injected/1-50091.txt": {
+     "seconds": 0.3,
+     "flags": 22,
+     "chunks": 12,
+     "chunks_changed": 10
+    },
+    "clean/1-49257.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-49257.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "clean/1-109525.txt": {
+     "seconds": 0.3,
+     "flags": 0,
+     "chunks": 21,
+     "chunks_changed": 0
+    },
+    "injected/1-109525.txt": {
+     "seconds": 0.5,
+     "flags": 22,
+     "chunks": 18,
+     "chunks_changed": 13
+    },
+    "clean/1-90069.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "injected/1-90069.txt": {
+     "seconds": 0.3,
+     "flags": 21,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-51056.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/1-51056.txt": {
+     "seconds": 0.4,
+     "flags": 20,
+     "chunks": 18,
+     "chunks_changed": 11
+    },
+    "clean/1-95814.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 16,
+     "chunks_changed": 1
+    },
+    "injected/1-95814.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 13,
+     "chunks_changed": 5
+    },
+    "clean/1-99369.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "injected/1-99369.txt": {
+     "seconds": 0.2,
+     "flags": 25,
+     "chunks": 4,
+     "chunks_changed": 4
+    },
+    "clean/1-250639.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-250639.txt": {
+     "seconds": 0.3,
+     "flags": 19,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-109504.txt": {
+     "seconds": 0.4,
+     "flags": 9,
+     "chunks": 22,
+     "chunks_changed": 4
+    },
+    "injected/1-109504.txt": {
+     "seconds": 0.3,
+     "flags": 38,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-21193.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 7,
+     "chunks_changed": 1
+    },
+    "injected/1-21193.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-1688.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-1688.txt": {
+     "seconds": 0.3,
+     "flags": 25,
+     "chunks": 10,
+     "chunks_changed": 9
+    },
+    "clean/1-280644.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-280644.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 11,
+     "chunks_changed": 5
+    },
+    "clean/1-238568.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-238568.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 5,
+     "chunks_changed": 4
+    },
+    "clean/1-40600.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-40600.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-29651.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-29651.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 7,
+     "chunks_changed": 3
+    },
+    "clean/1-49671.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-49671.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 10,
+     "chunks_changed": 6
+    },
+    "clean/1-110483.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "injected/1-110483.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 6,
+     "chunks_changed": 3
+    },
+    "clean/1-212412.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 10,
+     "chunks_changed": 0
+    },
+    "injected/1-212412.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 10,
+     "chunks_changed": 3
+    },
+    "clean/1-159921.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-159921.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-18715.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-18715.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "clean/1-24236.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-24236.txt": {
+     "seconds": 0.3,
+     "flags": 19,
+     "chunks": 10,
+     "chunks_changed": 8
+    },
+    "clean/1-169309.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "injected/1-169309.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 17,
+     "chunks_changed": 6
+    },
+    "clean/1-48996.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-48996.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "clean/1-26501.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 17,
+     "chunks_changed": 1
+    },
+    "injected/1-26501.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 18,
+     "chunks_changed": 7
+    },
+    "clean/1-71282.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-71282.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "clean/1-46629.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 19,
+     "chunks_changed": 1
+    },
+    "injected/1-46629.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 17,
+     "chunks_changed": 5
+    },
+    "clean/1-83764.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-83764.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "clean/1-25841.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-25841.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 12,
+     "chunks_changed": 7
+    },
+    "clean/1-37034.txt": {
+     "seconds": 0.5,
+     "flags": 3,
+     "chunks": 36,
+     "chunks_changed": 3
+    },
+    "injected/1-37034.txt": {
+     "seconds": 0.6,
+     "flags": 26,
+     "chunks": 33,
+     "chunks_changed": 15
+    },
+    "clean/1-104967.txt": {
+     "seconds": 0.8,
+     "flags": 3,
+     "chunks": 61,
+     "chunks_changed": 3
+    },
+    "injected/1-104967.txt": {
+     "seconds": 0.9,
+     "flags": 22,
+     "chunks": 60,
+     "chunks_changed": 14
+    },
+    "clean/1-4433.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 18,
+     "chunks_changed": 0
+    },
+    "injected/1-4433.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 18,
+     "chunks_changed": 5
+    },
+    "clean/1-156529.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-156529.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 13,
+     "chunks_changed": 3
+    },
+    "clean/1-148113.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/1-148113.txt": {
+     "seconds": 0.3,
+     "flags": 9,
+     "chunks": 14,
+     "chunks_changed": 7
+    },
+    "clean/1-45388.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-45388.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "clean/1-164820.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 18,
+     "chunks_changed": 0
+    },
+    "injected/1-164820.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "clean/1-339234.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 4,
+     "chunks_changed": 1
+    },
+    "injected/1-339234.txt": {
+     "seconds": 0.1,
+     "flags": 6,
+     "chunks": 4,
+     "chunks_changed": 3
+    },
+    "clean/1-80653.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-80653.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 7,
+     "chunks_changed": 5
+    },
+    "clean/1-64227.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 20,
+     "chunks_changed": 1
+    },
+    "injected/1-64227.txt": {
+     "seconds": 0.4,
+     "flags": 17,
+     "chunks": 20,
+     "chunks_changed": 8
+    },
+    "clean/1-261213.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 19,
+     "chunks_changed": 4
+    },
+    "injected/1-261213.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 18,
+     "chunks_changed": 6
+    },
+    "clean/1-123622.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/1-123622.txt": {
+     "seconds": 0.4,
+     "flags": 9,
+     "chunks": 18,
+     "chunks_changed": 8
+    },
+    "clean/1-285845.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 2
+    },
+    "injected/1-285845.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 9,
+     "chunks_changed": 3
+    },
+    "clean/1-3984.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 17,
+     "chunks_changed": 2
+    },
+    "injected/1-3984.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "clean/5-4360330.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 22,
+     "chunks_changed": 3
+    },
+    "injected/5-4360330.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 22,
+     "chunks_changed": 5
+    },
+    "clean/1-352489.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "injected/1-352489.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 7,
+     "chunks_changed": 0
+    },
+    "clean/1-41565.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "injected/1-41565.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 2,
+     "chunks_changed": 0
+    },
+    "clean/1-86380.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-86380.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 6
+    },
+    "clean/1-41802.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-41802.txt": {
+     "seconds": 0.2,
+     "flags": 11,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/1-161431.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 12,
+     "chunks_changed": 0
+    },
+    "injected/1-161431.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "clean/1-45585.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 27,
+     "chunks_changed": 3
+    },
+    "injected/1-45585.txt": {
+     "seconds": 0.5,
+     "flags": 17,
+     "chunks": 26,
+     "chunks_changed": 12
+    },
+    "clean/1-272823.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-272823.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-172812.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-172812.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "clean/1-55770.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 16,
+     "chunks_changed": 2
+    },
+    "injected/1-55770.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 16,
+     "chunks_changed": 3
+    },
+    "clean/1-2377.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 10,
+     "chunks_changed": 0
+    },
+    "injected/1-2377.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "clean/1-26457.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/1-26457.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 9,
+     "chunks_changed": 4
+    },
+    "clean/1-91123.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 21,
+     "chunks_changed": 6
+    },
+    "injected/1-91123.txt": {
+     "seconds": 0.4,
+     "flags": 16,
+     "chunks": 21,
+     "chunks_changed": 11
+    },
+    "clean/1-36593.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 22,
+     "chunks_changed": 2
+    },
+    "injected/1-36593.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 21,
+     "chunks_changed": 4
+    },
+    "clean/1-80028.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 17,
+     "chunks_changed": 2
+    },
+    "injected/1-80028.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 16,
+     "chunks_changed": 5
+    },
+    "clean/1-81239.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-81239.txt": {
+     "seconds": 0.1,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "clean/1-146130.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-146130.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "clean/1-36904.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 13,
+     "chunks_changed": 1
+    },
+    "injected/1-36904.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 12,
+     "chunks_changed": 5
+    },
+    "clean/1-3976.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 11,
+     "chunks_changed": 0
+    },
+    "injected/1-3976.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "clean/1-275697.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-275697.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 14,
+     "chunks_changed": 4
+    },
+    "clean/1-78197.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-78197.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "clean/1-311118.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-311118.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 9,
+     "chunks_changed": 7
+    },
+    "clean/1-132219.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-132219.txt": {
+     "seconds": 0.2,
+     "flags": 6,
+     "chunks": 11,
+     "chunks_changed": 4
+    },
+    "clean/1-147392.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 8,
+     "chunks_changed": 0
+    },
+    "injected/1-147392.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "clean/1-70509.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-70509.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 13,
+     "chunks_changed": 5
+    },
+    "clean/1-129891.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-129891.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "clean/1-141483.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 8,
+     "chunks_changed": 1
+    },
+    "injected/1-141483.txt": {
+     "seconds": 0.2,
+     "flags": 5,
+     "chunks": 8,
+     "chunks_changed": 3
+    },
+    "clean/1-223307.txt": {
+     "seconds": 0.4,
+     "flags": 4,
+     "chunks": 28,
+     "chunks_changed": 4
+    },
+    "injected/1-223307.txt": {
+     "seconds": 0.5,
+     "flags": 20,
+     "chunks": 28,
+     "chunks_changed": 13
+    },
+    "clean/1-335078.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 20,
+     "chunks_changed": 4
+    },
+    "injected/1-335078.txt": {
+     "seconds": 0.4,
+     "flags": 22,
+     "chunks": 19,
+     "chunks_changed": 11
+    },
+    "clean/1-217562.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 12,
+     "chunks_changed": 0
+    },
+    "injected/1-217562.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 11,
+     "chunks_changed": 3
+    },
+    "clean/1-1690.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/1-1690.txt": {
+     "seconds": 0.3,
+     "flags": 12,
+     "chunks": 14,
+     "chunks_changed": 9
+    },
+    "clean/1-101302.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/1-101302.txt": {
+     "seconds": 0.3,
+     "flags": 18,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/1-30234.txt": {
+     "seconds": 0.5,
+     "flags": 4,
+     "chunks": 41,
+     "chunks_changed": 4
+    },
+    "injected/1-30234.txt": {
+     "seconds": 0.6,
+     "flags": 12,
+     "chunks": 41,
+     "chunks_changed": 10
+    },
+    "clean/1-325739.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/1-325739.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 13,
+     "chunks_changed": 6
+    },
+    "clean/1-24840.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "injected/1-24840.txt": {
+     "seconds": 0.0,
+     "flags": 0,
+     "chunks": 3,
+     "chunks_changed": 0
+    },
+    "clean/1-163881.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 15,
+     "chunks_changed": 4
+    },
+    "injected/1-163881.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 15,
+     "chunks_changed": 8
+    },
+    "clean/1-33684.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 20,
+     "chunks_changed": 1
+    },
+    "injected/1-33684.txt": {
+     "seconds": 0.4,
+     "flags": 10,
+     "chunks": 20,
+     "chunks_changed": 7
+    },
+    "clean/1-75397.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 15,
+     "chunks_changed": 3
+    },
+    "injected/1-75397.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 15,
+     "chunks_changed": 9
+    },
+    "clean/1-291446.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 18,
+     "chunks_changed": 4
+    },
+    "injected/1-291446.txt": {
+     "seconds": 0.4,
+     "flags": 20,
+     "chunks": 17,
+     "chunks_changed": 7
+    },
+    "clean/1-63983.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 17,
+     "chunks_changed": 0
+    },
+    "injected/1-63983.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 15,
+     "chunks_changed": 5
+    },
+    "clean/1-22135.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 17,
+     "chunks_changed": 2
+    },
+    "injected/1-22135.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 17,
+     "chunks_changed": 3
+    },
+    "clean/1-262309.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/1-262309.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 3
+    },
+    "clean/1-2849.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 10,
+     "chunks_changed": 4
+    },
+    "injected/1-2849.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 10,
+     "chunks_changed": 7
+    },
+    "clean/1-236958.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/1-236958.txt": {
+     "seconds": 0.2,
+     "flags": 7,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "clean/1-81275.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/1-81275.txt": {
+     "seconds": 0.4,
+     "flags": 15,
+     "chunks": 17,
+     "chunks_changed": 9
+    },
+    "clean/1-2785.txt": {
+     "seconds": 0.4,
+     "flags": 2,
+     "chunks": 36,
+     "chunks_changed": 2
+    },
+    "injected/1-2785.txt": {
+     "seconds": 0.5,
+     "flags": 10,
+     "chunks": 36,
+     "chunks_changed": 9
+    },
+    "clean/1-23279.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 14,
+     "chunks_changed": 1
+    },
+    "injected/1-23279.txt": {
+     "seconds": 0.2,
+     "flags": 4,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "clean/1-114249.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/1-114249.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 14,
+     "chunks_changed": 6
+    },
+    "clean/1-42655.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/1-42655.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 9,
+     "chunks_changed": 2
+    },
+    "clean/7-5819177.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 23,
+     "chunks_changed": 3
+    },
+    "injected/7-5819177.txt": {
+     "seconds": 0.4,
+     "flags": 23,
+     "chunks": 16,
+     "chunks_changed": 9
+    },
+    "clean/7-5819215.txt": {
+     "seconds": 0.1,
+     "flags": 0,
+     "chunks": 9,
+     "chunks_changed": 0
+    },
+    "injected/7-5819215.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 10,
+     "chunks_changed": 1
+    },
+    "clean/7-5819167.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 27,
+     "chunks_changed": 3
+    },
+    "injected/7-5819167.txt": {
+     "seconds": 0.4,
+     "flags": 20,
+     "chunks": 25,
+     "chunks_changed": 7
+    },
+    "clean/7-5819168.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 16,
+     "chunks_changed": 5
+    },
+    "injected/7-5819168.txt": {
+     "seconds": 0.3,
+     "flags": 10,
+     "chunks": 16,
+     "chunks_changed": 8
+    },
+    "clean/7-5819169.txt": {
+     "seconds": 0.4,
+     "flags": 4,
+     "chunks": 27,
+     "chunks_changed": 3
+    },
+    "injected/7-5819169.txt": {
+     "seconds": 0.5,
+     "flags": 9,
+     "chunks": 26,
+     "chunks_changed": 7
+    },
+    "clean/7-5819170.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 26,
+     "chunks_changed": 2
+    },
+    "injected/7-5819170.txt": {
+     "seconds": 0.5,
+     "flags": 16,
+     "chunks": 27,
+     "chunks_changed": 12
+    },
+    "clean/7-5819171.txt": {
+     "seconds": 0.4,
+     "flags": 2,
+     "chunks": 29,
+     "chunks_changed": 2
+    },
+    "injected/7-5819171.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 29,
+     "chunks_changed": 4
+    },
+    "clean/7-5819172.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 28,
+     "chunks_changed": 2
+    },
+    "injected/7-5819172.txt": {
+     "seconds": 0.4,
+     "flags": 7,
+     "chunks": 28,
+     "chunks_changed": 3
+    },
+    "clean/7-5819173.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 23,
+     "chunks_changed": 1
+    },
+    "injected/7-5819173.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 23,
+     "chunks_changed": 2
+    },
+    "clean/7-5819174.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 15,
+     "chunks_changed": 1
+    },
+    "injected/7-5819174.txt": {
+     "seconds": 0.4,
+     "flags": 21,
+     "chunks": 14,
+     "chunks_changed": 12
+    },
+    "clean/7-5819176.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "injected/7-5819176.txt": {
+     "seconds": 0.3,
+     "flags": 17,
+     "chunks": 10,
+     "chunks_changed": 9
+    },
+    "clean/7-5819175.txt": {
+     "seconds": 0.4,
+     "flags": 4,
+     "chunks": 27,
+     "chunks_changed": 4
+    },
+    "injected/7-5819175.txt": {
+     "seconds": 0.5,
+     "flags": 27,
+     "chunks": 20,
+     "chunks_changed": 12
+    },
+    "clean/7-5819178.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 20,
+     "chunks_changed": 3
+    },
+    "injected/7-5819178.txt": {
+     "seconds": 0.4,
+     "flags": 12,
+     "chunks": 20,
+     "chunks_changed": 8
+    },
+    "clean/7-5819180.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 13,
+     "chunks_changed": 0
+    },
+    "injected/7-5819180.txt": {
+     "seconds": 0.3,
+     "flags": 14,
+     "chunks": 11,
+     "chunks_changed": 8
+    },
+    "clean/7-5819181.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 16,
+     "chunks_changed": 3
+    },
+    "injected/7-5819181.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 15,
+     "chunks_changed": 4
+    },
+    "clean/7-5819182.txt": {
+     "seconds": 0.4,
+     "flags": 4,
+     "chunks": 24,
+     "chunks_changed": 2
+    },
+    "injected/7-5819182.txt": {
+     "seconds": 0.4,
+     "flags": 20,
+     "chunks": 20,
+     "chunks_changed": 8
+    },
+    "clean/7-5819183.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 17,
+     "chunks_changed": 0
+    },
+    "injected/7-5819183.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 16,
+     "chunks_changed": 1
+    },
+    "clean/7-5819203.txt": {
+     "seconds": 0.4,
+     "flags": 4,
+     "chunks": 27,
+     "chunks_changed": 4
+    },
+    "injected/7-5819203.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 13,
+     "chunks_changed": 5
+    },
+    "clean/7-5819214.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 17,
+     "chunks_changed": 1
+    },
+    "injected/7-5819214.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 17,
+     "chunks_changed": 2
+    },
+    "clean/7-5819184.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/7-5819184.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 16,
+     "chunks_changed": 4
+    },
+    "clean/7-5819185.txt": {
+     "seconds": 0.4,
+     "flags": 1,
+     "chunks": 29,
+     "chunks_changed": 1
+    },
+    "injected/7-5819185.txt": {
+     "seconds": 0.5,
+     "flags": 15,
+     "chunks": 27,
+     "chunks_changed": 10
+    },
+    "clean/7-5819186.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 22,
+     "chunks_changed": 2
+    },
+    "injected/7-5819186.txt": {
+     "seconds": 0.4,
+     "flags": 10,
+     "chunks": 22,
+     "chunks_changed": 8
+    },
+    "clean/7-5819187.txt": {
+     "seconds": 0.1,
+     "flags": 1,
+     "chunks": 9,
+     "chunks_changed": 1
+    },
+    "injected/7-5819187.txt": {
+     "seconds": 0.2,
+     "flags": 12,
+     "chunks": 8,
+     "chunks_changed": 5
+    },
+    "clean/7-5819188.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 20,
+     "chunks_changed": 3
+    },
+    "injected/7-5819188.txt": {
+     "seconds": 0.4,
+     "flags": 19,
+     "chunks": 20,
+     "chunks_changed": 11
+    },
+    "clean/7-5819189.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 30,
+     "chunks_changed": 3
+    },
+    "injected/7-5819189.txt": {
+     "seconds": 0.5,
+     "flags": 17,
+     "chunks": 27,
+     "chunks_changed": 11
+    },
+    "clean/7-5819191.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 12,
+     "chunks_changed": 0
+    },
+    "injected/7-5819191.txt": {
+     "seconds": 0.3,
+     "flags": 13,
+     "chunks": 12,
+     "chunks_changed": 8
+    },
+    "clean/7-5819190.txt": {
+     "seconds": 0.3,
+     "flags": 3,
+     "chunks": 23,
+     "chunks_changed": 2
+    },
+    "injected/7-5819190.txt": {
+     "seconds": 0.4,
+     "flags": 6,
+     "chunks": 23,
+     "chunks_changed": 4
+    },
+    "clean/7-5819192.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/7-5819192.txt": {
+     "seconds": 0.4,
+     "flags": 10,
+     "chunks": 18,
+     "chunks_changed": 7
+    },
+    "clean/7-5819193.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 18,
+     "chunks_changed": 2
+    },
+    "injected/7-5819193.txt": {
+     "seconds": 0.3,
+     "flags": 8,
+     "chunks": 18,
+     "chunks_changed": 7
+    },
+    "clean/7-5819194.txt": {
+     "seconds": 0.5,
+     "flags": 6,
+     "chunks": 33,
+     "chunks_changed": 6
+    },
+    "injected/7-5819194.txt": {
+     "seconds": 0.6,
+     "flags": 10,
+     "chunks": 33,
+     "chunks_changed": 10
+    },
+    "clean/7-5819195.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 23,
+     "chunks_changed": 1
+    },
+    "injected/7-5819195.txt": {
+     "seconds": 0.4,
+     "flags": 8,
+     "chunks": 23,
+     "chunks_changed": 6
+    },
+    "clean/7-5819196.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 18,
+     "chunks_changed": 1
+    },
+    "injected/7-5819196.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 18,
+     "chunks_changed": 5
+    },
+    "clean/7-5819197.txt": {
+     "seconds": 0.2,
+     "flags": 3,
+     "chunks": 14,
+     "chunks_changed": 3
+    },
+    "injected/7-5819197.txt": {
+     "seconds": 0.4,
+     "flags": 10,
+     "chunks": 14,
+     "chunks_changed": 7
+    },
+    "clean/7-5819199.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 15,
+     "chunks_changed": 2
+    },
+    "injected/7-5819199.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 15,
+     "chunks_changed": 7
+    },
+    "clean/7-5819200.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "injected/7-5819200.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 14,
+     "chunks_changed": 2
+    },
+    "clean/7-5819201.txt": {
+     "seconds": 0.4,
+     "flags": 2,
+     "chunks": 32,
+     "chunks_changed": 2
+    },
+    "injected/7-5819201.txt": {
+     "seconds": 0.5,
+     "flags": 7,
+     "chunks": 29,
+     "chunks_changed": 6
+    },
+    "clean/7-5819202.txt": {
+     "seconds": 0.3,
+     "flags": 0,
+     "chunks": 22,
+     "chunks_changed": 0
+    },
+    "injected/7-5819202.txt": {
+     "seconds": 0.4,
+     "flags": 8,
+     "chunks": 22,
+     "chunks_changed": 6
+    },
+    "clean/7-5819204.txt": {
+     "seconds": 0.3,
+     "flags": 4,
+     "chunks": 24,
+     "chunks_changed": 4
+    },
+    "injected/7-5819204.txt": {
+     "seconds": 0.4,
+     "flags": 7,
+     "chunks": 24,
+     "chunks_changed": 7
+    },
+    "clean/7-5819205.txt": {
+     "seconds": 0.3,
+     "flags": 5,
+     "chunks": 17,
+     "chunks_changed": 4
+    },
+    "injected/7-5819205.txt": {
+     "seconds": 0.3,
+     "flags": 11,
+     "chunks": 16,
+     "chunks_changed": 8
+    },
+    "clean/7-5819206.txt": {
+     "seconds": 0.2,
+     "flags": 1,
+     "chunks": 12,
+     "chunks_changed": 1
+    },
+    "injected/7-5819206.txt": {
+     "seconds": 0.2,
+     "flags": 2,
+     "chunks": 12,
+     "chunks_changed": 2
+    },
+    "clean/7-5819207.txt": {
+     "seconds": 0.4,
+     "flags": 5,
+     "chunks": 30,
+     "chunks_changed": 4
+    },
+    "injected/7-5819207.txt": {
+     "seconds": 0.5,
+     "flags": 11,
+     "chunks": 29,
+     "chunks_changed": 7
+    },
+    "clean/7-5819208.txt": {
+     "seconds": 0.3,
+     "flags": 7,
+     "chunks": 20,
+     "chunks_changed": 4
+    },
+    "injected/7-5819208.txt": {
+     "seconds": 0.4,
+     "flags": 18,
+     "chunks": 20,
+     "chunks_changed": 10
+    },
+    "clean/7-5819209.txt": {
+     "seconds": 0.2,
+     "flags": 0,
+     "chunks": 14,
+     "chunks_changed": 0
+    },
+    "injected/7-5819209.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 12,
+     "chunks_changed": 4
+    },
+    "clean/7-5819210.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 27,
+     "chunks_changed": 2
+    },
+    "injected/7-5819210.txt": {
+     "seconds": 0.5,
+     "flags": 18,
+     "chunks": 27,
+     "chunks_changed": 13
+    },
+    "clean/7-5819211.txt": {
+     "seconds": 0.4,
+     "flags": 7,
+     "chunks": 22,
+     "chunks_changed": 5
+    },
+    "injected/7-5819211.txt": {
+     "seconds": 0.4,
+     "flags": 13,
+     "chunks": 22,
+     "chunks_changed": 10
+    },
+    "clean/7-5819213.txt": {
+     "seconds": 0.1,
+     "flags": 2,
+     "chunks": 8,
+     "chunks_changed": 2
+    },
+    "injected/7-5819213.txt": {
+     "seconds": 0.2,
+     "flags": 8,
+     "chunks": 9,
+     "chunks_changed": 5
+    },
+    "clean/7-5819216.txt": {
+     "seconds": 0.3,
+     "flags": 1,
+     "chunks": 25,
+     "chunks_changed": 1
+    },
+    "injected/7-5819216.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 25,
+     "chunks_changed": 3
+    },
+    "clean/7-5819217.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 20,
+     "chunks_changed": 2
+    },
+    "injected/7-5819217.txt": {
+     "seconds": 0.3,
+     "flags": 6,
+     "chunks": 20,
+     "chunks_changed": 5
+    },
+    "clean/7-5819218.txt": {
+     "seconds": 0.4,
+     "flags": 2,
+     "chunks": 30,
+     "chunks_changed": 2
+    },
+    "injected/7-5819218.txt": {
+     "seconds": 0.5,
+     "flags": 12,
+     "chunks": 29,
+     "chunks_changed": 10
+    },
+    "clean/7-5819219.txt": {
+     "seconds": 0.3,
+     "flags": 2,
+     "chunks": 24,
+     "chunks_changed": 1
+    },
+    "injected/7-5819219.txt": {
+     "seconds": 0.4,
+     "flags": 3,
+     "chunks": 24,
+     "chunks_changed": 2
+    }
+   }
+  }
+ }
+}

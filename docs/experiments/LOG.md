@@ -818,3 +818,44 @@ about $6.70.
   tokenized into punctuation. Raw = masked on r2-invented (no mask).
 - Not done: a detexed input variant (would favour GECToR); a spellchecker
   in front of it.
+
+## E3 - Real errors: W&I+LOCNESS dev (2026-12-06, Claude)
+
+- Corpus `wi` (`bench/wi.py`, commit f3688e7): 350 dev essays (A 130, B
+  100, C 70, native N 50), 77,175 words, 7,792 human-annotated edits (171
+  edits without a correction skipped). Gold = edit span in the original
+  essay; insertions span the neighbouring tokens. "Clean" = the essay with
+  all edits applied (flags there are on corrected text). Format: plain
+  text (flagcheck unknown format, no mask). Type = CEFR level.
+- LLM runs per essay, same settings as fc-b4 / sg-b4 (batch 4, document
+  context = the essay): fc-b4 $0.29, sg-b4 $0.28, 810 requests each, no
+  errors. Local baselines on a per-level packed copy (`wi-packed`, 4 files)
+  mapped back with `bench/unpack.py`: LTeX+ starts a JVM per file (350
+  files ~10 h) and harper-cli 3.2.0 prints debug lines ("gerund_form: ...")
+  before its JSON on some texts (run.py now skips them; r1 scores
+  re-computed byte-identical). GECToR per essay. Tuned baselines pick
+  dialect and dictionary per level file.
+- Results (one run each):
+
+  | tool | recall | flags / 1k on corrected essays | flags off gold |
+  |---|---|---|---|
+  | sg-b4 (rewrite) | 0.485 | 5.86 | 618 |
+  | fc-b4 (flag-only) | 0.294 | 15.99 | 684 |
+  | GECToR default | 0.604 | 15.86 | 1,207 |
+  | GECToR bea thresholds | 0.466 | 7.70 | 669 |
+  | Harper tuned | 0.281 | 23.53 | 1,209 |
+  | LTeX+ tuned | 0.211 | 18.96 | 1,047 |
+
+  Recall by level, sg / fc / GECToR default: A 0.60/0.32/0.66, B
+  0.48/0.28/0.59, C 0.31/0.25/0.56, N 0.34/0.30/0.52.
+- Recall is low for every tool because W&I gold includes fluency and
+  word-choice rewrites, not only clear errors (as expected; RECORD threats).
+- GECToR is trained on BEA-2019 training data, which includes W&I train:
+  it is in-domain here and its BEA thresholds were tuned on this dev set.
+  Even so, sg beats GECToR-bea on both recall and flags; GECToR default has
+  higher recall at ~2.7x the flags.
+- Rewrite beats flag-only by a wide margin on real learner errors (0.485
+  vs 0.294, with a third of the flags), and both LLM modes beat the
+  rule-based tools on recall; flag-only is weak here.
+- Licence: scores only are committed (`bench/results/wi1/`); no essay
+  text or raw outputs.
