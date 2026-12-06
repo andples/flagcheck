@@ -690,3 +690,18 @@ about $6.70.
   work on detection via correction, and whether LTeX+ is the right/only
   rule-based baseline (candidates: LanguageTool with its n-gram data,
   GECToR as a non-LLM neural baseline, LanguageTool Premium).
+
+## D3 - Real-error dataset: W&I+LOCNESS v2.1 (2026-12-06, Claude, owner OK)
+
+- AESW 2016 (scientific writing, best domain match): no working access
+  route found (original site's certificate expired; TIB DOI record 404).
+  Would need the organisers by email.
+- BEA-2019 W&I+LOCNESS v2.1 downloaded (6.1 MB, direct link, no form) to
+  `bench/data/wi/` (gitignored). Dev: 4,384 sentences, ABCN gold M2.
+- Licence terms that bind us: non-commercial research only; cite
+  Yannakoudakis et al. 2018 (W&I) and credit CECL Louvain (LOCNESS) and
+  send them a copy of any publication; no redistribution; excerpts under
+  100 words only. So: never commit the data or raw model outputs on it;
+  publish scores and short excerpts only.
+- Learner English, dense errors: a different regime from expert papers;
+  scored at span level (ERRANT-style detection) as planned in E3.
