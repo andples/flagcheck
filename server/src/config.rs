@@ -72,6 +72,8 @@ pub struct Settings {
     /// Document context above this size is split into windows, keeping
     /// every request below Haiku's 100k-token price step.
     pub max_context_tokens: usize,
+    /// Experiment only (A4): a named variant from `prompt::VARIANTS`.
+    pub prompt_variant: Option<String>,
 }
 
 impl Default for Settings {
@@ -95,6 +97,7 @@ impl Default for Settings {
             json_mode: "schema".into(),
             max_tokens: 8000,
             max_context_tokens: 60_000,
+            prompt_variant: None,
         }
     }
 }
@@ -131,8 +134,9 @@ impl Settings {
     /// so changing a setting never serves stale flags.
     pub fn fingerprint(&self) -> String {
         format!(
-            "p{}|{:?}|{}|{:?}|{:?}|{:?}|{}/{}|w{}",
+            "p{}{}|{:?}|{}|{:?}|{:?}|{:?}|{}/{}|w{}",
             crate::prompt::PROMPT_VERSION,
+            self.prompt_variant.as_deref().map(|v| format!("+{v}")).unwrap_or_default(),
             self.backend,
             self.model(),
             self.effort(),

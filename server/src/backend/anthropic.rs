@@ -6,7 +6,7 @@
 
 use super::{Backend, Reply, http, parse};
 use crate::config::{Settings, Thinking};
-use crate::prompt::{CheckRequest, SYSTEM, schema};
+use crate::prompt::{CheckRequest, schema, system};
 use anyhow::{Result, anyhow, bail};
 use serde_json::{Value, json};
 
@@ -20,6 +20,7 @@ pub struct Anthropic {
     effort: Option<String>,
     thinking: Thinking,
     max_tokens: u32,
+    system: String,
 }
 
 impl Anthropic {
@@ -36,6 +37,8 @@ impl Anthropic {
             effort: s.effort(),
             thinking: s.thinking,
             max_tokens: s.max_tokens,
+            // Validated in backend::build.
+            system: system(s.prompt_variant.as_deref()).map(|c| c.into_owned()).unwrap_or_default(),
         }
     }
 
@@ -59,7 +62,7 @@ impl Anthropic {
         let mut body = json!({
             "model": self.model,
             "max_tokens": self.max_tokens,
-            "system": [{"type": "text", "text": SYSTEM}],
+            "system": [{"type": "text", "text": self.system}],
             "messages": [{"role": "user", "content": content}],
             "output_config": output_config,
         });

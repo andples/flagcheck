@@ -42,6 +42,38 @@ the paragraph, copied exactly; empty if the quote starts the paragraph.
 Never state, quote or hint at the correct form anywhere in your answer. \
 Do not rewrite text. If the paragraphs have no errors, return an empty list.";
 
+/// Experiment-only prompt variants (A4), selected with the `prompt_variant`
+/// setting. Each is the v2 prompt with one paragraph added; the default
+/// (`None`) is the v2 prompt unchanged. Not meant for the editor.
+pub const VARIANTS: &[(&str, &str)] = &[
+    (
+        "base-rate",
+        "Most paragraphs of edited text contain no errors at all. An empty \
+list is the expected answer for most requests; report an error only when \
+you are certain a copy editor would change it.",
+    ),
+    (
+        "fix-check",
+        "Before reporting an error, silently work out the smallest change that \
+would fix it. Report it only if that change is a single, unambiguous \
+correction that leaves the meaning unchanged; if the text is acceptable \
+as written, or the only change would be a matter of taste, do not report it. \
+Never include the change in your answer.",
+    ),
+];
+
+/// The system prompt for a variant name (`None` = default v2).
+pub fn system(variant: Option<&str>) -> anyhow::Result<std::borrow::Cow<'static, str>> {
+    match variant {
+        None => Ok(SYSTEM.into()),
+        Some(v) => VARIANTS
+            .iter()
+            .find(|(n, _)| *n == v)
+            .map(|(_, extra)| format!("{SYSTEM}\n\n{extra}").into())
+            .ok_or_else(|| anyhow::anyhow!("unknown prompt_variant {v}")),
+    }
+}
+
 pub fn schema() -> Value {
     json!({
         "type": "object",
@@ -103,4 +135,17 @@ pub fn extract_json(text: &str) -> Option<&str> {
     let start = text.find('{')?;
     let end = text.rfind('}')?;
     (end > start).then(|| &text[start..=end])
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn variants() {
+        assert_eq!(system(None).unwrap(), SYSTEM);
+        let v = system(Some("base-rate")).unwrap();
+        assert!(v.starts_with(SYSTEM) && v.len() > SYSTEM.len());
+        assert!(system(Some("nope")).is_err());
+    }
 }

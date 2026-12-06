@@ -25,6 +25,7 @@ pub trait Backend: Send + Sync {
 }
 
 pub fn build(s: &Settings) -> Result<Arc<dyn Backend>> {
+    crate::prompt::system(s.prompt_variant.as_deref())?;
     Ok(match s.backend {
         BackendKind::Mock => Arc::new(mock::Mock),
         BackendKind::Anthropic => Arc::new(anthropic::Anthropic::new(s, key(s)?)),

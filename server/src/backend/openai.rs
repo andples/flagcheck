@@ -3,7 +3,7 @@
 
 use super::{Backend, Reply, http, parse};
 use crate::config::Settings;
-use crate::prompt::{CheckRequest, SYSTEM, schema};
+use crate::prompt::{CheckRequest, schema, system};
 use anyhow::{Result, anyhow, bail};
 use serde_json::{Value, json};
 
@@ -14,6 +14,7 @@ pub struct OpenAi {
     model: String,
     effort: Option<String>,
     json_mode: String,
+    system: String,
 }
 
 impl OpenAi {
@@ -29,6 +30,8 @@ impl OpenAi {
             model: s.model(),
             effort: s.effort(),
             json_mode: s.json_mode.clone(),
+            // Validated in backend::build.
+            system: system(s.prompt_variant.as_deref()).map(|c| c.into_owned()).unwrap_or_default(),
         }
     }
 
@@ -42,7 +45,7 @@ impl OpenAi {
         let mut body = json!({
             "model": self.model,
             "messages": [
-                {"role": "system", "content": SYSTEM},
+                {"role": "system", "content": self.system},
                 {"role": "user", "content": user}
             ]
         });
