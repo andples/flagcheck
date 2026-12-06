@@ -1,0 +1,13 @@
+{
+ "source": "corpus/injection-invalid.json (c1 paper; its LaTeX injection is identical in c2)",
+ "key": "gold_index = latex_index of the gold line, the same in every format",
+ "open": "the agreement injections of the 30 new papers are not yet judged",
+ "items": [
+  {
+   "paper": "2609.39426",
+   "gold_index": 26,
+   "reason": "still correct English (owner + Claude, 2026-12-02)",
+   "text": "is -> are"
+  }
+ ]
+}

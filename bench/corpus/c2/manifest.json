@@ -1,0 +1,1559 @@
+{
+ "corpus": "c2",
+ "rules": "corpus.py rules (see RECORD.md section 2); new papers must also convert to Markdown and Typst with pandoc, prose words within 0.8-1.2 of the LaTeX count",
+ "listing": "OAI-PMH set cs, 2026-10-01..2026-10-02 (same as c1), sha256(id) order",
+ "pandoc": "pandoc 3.14",
+ "papers": [
+  {
+   "id": "2608.17029",
+   "version": 1,
+   "title": "LadderTeam: Dual-Agent Laddering Elicitation Framework",
+   "categories": [
+    "cs.SE",
+    "cs.HC"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2608.17029.tex",
+   "sha256": "a5b4fba56c632f2f3f311b65a518d658c4b5f0547d312e71664ad4349e0d73e4",
+   "prose_words": 2684,
+   "first_submitted": "2026-08",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2608.17029.tex",
+     "prose_words": 2684,
+     "injected": 11,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2608.17029.md",
+     "prose_words": 2592,
+     "injected": 9,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2608.17029.typ",
+     "prose_words": 2425,
+     "injected": 9,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39300",
+   "version": 1,
+   "title": "BMASH: Ball-Motion-Aware Soccer Header Spotting",
+   "categories": [
+    "cs.CV"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39300.tex",
+   "sha256": "d0e482940ae6f0e0a7505058a64ccc7ede6a34c941afbdb66561fc7d3bae8e8f",
+   "prose_words": 5396,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.39300.tex",
+     "prose_words": 5396,
+     "injected": 22,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.39300.md",
+     "prose_words": 5387,
+     "injected": 21,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39300.typ",
+     "prose_words": 5108,
+     "injected": 21,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38411",
+   "version": 1,
+   "title": "A Competing-Hazards Systematization of Loss of Control in Autonomous Agents",
+   "categories": [
+    "cs.AI",
+    "cs.CR"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38411.tex",
+   "sha256": "e4feda1e60e372efb349fd7c02164cf63bfb44715f99798a77d740700f99c7e7",
+   "prose_words": 8939,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.38411.tex",
+     "prose_words": 8939,
+     "injected": 37,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "dropped": "markdown: pandoc exit 64: Error at \"2609.38411.tex\" (line 152, column 1): unexpected \\end"
+    },
+    "typst": {
+     "dropped": "typst: pandoc exit 64: Error at \"2609.38411.tex\" (line 152, column 1): unexpected \\end"
+    }
+   }
+  },
+  {
+   "id": "2609.39058",
+   "version": 1,
+   "title": "A 3GPP-Compliant Benchmark Dataset for RIS-Aided Beyond 5G Networks",
+   "categories": [
+    "cs.DB",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39058.tex",
+   "sha256": "0c00edf1b666814702a2b6f19e262e4e605b157c139f914f613e9b469d8e0c1e",
+   "prose_words": 7195,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.39058.tex",
+     "prose_words": 7195,
+     "injected": 29,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.39058.md",
+     "prose_words": 7283,
+     "injected": 29,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39058.typ",
+     "prose_words": 7011,
+     "injected": 29,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 1
+    }
+   }
+  },
+  {
+   "id": "2609.38119",
+   "version": 1,
+   "title": "VideoLoop: Looped Working Memory Against Semantic Thrashing in Long-Form Video Agents",
+   "categories": [
+    "cs.CV"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38119.tex",
+   "sha256": "76b59bc831d4626424fd001f9da61c156031f31e24b78ecbc4d082371e1f7a7c",
+   "prose_words": 3881,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.38119.tex",
+     "prose_words": 3881,
+     "injected": 16,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.38119.md",
+     "prose_words": 3957,
+     "injected": 16,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38119.typ",
+     "prose_words": 3811,
+     "injected": 16,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.28478",
+   "version": 1,
+   "title": "When Evaluators Cry Wolf: Lessons from Production LLM-as-Judge Evaluation in Educational AI",
+   "categories": [
+    "cs.CY"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.28478.tex",
+   "sha256": "fb4b7b7cd52b7371c836975b3ab1d059ca072394418838c2960b68e7d6f17053",
+   "prose_words": 7413,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.28478.tex",
+     "prose_words": 7413,
+     "injected": 30,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.28478.md",
+     "prose_words": 7606,
+     "injected": 28,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 1
+    },
+    "typst": {
+     "file": "2609.28478.typ",
+     "prose_words": 7273,
+     "injected": 29,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39442",
+   "version": 1,
+   "title": "Executive Judgement in AI-Mediated Decision-Making Environments: A Process Theory of Formation, Qualification Attrition and Authorisation",
+   "categories": [
+    "cs.CY"
+   ],
+   "license": "CC BY-SA 4.0",
+   "file": "2609.39442.tex",
+   "sha256": "59bcc63b7929fdcee4619ac2ecf1e5341f02578f50d9826575286978f234fec6",
+   "prose_words": 8793,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.39442.tex",
+     "prose_words": 8793,
+     "injected": 36,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.39442.md",
+     "prose_words": 8583,
+     "injected": 34,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39442.typ",
+     "prose_words": 8574,
+     "injected": 34,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 1
+    }
+   }
+  },
+  {
+   "id": "2609.37054",
+   "version": 1,
+   "title": "ACTR: Aligning Thoughts and Responses for Multilingual Safety in Reasoning LLMs",
+   "categories": [
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.37054.tex",
+   "sha256": "14fea299ecfa7558ec9209cce928c8193fb7cb62b88208751af065dfc738becf",
+   "prose_words": 6272,
+   "first_submitted": "2026-09",
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.37054.tex",
+     "prose_words": 6272,
+     "injected": 25,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.37054.md",
+     "prose_words": 6468,
+     "injected": 24,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.37054.typ",
+     "prose_words": 6216,
+     "injected": 24,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39222",
+   "version": 1,
+   "title": "DC-SAE: Deep Compression Semantic Autoencoder for Faster Diffusion Convergence",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CV"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39222.tex",
+   "sha256": "da0b20f9a0428d8dd77fc9abe7c1e24cce2b9687d532bdec5b233532fabced69",
+   "prose_words": 5280,
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.39222.tex",
+     "prose_words": 5280,
+     "injected": 21,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.39222.md",
+     "prose_words": 5322,
+     "injected": 20,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39222.typ",
+     "prose_words": 4949,
+     "injected": 20,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39426",
+   "version": 1,
+   "title": "The prospect of a fair outcome triggers prosocial behaviour in the Centipede Game",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.GT"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39426.tex",
+   "sha256": "e5160500292a3618594c4b36bf431bde3979b7142c6950908e4592837b3849a0",
+   "prose_words": 12348,
+   "from": "c1",
+   "formats": {
+    "latex": {
+     "file": "2609.39426.tex",
+     "prose_words": 12348,
+     "injected": 51,
+     "same_as_c1_injected": true
+    },
+    "markdown": {
+     "file": "2609.39426.md",
+     "prose_words": 12776,
+     "injected": 50,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39426.typ",
+     "prose_words": 12123,
+     "injected": 50,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39047",
+   "version": 1,
+   "title": "BadAction: Backdoor Attacks on Interactive Video Generation via Action-Guided Triggers",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39047.tex",
+   "sha256": "12d3468e7e1d22472a9df1d036740693fcdd4431beafd39bec4e84abcd4d6dec",
+   "prose_words": 3605,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39047.tex",
+     "prose_words": 3605,
+     "injected": 14
+    },
+    "markdown": {
+     "file": "2609.39047.md",
+     "prose_words": 3627,
+     "injected": 13,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39047.typ",
+     "prose_words": 3482,
+     "injected": 13,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.36351",
+   "version": 1,
+   "title": "Trigger Sound Suppression for Misophonia",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.SD"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.36351.tex",
+   "sha256": "cbafb19ef1aadd1eeb49f97ff51876225753abf302e3470187bec03ac9454417",
+   "prose_words": 2648,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.36351.tex",
+     "prose_words": 2648,
+     "injected": 10
+    },
+    "markdown": {
+     "file": "2609.36351.md",
+     "prose_words": 2742,
+     "injected": 10,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.36351.typ",
+     "prose_words": 2590,
+     "injected": 10,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38822",
+   "version": 1,
+   "title": "SkillSeek: Revisiting Agent Skill Retrieval at Marketplace Scale",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.IR",
+    "cs.AI",
+    "cs.MA"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38822.tex",
+   "sha256": "122735d98a0a8c8d22445285512e2c5dfac55334772b676bd4da6460f0f2187e",
+   "prose_words": 8313,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38822.tex",
+     "prose_words": 8313,
+     "injected": 34
+    },
+    "markdown": {
+     "file": "2609.38822.md",
+     "prose_words": 8271,
+     "injected": 31,
+     "not_found": 3,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38822.typ",
+     "prose_words": 7856,
+     "injected": 31,
+     "not_found": 3,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39523",
+   "version": 1,
+   "title": "CIDER-FM: Foundation Models for Causal Inference from Diverse Experimental Regimes",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39523.tex",
+   "sha256": "c1a537a3b29afc6256a5b3adce40c037c94397c7348a79668991c793431f9198",
+   "prose_words": 10154,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39523.tex",
+     "prose_words": 10154,
+     "injected": 42
+    },
+    "markdown": {
+     "file": "2609.39523.md",
+     "prose_words": 10810,
+     "injected": 38,
+     "not_found": 4,
+     "masked": 0,
+     "stray_diffs": 1
+    },
+    "typst": {
+     "file": "2609.39523.typ",
+     "prose_words": 9721,
+     "injected": 38,
+     "not_found": 4,
+     "masked": 0,
+     "stray_diffs": 2
+    }
+   }
+  },
+  {
+   "id": "2609.38995",
+   "version": 1,
+   "title": "When Clipping Reverses Correction: Failure Dynamics of Pointwise Forward-KL On-Policy Self-Distillation",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CL"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38995.tex",
+   "sha256": "32646a9fe4f1d684accdcbef0bc50ed3e143cdbf40c269cb60a1361481289e9d",
+   "prose_words": 7267,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38995.tex",
+     "prose_words": 7267,
+     "injected": 30
+    },
+    "markdown": {
+     "file": "2609.38995.md",
+     "prose_words": 7450,
+     "injected": 27,
+     "not_found": 1,
+     "masked": 2,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38995.typ",
+     "prose_words": 7030,
+     "injected": 28,
+     "not_found": 1,
+     "masked": 1,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.37002",
+   "version": 1,
+   "title": "Visual Parallel Search: Learning to Search High-Resolution Images with Parallel Tile Inspection and Adaptive Zoom",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.37002.tex",
+   "sha256": "bf45416c85483ec8cec0af71260f26a31a0b9d6dc8b370702ce057d73f3eed10",
+   "prose_words": 10747,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.37002.tex",
+     "prose_words": 10747,
+     "injected": 44
+    },
+    "markdown": {
+     "file": "2609.37002.md",
+     "prose_words": 10978,
+     "injected": 42,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.37002.typ",
+     "prose_words": 10316,
+     "injected": 42,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38762",
+   "version": 1,
+   "title": "Adaptive-GEPA: Make Your Harness Fit Heterogeneous Requests",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38762.tex",
+   "sha256": "ec2054b613155a493fb1d7f6ff24198814267d074284cad03f48d474e6510007",
+   "prose_words": 9750,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38762.tex",
+     "prose_words": 9750,
+     "injected": 40
+    },
+    "markdown": {
+     "file": "2609.38762.md",
+     "prose_words": 10259,
+     "injected": 37,
+     "not_found": 0,
+     "masked": 3,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38762.typ",
+     "prose_words": 10092,
+     "injected": 40,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 3
+    }
+   }
+  },
+  {
+   "id": "2609.38392",
+   "version": 1,
+   "title": "MetaPersona: Task-Grounded Synthetic Populations from Empirical Social Science",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38392.tex",
+   "sha256": "b6d1a9c9ffcb92e7c0db34ee6989a9b7875e696809b85c22d49e6dcd5bd55009",
+   "prose_words": 8269,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38392.tex",
+     "prose_words": 8269,
+     "injected": 33
+    },
+    "markdown": {
+     "file": "2609.38392.md",
+     "prose_words": 8294,
+     "injected": 30,
+     "not_found": 2,
+     "masked": 1,
+     "stray_diffs": 2
+    },
+    "typst": {
+     "file": "2609.38392.typ",
+     "prose_words": 7810,
+     "injected": 29,
+     "not_found": 3,
+     "masked": 1,
+     "stray_diffs": 4
+    }
+   }
+  },
+  {
+   "id": "2609.39284",
+   "version": 1,
+   "title": "EngramBench: A Capability-Grounded Benchmark for Skill-Evolution Harnesses",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39284.tex",
+   "sha256": "c433ec3631ab2e3ad4d0c83b752936700409c1a91ff5ef356a8d700fcc96b1a5",
+   "prose_words": 6672,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39284.tex",
+     "prose_words": 6672,
+     "injected": 27
+    },
+    "markdown": {
+     "file": "2609.39284.md",
+     "prose_words": 6740,
+     "injected": 23,
+     "not_found": 3,
+     "masked": 1,
+     "stray_diffs": 3
+    },
+    "typst": {
+     "file": "2609.39284.typ",
+     "prose_words": 6720,
+     "injected": 26,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 1
+    }
+   }
+  },
+  {
+   "id": "2608.20671",
+   "version": 1,
+   "title": "Bootstrapping Mutual Attestation with Kleene's Second Recursion Theorem",
+   "first_submitted": "2026-08",
+   "categories": [
+    "cs.CR",
+    "math.LO"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2608.20671.tex",
+   "sha256": "342893d1153c83eb3583d8cfba52a0c644936893172c81be4cac2bb70f752f23",
+   "prose_words": 8140,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2608.20671.tex",
+     "prose_words": 8140,
+     "injected": 33
+    },
+    "markdown": {
+     "file": "2608.20671.md",
+     "prose_words": 7977,
+     "injected": 32,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2608.20671.typ",
+     "prose_words": 7827,
+     "injected": 32,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38685",
+   "version": 1,
+   "title": "Auction-Based Algorithms for Matroid Intersection: Near-Linear Query Complexity and Constant-Pass Semi-Streaming",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.DS"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38685.tex",
+   "sha256": "010364e6043577e6c945d388942658d837823a770525df28b7741e5f2e00eeef",
+   "prose_words": 7899,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38685.tex",
+     "prose_words": 7899,
+     "injected": 32
+    },
+    "markdown": {
+     "file": "2609.38685.md",
+     "prose_words": 9198,
+     "injected": 32,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38685.typ",
+     "prose_words": 8187,
+     "injected": 32,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38895",
+   "version": 1,
+   "title": "Unmerge: Efficient Machine Unlearning via Task Arithmetic",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38895.tex",
+   "sha256": "8c39fc11997b8c61fdb24e03788d1522e01038793ccf429f6da407ba2abccc82",
+   "prose_words": 14830,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38895.tex",
+     "prose_words": 14830,
+     "injected": 61
+    },
+    "markdown": {
+     "file": "2609.38895.md",
+     "prose_words": 17648,
+     "injected": 59,
+     "not_found": 1,
+     "masked": 1,
+     "stray_diffs": 4
+    },
+    "typst": {
+     "file": "2609.38895.typ",
+     "prose_words": 15151,
+     "injected": 61,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 3
+    }
+   }
+  },
+  {
+   "id": "2609.38879",
+   "version": 1,
+   "title": "Does Learning Protein Folding Generalize to Broader Reasoning?",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "license": "CC BY-SA 4.0",
+   "file": "2609.38879.tex",
+   "sha256": "f75ff4bf865516fc92928138e7fa3a151d8843c98bc1848ad21719bbd5addd52",
+   "prose_words": 11785,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38879.tex",
+     "prose_words": 11785,
+     "injected": 49
+    },
+    "markdown": {
+     "file": "2609.38879.md",
+     "prose_words": 12364,
+     "injected": 47,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 2
+    },
+    "typst": {
+     "file": "2609.38879.typ",
+     "prose_words": 11663,
+     "injected": 48,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 1
+    }
+   }
+  },
+  {
+   "id": "2608.27513",
+   "version": 1,
+   "title": "DAMP: Decay-Aware Mixed-Precision Recurrent-State Quantization",
+   "first_submitted": "2026-08",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2608.27513.tex",
+   "sha256": "4ddd6b5498bc00decb366b85dc89b43da9a11141a3c228c0318e4fa8652d2fe1",
+   "prose_words": 5419,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2608.27513.tex",
+     "prose_words": 5419,
+     "injected": 22
+    },
+    "markdown": {
+     "file": "2608.27513.md",
+     "prose_words": 5882,
+     "injected": 21,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 1
+    },
+    "typst": {
+     "file": "2608.27513.typ",
+     "prose_words": 5255,
+     "injected": 22,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38805",
+   "version": 1,
+   "title": "Explicit Trajectory Diversity for RL-Based Post-Training of LLM Agents",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38805.tex",
+   "sha256": "d75ced9c5c50356ace73e5dfd65d8d5b2e7be92c6aa3b3ddba68d61edbfb8011",
+   "prose_words": 6691,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38805.tex",
+     "prose_words": 6691,
+     "injected": 27
+    },
+    "markdown": {
+     "file": "2609.38805.md",
+     "prose_words": 7165,
+     "injected": 26,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38805.typ",
+     "prose_words": 6738,
+     "injected": 26,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39473",
+   "version": 1,
+   "title": "Beyond the Shadows of Plato's Cave: Evaluating False Memory in Autonomous Agents via Counterfactual Reasoning",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39473.tex",
+   "sha256": "ecda80397c547ac27441363a2d6300d8243fc9f1707a8f90ce7faba2c7a7320f",
+   "prose_words": 9054,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39473.tex",
+     "prose_words": 9054,
+     "injected": 37
+    },
+    "markdown": {
+     "file": "2609.39473.md",
+     "prose_words": 10087,
+     "injected": 35,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39473.typ",
+     "prose_words": 9274,
+     "injected": 35,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39422",
+   "version": 1,
+   "title": "FissionReady: Joint Workload and Power Scheduling for Data Centers Powered by Small Modular Reactors",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.DC"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39422.tex",
+   "sha256": "3af957133713ebd9ef5728f13bf7961e7a7b782ac39840e4d3a62e2cbedc5d1a",
+   "prose_words": 6408,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39422.tex",
+     "prose_words": 6408,
+     "injected": 26
+    },
+    "markdown": {
+     "file": "2609.39422.md",
+     "prose_words": 6721,
+     "injected": 26,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39422.typ",
+     "prose_words": 6461,
+     "injected": 26,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38733",
+   "version": 1,
+   "title": "Code to Control: Synthesizing Parameterized Reactive Controllers",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38733.tex",
+   "sha256": "6b124b194bb5e590cd41c1a3d119513a68a45f04cd5eb6f8784ab412ac490747",
+   "prose_words": 5040,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38733.tex",
+     "prose_words": 5040,
+     "injected": 20
+    },
+    "markdown": {
+     "file": "2609.38733.md",
+     "prose_words": 5249,
+     "injected": 19,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38733.typ",
+     "prose_words": 5016,
+     "injected": 19,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38816",
+   "version": 1,
+   "title": "You're Hired: Strategic Model Selection for LLM Collaboration",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CL"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38816.tex",
+   "sha256": "6b257873c195766d7a621264158330ecc83876b2509c5ff9d76df2c4a645f4e4",
+   "prose_words": 7203,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38816.tex",
+     "prose_words": 7203,
+     "injected": 29
+    },
+    "markdown": {
+     "file": "2609.38816.md",
+     "prose_words": 6830,
+     "injected": 25,
+     "not_found": 1,
+     "masked": 3,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38816.typ",
+     "prose_words": 6463,
+     "injected": 25,
+     "not_found": 1,
+     "masked": 3,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38381",
+   "version": 1,
+   "title": "LogiC-Diff: Embedding Security Properties Into AI-Enabled Cyber-Physical Systems",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38381.tex",
+   "sha256": "8f071ae91c8c92e575d86a906ff659bc2eb8204d1b68cdb1df5a5292ff60a0f2",
+   "prose_words": 10726,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38381.tex",
+     "prose_words": 10726,
+     "injected": 43
+    },
+    "markdown": {
+     "file": "2609.38381.md",
+     "prose_words": 10889,
+     "injected": 41,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38381.typ",
+     "prose_words": 10454,
+     "injected": 41,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 4
+    }
+   }
+  },
+  {
+   "id": "2609.39336",
+   "version": 1,
+   "title": "How Many Samples Are Enough for Learning Across Domains?",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39336.tex",
+   "sha256": "1200e3f7069caf377d1d78142e72dd5cf9bd4fd8f932ff6e54d280fa9a89f2f9",
+   "prose_words": 5068,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39336.tex",
+     "prose_words": 5068,
+     "injected": 20
+    },
+    "markdown": {
+     "file": "2609.39336.md",
+     "prose_words": 5367,
+     "injected": 20,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39336.typ",
+     "prose_words": 5433,
+     "injected": 20,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39481",
+   "version": 1,
+   "title": "About the Influence of Workflow Topology on Task Intensity Prediction through Graph Learning",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.DC",
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39481.tex",
+   "sha256": "239eb2a98ecefc8b074920600310da034dd707f048dfbb20388b00f8e6262aae",
+   "prose_words": 4899,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39481.tex",
+     "prose_words": 4899,
+     "injected": 20
+    },
+    "markdown": {
+     "file": "2609.39481.md",
+     "prose_words": 5135,
+     "injected": 20,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39481.typ",
+     "prose_words": 4841,
+     "injected": 20,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39722",
+   "version": 1,
+   "title": "Synthetic Speech Attribution via Prototypical Networks",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.SD"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39722.tex",
+   "sha256": "096cc2698707089cb26d7ede573baafa6246d5158eb83c761d8ea15bf96b7e8c",
+   "prose_words": 3467,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39722.tex",
+     "prose_words": 3467,
+     "injected": 14
+    },
+    "markdown": {
+     "file": "2609.39722.md",
+     "prose_words": 3728,
+     "injected": 13,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 1
+    },
+    "typst": {
+     "file": "2609.39722.typ",
+     "prose_words": 3379,
+     "injected": 14,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38817",
+   "version": 1,
+   "title": "When Reasoning Goes Astray: Attention Dynamics of Uncontrolled Reasoning",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38817.tex",
+   "sha256": "d3be6865ec48a47b1535e161c2d6640b124e639beb7b39673d13aafae12bed9d",
+   "prose_words": 8236,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38817.tex",
+     "prose_words": 8236,
+     "injected": 34
+    },
+    "markdown": {
+     "file": "2609.38817.md",
+     "prose_words": 8398,
+     "injected": 30,
+     "not_found": 4,
+     "masked": 0,
+     "stray_diffs": 2
+    },
+    "typst": {
+     "file": "2609.38817.typ",
+     "prose_words": 7766,
+     "injected": 31,
+     "not_found": 3,
+     "masked": 0,
+     "stray_diffs": 1
+    }
+   }
+  },
+  {
+   "id": "2609.38830",
+   "version": 1,
+   "title": "SparLeak: Privacy Leakage from Sparse Attention in LLM Inference on Shared GPUs",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG",
+    "cs.CR"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38830.tex",
+   "sha256": "4f1c2f8744525b486c2c23a2ad54b72b6f4c2f0704de948269cc4d635b304395",
+   "prose_words": 7392,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38830.tex",
+     "prose_words": 7392,
+     "injected": 30
+    },
+    "markdown": {
+     "file": "2609.38830.md",
+     "prose_words": 7349,
+     "injected": 27,
+     "not_found": 2,
+     "masked": 1,
+     "stray_diffs": 1
+    },
+    "typst": {
+     "file": "2609.38830.typ",
+     "prose_words": 7116,
+     "injected": 28,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 1
+    }
+   }
+  },
+  {
+   "id": "2609.39645",
+   "version": 1,
+   "title": "SEPAL: Separated Expert Pairs with Answer-Level Fusion for Reliable LLM Collaboration",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39645.tex",
+   "sha256": "9114738377f81a326a0ab59981757d768e453a82baf69cebbd9f16b1ea7b7898",
+   "prose_words": 6410,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39645.tex",
+     "prose_words": 6410,
+     "injected": 26
+    },
+    "markdown": {
+     "file": "2609.39645.md",
+     "prose_words": 6822,
+     "injected": 25,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39645.typ",
+     "prose_words": 6193,
+     "injected": 25,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38194",
+   "version": 1,
+   "title": "A Moving-Horizon Approximate Branch-and-Reduce Method for Deep Classification Trees",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "math.OC"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38194.tex",
+   "sha256": "127e51c4a69607d0f6031b70188c00c08de568c9628f66d8f8a6f65a96625e2a",
+   "prose_words": 11500,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38194.tex",
+     "prose_words": 11500,
+     "injected": 47
+    },
+    "markdown": {
+     "file": "2609.38194.md",
+     "prose_words": 11845,
+     "injected": 46,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 1
+    },
+    "typst": {
+     "file": "2609.38194.typ",
+     "prose_words": 11012,
+     "injected": 45,
+     "not_found": 2,
+     "masked": 0,
+     "stray_diffs": 3
+    }
+   }
+  },
+  {
+   "id": "2609.39362",
+   "version": 1,
+   "title": "Link Inference Attack on Privacy-Preserving Knowledge Graphs",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CR"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39362.tex",
+   "sha256": "84b591f35a7956253590590207ee3088b6d2539c869ff7dc6e1bc66735e96c68",
+   "prose_words": 4066,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39362.tex",
+     "prose_words": 4066,
+     "injected": 16
+    },
+    "markdown": {
+     "file": "2609.39362.md",
+     "prose_words": 4180,
+     "injected": 16,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39362.typ",
+     "prose_words": 4008,
+     "injected": 16,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.38203",
+   "version": 1,
+   "title": "Automatic estimation of verbal fluency index in people with Motor Neuron Disease using ASR alignment and pause modelling",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "eess.AS"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.38203.tex",
+   "sha256": "dfa8a7f742998d447955daca9da287f10b7bb9a33597af00c493c4c53f6e6ded",
+   "prose_words": 2926,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.38203.tex",
+     "prose_words": 2926,
+     "injected": 12
+    },
+    "markdown": {
+     "file": "2609.38203.md",
+     "prose_words": 3025,
+     "injected": 12,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.38203.typ",
+     "prose_words": 2894,
+     "injected": 12,
+     "not_found": 0,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  },
+  {
+   "id": "2609.39662",
+   "version": 1,
+   "title": "Typographic Attack Against VLM-based AI-generated Image Detection",
+   "first_submitted": "2026-09",
+   "categories": [
+    "cs.CV"
+   ],
+   "license": "CC BY 4.0",
+   "file": "2609.39662.tex",
+   "sha256": "81c6bfc20be4ed915f5de50edb491b165978ff4039bbfd567c742f3257738acf",
+   "prose_words": 2558,
+   "from": "c2",
+   "formats": {
+    "latex": {
+     "file": "2609.39662.tex",
+     "prose_words": 2558,
+     "injected": 11
+    },
+    "markdown": {
+     "file": "2609.39662.md",
+     "prose_words": 2477,
+     "injected": 10,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    },
+    "typst": {
+     "file": "2609.39662.typ",
+     "prose_words": 2285,
+     "injected": 10,
+     "not_found": 1,
+     "masked": 0,
+     "stray_diffs": 0
+    }
+   }
+  }
+ ],
+ "rejected": {
+  "2609.39666": "16666 prose words",
+  "2601.16294": "first submitted before cutoff",
+  "2601.08710": "first submitted before cutoff",
+  "2609.38340": "too large (7030751 bytes)",
+  "2609.38183": "too large (19456759 bytes)",
+  "2609.39337": "markdown: pandoc exit 64: Error at \"2609.39337.tex\" (line 1003, column 57): unexpected Optimization; typst: pandoc exit 64: Error at \"2609.39337.tex\" (line 1003",
+  "2609.20820": "too large (13295525 bytes)",
+  "2609.39019": "too large (6634320 bytes)",
+  "2609.39316": "too large (5552515 bytes)",
+  "2609.38588": "too large (14323803 bytes)",
+  "2609.39045": "too large (15579342 bytes)",
+  "2609.38252": "988 prose words",
+  "2609.38562": "too large (19297635 bytes)",
+  "2609.34367": "too large (13071390 bytes)",
+  "2609.38980": "too large (6575050 bytes)",
+  "2609.38910": "no main .tex",
+  "2609.39588": "too large (11150880 bytes)",
+  "2609.38989": "too large (12029007 bytes)",
+  "2609.38482": "too large (10335757 bytes)",
+  "2609.39553": "too large (30816442 bytes)",
+  "2607.10891": "too large (21470122 bytes)",
+  "2609.39652": "too large (28224649 bytes)",
+  "2609.38729": "too large (10463301 bytes)",
+  "2609.08062": "19934 prose words",
+  "2609.39648": "too large (29172218 bytes)",
+  "2609.38282": "markdown: pandoc exit 64: Error at \"2609.38282.tex\" (line 316, column 72): unexpected Distillation; typst: pandoc exit 64: Error at \"2609.38282.tex\" (line 316, "
+ },
+ "totals": {
+  "latex": {
+   "papers": 40,
+   "prose_words": 285343,
+   "injected": 1161
+  },
+  "markdown": {
+   "papers": 39,
+   "prose_words": 287481,
+   "injected": 1064
+  },
+  "typst": {
+   "papers": 39,
+   "prose_words": 270523,
+   "injected": 1077
+  }
+ }
+}
