@@ -680,3 +680,13 @@ about $6.70.
   injections in the 30 new papers are not validity-checked; prose counts
   depend on the current flagcheck scanners. Named "c2" in code; C2 in
   RECORD section 3 is the injection method.
+
+## D2 - Decision on rewrite mode (2026-12-06, owner)
+
+- Owner: test suggest-then-diff alongside flag-only. If shipped, both
+  are a user setting with an estimated cost each; whether letting the
+  model write hidden corrections is acceptable is the user's choice.
+- Before the big c2 runs the owner wants the direction confirmed: prior
+  work on detection via correction, and whether LTeX+ is the right/only
+  rule-based baseline (candidates: LanguageTool with its n-gram data,
+  GECToR as a non-LLM neural baseline, LanguageTool Premium).
