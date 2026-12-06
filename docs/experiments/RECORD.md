@@ -123,6 +123,7 @@ copies of the run outputs. Update this file whenever a result changes.
 | Rewrites are repeatable | clean-flag Jaccard sg 0.57 vs fc 0.16 | A2b |
 | Hybrid: rewrite + flag-only voting | sg 2-of-3 + fc 3-of-3: 0.957, 1.26/1k (6 calls) | A2b |
 | Suggest-then-diff on unknown markup | 0.874, 0.40/1k (fc 0.787, 7.58); one rewrite deleted markup | E6b |
+| Flag-only prompt variants do not close the gap | base-rate 0.856, 3.77/1k; fix-check 0.809, 5.15/1k; sg 0.91-0.93, 0.51-0.62 | A4 |
 | Document context lowers false flags, not recall | paragraph-only: fc 0.892, 8.93/1k; sg 0.910, 0.79/1k | A3 |
 | Cost | full corpus pass (clean + injected): b16 $0.16, b4 $0.35, b1 $1.03 | S1 |
 

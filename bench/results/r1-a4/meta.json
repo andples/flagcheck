@@ -1,0 +1,223 @@
+{
+ "run": "r1-a4",
+ "started": "2026-12-06T18:41:03",
+ "commit": "3f5c7d7",
+ "papers": [
+  "2608.17029.tex",
+  "2609.39300.tex",
+  "2609.38411.tex",
+  "2609.39058.tex",
+  "2609.38119.tex",
+  "2609.28478.tex",
+  "2609.39442.tex",
+  "2609.37054.tex",
+  "2609.39222.tex",
+  "2609.39426.tex"
+ ],
+ "injection_version": 2,
+ "flagcheck_runs": {
+  "fc-b4-base-rate": {
+   "version": "flagcheck 0.1.0",
+   "commit": "97a8376",
+   "settings": "{\"batch\":4,\"prompt_variant\":\"base-rate\"}",
+   "format": "from file extension",
+   "repeats": 1,
+   "variants": "clean,injected",
+   "jobs": {
+    "fc-b4-base-rate-r1/injected/2608.17029.tex": {
+     "seconds": 11.2,
+     "flags": 21
+    },
+    "fc-b4-base-rate-r1/clean/2608.17029.tex": {
+     "seconds": 11.7,
+     "flags": 13
+    },
+    "fc-b4-base-rate-r1/clean/2609.39300.tex": {
+     "seconds": 15.5,
+     "flags": 25
+    },
+    "fc-b4-base-rate-r1/injected/2609.39300.tex": {
+     "seconds": 15.6,
+     "flags": 33
+    },
+    "fc-b4-base-rate-r1/injected/2609.38411.tex": {
+     "seconds": 15.7,
+     "flags": 48
+    },
+    "fc-b4-base-rate-r1/clean/2609.38411.tex": {
+     "seconds": 17.6,
+     "flags": 24
+    },
+    "fc-b4-base-rate-r1/clean/2609.38119.tex": {
+     "seconds": 10.9,
+     "flags": 26
+    },
+    "fc-b4-base-rate-r1/injected/2609.38119.tex": {
+     "seconds": 10.0,
+     "flags": 20
+    },
+    "fc-b4-base-rate-r1/injected/2609.39058.tex": {
+     "seconds": 32.9,
+     "flags": 57
+    },
+    "fc-b4-base-rate-r1/clean/2609.39058.tex": {
+     "seconds": 33.4,
+     "flags": 46
+    },
+    "fc-b4-base-rate-r1/clean/2609.28478.tex": {
+     "seconds": 19.0,
+     "flags": 26
+    },
+    "fc-b4-base-rate-r1/injected/2609.28478.tex": {
+     "seconds": 21.1,
+     "flags": 48
+    },
+    "fc-b4-base-rate-r1/clean/2609.39442.tex": {
+     "seconds": 21.2,
+     "flags": 15
+    },
+    "fc-b4-base-rate-r1/injected/2609.39442.tex": {
+     "seconds": 26.9,
+     "flags": 54
+    },
+    "fc-b4-base-rate-r1/clean/2609.37054.tex": {
+     "seconds": 25.1,
+     "flags": 23
+    },
+    "fc-b4-base-rate-r1/clean/2609.39222.tex": {
+     "seconds": 16.4,
+     "flags": 21
+    },
+    "fc-b4-base-rate-r1/injected/2609.37054.tex": {
+     "seconds": 26.2,
+     "flags": 44
+    },
+    "fc-b4-base-rate-r1/injected/2609.39222.tex": {
+     "seconds": 14.9,
+     "flags": 29
+    },
+    "fc-b4-base-rate-r1/clean/2609.39426.tex": {
+     "seconds": 33.0,
+     "flags": 38
+    },
+    "fc-b4-base-rate-r1/injected/2609.39426.tex": {
+     "seconds": 31.6,
+     "flags": 68
+    }
+   },
+   "usage": {
+    "requests": 722,
+    "tokens": {
+     "input": 492948,
+     "output": 76157,
+     "cache_read": 21660219,
+     "cache_write_5m": 566574,
+     "thinking": 0
+    },
+    "usd": 0.3748
+   }
+  },
+  "fc-b4-fix-check": {
+   "version": "flagcheck 0.1.0",
+   "commit": "3f5c7d7",
+   "settings": "{\"batch\":4,\"prompt_variant\":\"fix-check\"}",
+   "format": "from file extension",
+   "repeats": 1,
+   "variants": "clean,injected",
+   "jobs": {
+    "fc-b4-fix-check-r1/clean/2608.17029.tex": {
+     "seconds": 10.0,
+     "flags": 10
+    },
+    "fc-b4-fix-check-r1/injected/2608.17029.tex": {
+     "seconds": 11.7,
+     "flags": 19
+    },
+    "fc-b4-fix-check-r1/clean/2609.39300.tex": {
+     "seconds": 14.7,
+     "flags": 32
+    },
+    "fc-b4-fix-check-r1/injected/2609.39300.tex": {
+     "seconds": 16.5,
+     "flags": 30
+    },
+    "fc-b4-fix-check-r1/clean/2609.38411.tex": {
+     "seconds": 15.1,
+     "flags": 25
+    },
+    "fc-b4-fix-check-r1/injected/2609.38411.tex": {
+     "seconds": 16.2,
+     "flags": 43
+    },
+    "fc-b4-fix-check-r1/clean/2609.38119.tex": {
+     "seconds": 14.0,
+     "flags": 32
+    },
+    "fc-b4-fix-check-r1/injected/2609.38119.tex": {
+     "seconds": 11.9,
+     "flags": 24
+    },
+    "fc-b4-fix-check-r1/clean/2609.39058.tex": {
+     "seconds": 32.5,
+     "flags": 61
+    },
+    "fc-b4-fix-check-r1/injected/2609.39058.tex": {
+     "seconds": 31.9,
+     "flags": 72
+    },
+    "fc-b4-fix-check-r1/clean/2609.28478.tex": {
+     "seconds": 21.3,
+     "flags": 40
+    },
+    "fc-b4-fix-check-r1/injected/2609.28478.tex": {
+     "seconds": 24.1,
+     "flags": 41
+    },
+    "fc-b4-fix-check-r1/clean/2609.39442.tex": {
+     "seconds": 21.2,
+     "flags": 25
+    },
+    "fc-b4-fix-check-r1/injected/2609.39442.tex": {
+     "seconds": 22.0,
+     "flags": 52
+    },
+    "fc-b4-fix-check-r1/clean/2609.39222.tex": {
+     "seconds": 15.6,
+     "flags": 32
+    },
+    "fc-b4-fix-check-r1/clean/2609.37054.tex": {
+     "seconds": 25.2,
+     "flags": 41
+    },
+    "fc-b4-fix-check-r1/injected/2609.39222.tex": {
+     "seconds": 15.8,
+     "flags": 29
+    },
+    "fc-b4-fix-check-r1/injected/2609.37054.tex": {
+     "seconds": 25.5,
+     "flags": 44
+    },
+    "fc-b4-fix-check-r1/clean/2609.39426.tex": {
+     "seconds": 33.7,
+     "flags": 53
+    },
+    "fc-b4-fix-check-r1/injected/2609.39426.tex": {
+     "seconds": 34.7,
+     "flags": 68
+    }
+   },
+   "usage": {
+    "requests": 722,
+    "tokens": {
+     "input": 492948,
+     "output": 81672,
+     "cache_read": 21689001,
+     "cache_write_5m": 567394,
+     "thinking": 0
+    },
+    "usd": 0.3779
+   }
+  }
+ },
+ "finished": "2026-12-06T18:45:01"
+}

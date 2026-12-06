@@ -705,3 +705,30 @@ about $6.70.
   publish scores and short excerpts only.
 - Learner English, dense errors: a different regime from expert papers;
   scored at span level (ERRANT-style detection) as planned in E3.
+
+## A4 - Flag-only prompt variants (2026-12-06, Claude)
+
+- Why: the literature check (`~/Projects/reports/flagcheck detection via
+  correction.md`, risk 1) says one prompt per contract lets a reviewer
+  call the flag-only prompt weak. Commit 97a8376 adds an experiment-only
+  `prompt_variant` setting: the v2 prompt plus one paragraph (text in
+  `server/src/prompt.rs` VARIANTS; default unchanged, PROMPT_VERSION 2).
+  - base-rate: most paragraphs have no errors; empty list expected;
+    report only when certain.
+  - fix-check: silently work out the smallest fix; report only if it is a
+    single unambiguous correction; never include it.
+- Run r1-a4 (separate dir), batch 4, otherwise fc-b4 settings, one run
+  each: $0.37 + $0.38, 722 requests each.
+
+  | config | recall | clean flags / 1k | injected flags off gold |
+  |---|---|---|---|
+  | fc-b4 default (3 runs) | 0.859-0.888 | 6.57-6.8 | 288-309 |
+  | fc-b4 base-rate | 0.856 | 3.77 | 183 |
+  | fc-b4 fix-check | 0.809 | 5.15 | 195 |
+  | sg-b4 (3 runs) | 0.910-0.931 | 0.51-0.62 | 29-32 |
+
+  Agreement: base-rate 38/54, fix-check 39/54 (default 45/54).
+- Telling the model errors are rare halves clean flags but costs recall,
+  mostly agreement; asking it to think of the fix makes it worse. Neither
+  comes near suggest-then-diff: the gap is not a weak flag-only prompt
+  (two variants, one run each).
