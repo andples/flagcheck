@@ -660,3 +660,23 @@ pilots that shaped the tool, not as results.
 
 Batch cost (A2b, E6b, A3): $2.41 (estimate given $2.10). Total spent so far
 about $6.70.
+
+## C3 - Larger corpus "c2" in LaTeX, Markdown, Typst (2026-12-06, Claude subagent)
+
+- Commits 2f42add..9d29e42: `bench/c2.py` (select, build), Lua filter
+  `bench/c2-abstract.lua`, CORPORA entries c2-latex / c2-markdown /
+  c2-typst in score.py, ltex.py reads .md/.typ. No API calls. pandoc 3.14
+  static (`~/.local/opt/pandoc-3.14`). Details: `docs/experiments/C2-notes.md`.
+- 40 papers (the original 10 + 30 new, same rules and hash order):
+  LaTeX 40 papers / 285,343 prose words / 1,161 injected errors; Markdown
+  39 / 287,481 / 1,064; Typst 39 / 270,523 / 1,077. 2609.38411 fails in
+  pandoc (Markdown, Typst). 1,062 errors are the same in all three formats
+  (LaTeX injected with inject.py v2, then converted; changes mapped by word
+  diff and verified).
+- Checked by Claude: every gold range in all three formats holds the
+  injected text (3,302/3,302); r1 scores re-computed byte-identical.
+- Limits: Markdown/Typst are pandoc conversions, not native documents
+  (pandoc-style markup, Typst compile not tested); the 187 agreement
+  injections in the 30 new papers are not validity-checked; prose counts
+  depend on the current flagcheck scanners. Named "c2" in code; C2 in
+  RECORD section 3 is the injection method.

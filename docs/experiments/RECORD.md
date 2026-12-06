@@ -45,6 +45,9 @@ copies of the run outputs. Update this file whenever a result changes.
   2026-08/09, 9 CC BY 4.0 + 1 CC BY-SA 4.0. IDs, titles, licences, hashes:
   `bench/corpus/manifest.json`.
 - Note: arXiv accepts no Typst; the corpus is LaTeX only so far.
+- Larger corpus c2 (C3 in LOG.md): 40 papers, LaTeX + pandoc-converted
+  Markdown and Typst (39 each), 1,062 identical injected errors across
+  formats. Not yet run.
 
 ## 3. Injected errors (C2)
 
