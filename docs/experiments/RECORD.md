@@ -116,7 +116,11 @@ copies of the run outputs. Update this file whenever a result changes.
 | Mask matters little on LaTeX | no-mask b4: recall 0.84, 6.55 flags/1k vs 0.89, 6.8 | A1 |
 | Labeller agreement (two Claude labellers) | kappa 0.77 (4 labels), 0.82 (binary), 79 items | L1 |
 | Editor latency | 1.6-3.2 s per check without thinking; 4-9 s with | P2 |
-| Suggest-then-diff (one run) beats flag-only | sg-b4: recall 0.91, 0.66 clean flags/1k vs fc-b4 0.86-0.89, 6.6-6.8 (2-of-3: 0.88, 3.6); flag-only better on agreement (45 vs 39/54) | A2 |
+| Suggest-then-diff beats flag-only | sg-b4 3 runs: recall 0.91-0.93, 0.51-0.62 clean flags/1k; 2-of-3: 0.928, 0.51; fc-b4 0.86-0.89, 6.6-6.8; flag-only better on agreement (45 vs 41/54) | A2, A2b |
+| Rewrites are repeatable | clean-flag Jaccard sg 0.57 vs fc 0.16 | A2b |
+| Hybrid: rewrite + flag-only voting | sg 2-of-3 + fc 3-of-3: 0.957, 1.26/1k (6 calls) | A2b |
+| Suggest-then-diff on unknown markup | 0.874, 0.40/1k (fc 0.787, 7.58); one rewrite deleted markup | E6b |
+| Document context lowers false flags, not recall | paragraph-only: fc 0.892, 8.93/1k; sg 0.910, 0.79/1k | A3 |
 | Cost | full corpus pass (clean + injected): b16 $0.16, b4 $0.35, b1 $1.03 | S1 |
 
 ## 8. Threats to validity (so far)
@@ -127,7 +131,7 @@ copies of the run outputs. Update this file whenever a result changes.
 - 10 papers, one domain (cs), LaTeX only.
 - Precision labels are from LLM labellers judging an LLM tool; no human
   labels yet (owner declined, D1). n = 30 per tool gives wide intervals.
-- Suggest-then-diff measured with one run so far (A2).
+- Suggest-then-diff rewrites can damage markup (escape slips repaired before diffing; one deleted markup run on the invented format); paragraph-only and invented-format runs are single runs.
 - One model (Haiku 5.5); single runs for b8, b1, no-mask, invented.
 - Injection placement uses flagcheck's mask.
 - The model will retire; raw responses are kept for re-scoring

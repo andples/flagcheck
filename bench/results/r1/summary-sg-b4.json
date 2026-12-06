@@ -2,21 +2,61 @@
  "sg-b4-r1": {
   "clean": {
    "paragraphs": 1423,
-   "paragraphs_changed": 34,
-   "paragraphs_changed_outside_injected": 34,
-   "regions": 45,
+   "paragraphs_changed": 32,
+   "paragraphs_changed_outside_injected": 32,
+   "regions": 42,
    "regions_only_markup": 0,
-   "changed_words": 55,
-   "changed_words_per_1k": 0.81
+   "changed_words": 49,
+   "changed_words_per_1k": 0.72
   },
   "injected": {
    "paragraphs": 1423,
-   "paragraphs_changed": 256,
-   "paragraphs_changed_outside_injected": 28,
-   "regions": 284,
+   "paragraphs_changed": 255,
+   "paragraphs_changed_outside_injected": 26,
+   "regions": 281,
    "regions_only_markup": 0,
-   "changed_words": 290,
-   "changed_words_per_1k": 4.25
+   "changed_words": 284,
+   "changed_words_per_1k": 4.16
+  }
+ },
+ "sg-b4-r2": {
+  "clean": {
+   "paragraphs": 1423,
+   "paragraphs_changed": 29,
+   "paragraphs_changed_outside_injected": 29,
+   "regions": 35,
+   "regions_only_markup": 0,
+   "changed_words": 40,
+   "changed_words_per_1k": 0.59
+  },
+  "injected": {
+   "paragraphs": 1423,
+   "paragraphs_changed": 258,
+   "paragraphs_changed_outside_injected": 27,
+   "regions": 290,
+   "regions_only_markup": 0,
+   "changed_words": 295,
+   "changed_words_per_1k": 4.33
+  }
+ },
+ "sg-b4-r3": {
+  "clean": {
+   "paragraphs": 1423,
+   "paragraphs_changed": 29,
+   "paragraphs_changed_outside_injected": 29,
+   "regions": 35,
+   "regions_only_markup": 0,
+   "changed_words": 41,
+   "changed_words_per_1k": 0.6
+  },
+  "injected": {
+   "paragraphs": 1423,
+   "paragraphs_changed": 258,
+   "paragraphs_changed_outside_injected": 27,
+   "regions": 289,
+   "regions_only_markup": 0,
+   "changed_words": 295,
+   "changed_words_per_1k": 4.33
   }
  }
 }

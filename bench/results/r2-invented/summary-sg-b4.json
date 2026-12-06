@@ -1,0 +1,22 @@
+{
+ "sg-b4-r1": {
+  "clean": {
+   "paragraphs": 1346,
+   "paragraphs_changed": 20,
+   "paragraphs_changed_outside_injected": 20,
+   "regions": 27,
+   "regions_only_markup": 0,
+   "changed_words": 48,
+   "changed_words_per_1k": 0.7
+  },
+  "injected": {
+   "paragraphs": 1346,
+   "paragraphs_changed": 232,
+   "paragraphs_changed_outside_injected": 16,
+   "regions": 263,
+   "regions_only_markup": 0,
+   "changed_words": 266,
+   "changed_words_per_1k": 3.9
+  }
+ }
+}

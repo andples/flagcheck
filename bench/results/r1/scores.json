@@ -69,6 +69,38 @@
     "injected_other_flags": 264
    }
   },
+  "fc-b4-para-r1": {
+   "raw": {
+    "recall": 0.892,
+    "recall_by_type": {
+     "agreement": "48/54",
+     "article": "14/25",
+     "homophone": "19/26",
+     "repetition": "25/25",
+     "spell-double": "29/30",
+     "spell-drop": "54/58",
+     "spell-swap": "58/59"
+    },
+    "clean_flags": 609,
+    "clean_flags_per_1k_words": 8.93,
+    "injected_other_flags": 330
+   },
+   "masked": {
+    "recall": 0.892,
+    "recall_by_type": {
+     "agreement": "48/54",
+     "article": "14/25",
+     "homophone": "19/26",
+     "repetition": "25/25",
+     "spell-double": "29/30",
+     "spell-drop": "54/58",
+     "spell-swap": "58/59"
+    },
+    "clean_flags": 609,
+    "clean_flags_per_1k_words": 8.93,
+    "injected_other_flags": 330
+   }
+  },
   "fc-b4-r1": {
    "raw": {
     "recall": 0.888,
@@ -421,6 +453,38 @@
     "injected_other_flags": 708
    }
   },
+  "sg-b4-para-r1": {
+   "raw": {
+    "recall": 0.91,
+    "recall_by_type": {
+     "agreement": "40/54",
+     "article": "24/25",
+     "homophone": "25/26",
+     "repetition": "24/25",
+     "spell-double": "28/30",
+     "spell-drop": "54/58",
+     "spell-swap": "57/59"
+    },
+    "clean_flags": 56,
+    "clean_flags_per_1k_words": 0.82,
+    "injected_other_flags": 50
+   },
+   "masked": {
+    "recall": 0.91,
+    "recall_by_type": {
+     "agreement": "40/54",
+     "article": "24/25",
+     "homophone": "25/26",
+     "repetition": "24/25",
+     "spell-double": "28/30",
+     "spell-drop": "54/58",
+     "spell-swap": "57/59"
+    },
+    "clean_flags": 54,
+    "clean_flags_per_1k_words": 0.79,
+    "injected_other_flags": 49
+   }
+  },
   "sg-b4-r1": {
    "raw": {
     "recall": 0.91,
@@ -433,9 +497,9 @@
      "spell-drop": "55/58",
      "spell-swap": "59/59"
     },
-    "clean_flags": 45,
-    "clean_flags_per_1k_words": 0.66,
-    "injected_other_flags": 32
+    "clean_flags": 42,
+    "clean_flags_per_1k_words": 0.62,
+    "injected_other_flags": 29
    },
    "masked": {
     "recall": 0.91,
@@ -448,9 +512,73 @@
      "spell-drop": "55/58",
      "spell-swap": "59/59"
     },
-    "clean_flags": 45,
-    "clean_flags_per_1k_words": 0.66,
+    "clean_flags": 42,
+    "clean_flags_per_1k_words": 0.62,
+    "injected_other_flags": 29
+   }
+  },
+  "sg-b4-r2": {
+   "raw": {
+    "recall": 0.931,
+    "recall_by_type": {
+     "agreement": "42/54",
+     "article": "23/25",
+     "homophone": "26/26",
+     "repetition": "24/25",
+     "spell-double": "29/30",
+     "spell-drop": "55/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 35,
+    "clean_flags_per_1k_words": 0.51,
     "injected_other_flags": 32
+   },
+   "masked": {
+    "recall": 0.931,
+    "recall_by_type": {
+     "agreement": "42/54",
+     "article": "23/25",
+     "homophone": "26/26",
+     "repetition": "24/25",
+     "spell-double": "29/30",
+     "spell-drop": "55/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 35,
+    "clean_flags_per_1k_words": 0.51,
+    "injected_other_flags": 32
+   }
+  },
+  "sg-b4-r3": {
+   "raw": {
+    "recall": 0.931,
+    "recall_by_type": {
+     "agreement": "41/54",
+     "article": "23/25",
+     "homophone": "26/26",
+     "repetition": "25/25",
+     "spell-double": "29/30",
+     "spell-drop": "55/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 35,
+    "clean_flags_per_1k_words": 0.51,
+    "injected_other_flags": 31
+   },
+   "masked": {
+    "recall": 0.931,
+    "recall_by_type": {
+     "agreement": "41/54",
+     "article": "23/25",
+     "homophone": "26/26",
+     "repetition": "25/25",
+     "spell-double": "29/30",
+     "spell-drop": "55/58",
+     "spell-swap": "59/59"
+    },
+    "clean_flags": 35,
+    "clean_flags_per_1k_words": 0.51,
+    "injected_other_flags": 31
    }
   }
  },
@@ -466,6 +594,12 @@
    "recall_min": 0.718,
    "recall_max": 0.787,
    "clean_jaccard_mean": 0.105
+  },
+  "sg-b4": {
+   "recall_mean": 0.924,
+   "recall_min": 0.91,
+   "recall_max": 0.931,
+   "clean_jaccard_mean": 0.572
   }
  }
 }

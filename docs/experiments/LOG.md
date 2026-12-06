@@ -578,3 +578,85 @@ pilots that shaped the tool, not as results.
   recall 0.884, 3.61 clean flags/1k (was 0.881, 3.65); 3-of-3: 0.791,
   0.95. `bench/results/r1/voting-fc-b4-excl.json`. The older
   `voting-fc-b4.json` keeps the labelled-sample counts.
+
+## A2b - Suggest-then-diff: escape repair, runs 2-3, voting, hybrids (2026-12-06, Claude)
+
+- Commit b5ddaa1: `suggest.py` repairs JSON escape slips before diffing (a
+  control character + letters where the original has backslash + that
+  escape letter + the same letters, e.g. CR+"ef" -> `\ref`), reads the
+  format from `flagcheck segment`, adds `--context paragraph` and
+  `--rediff` (re-diff saved rewrites, no API). Run 1 re-diffed: 6 repairs,
+  clean flags 0.66 -> 0.62 per 1k, recall unchanged 0.910.
+- Runs sg-b4-r2, r3 (same settings): $1.11 (all three $1.69, 2,166
+  requests), 0 errors, 0 missing paragraphs.
+- Results (masked, 277 gold):
+
+  | config | recall | clean flags / 1k |
+  |---|---|---|
+  | sg-b4 single runs | 0.910 / 0.931 / 0.931 | 0.62 / 0.51 / 0.51 |
+  | sg-b4 1 of 3 (union) | 0.942 | 0.73 |
+  | sg-b4 2 of 3 | 0.928 | 0.51 |
+  | sg-b4 3 of 3 | 0.903 | 0.40 |
+  | fc-b4 single runs | 0.859-0.888 | 6.57-6.8 |
+  | fc-b4 2 of 3 | 0.884 | 3.61 |
+
+  Clean-flag Jaccard between runs: sg 0.572, fc-b4 0.158. Rewrites are far
+  more repeatable than flag lists, so voting adds little.
+  sg 2-of-3 by type: agreement 41/54, a/an 23/25, homophone 26/26,
+  repetition 24/25, spelling 143/147.
+- Edit rate per run: clean 29-32 paragraphs changed, 0.59-0.72 changed
+  words per 1k; injected 26-27 paragraphs with a change outside any
+  injected error; no change region entirely in markup.
+- Hybrids (`bench/hybrid.py`, no API; union = sg flags plus flag-only flags
+  not overlapping them):
+
+  | combination | calls per check | recall | clean / 1k | agreement |
+  |---|---|---|---|---|
+  | sg 2-of-3 | 3 | 0.928 | 0.51 | 41/54 |
+  | sg 2-of-3 + fc 3-of-3 agreement only | 6 | 0.939 | 0.65 | 44/54 |
+  | sg 2-of-3 + fc 3-of-3 | 6 | 0.957 | 1.26 | 46/54 |
+  | sg 2-of-3 + fc 2-of-3 | 6 | 0.964 | 3.86 | 48/54 |
+  | sg-r1 + fc-b4-r1 | 2 | 0.953 | 7.11 | 46/54 |
+
+  Flag-only adds recall mostly on agreement, at a cost in clean flags.
+  `bench/results/r1/hybrid.json`, `voting-sg-b4-excl.json`.
+
+## E6b - Suggest-then-diff on the invented markup (2026-12-06, Claude)
+
+- Run r2-invented, tag sg-b4, one run, format from file (unknown-format),
+  same settings as A2. $0.77 (680 requests), 0 errors.
+- Recall 0.874, 0.40 clean flags/1k (fc-b4 0.787 / 7.58; LTeX+ tuned
+  0.791 / 41.8; Harper tuned 0.830 / 63.4). By type vs fc-b4: agreement
+  36/54 vs 36, a/an 23 vs 14, homophone 24 vs 22, repetition 23 vs 20,
+  spelling 136/147 vs 126.
+- 20 of 1,346 clean paragraphs changed (0.70 words/1k). Of the 27 clean
+  edits, at least 6 are real misspellings in the published papers
+  ("surfgace", "gaurdrails", "intervuew", "avaialble", "piepeline",
+  "sytles"). One rewrite deleted a markup run with a citation
+  ("◆bashazo DiT-XL~◆vutor⟨...⟩" -> nothing): rewriting can destroy
+  unknown markup; the diff turns it into one flag, the source is untouched.
+- `bench/results/r2-invented/`.
+
+## A3 - Context ablation: document vs paragraph only (2026-12-06, Claude)
+
+- Same settings, `context: paragraph` (no document block, so no cache).
+  fc-b4-para-r1 (run.py): $0.18, 722 requests. sg-b4-para-r1
+  (suggest.py --context paragraph): $0.35; 8 paragraphs missing from
+  replies in 3 papers (treated as unchanged).
+- Results (one run each, masked):
+
+  | config | recall | clean / 1k | cost per pass |
+  |---|---|---|---|
+  | fc-b4 document (3 runs) | 0.859-0.888 | 6.57-6.8 | ~$0.35 |
+  | fc-b4 paragraph | 0.892 | 8.93 | $0.18 |
+  | sg-b4 document (3 runs) | 0.910-0.931 | 0.51-0.62 | ~$0.56 |
+  | sg-b4 paragraph | 0.910 | 0.79 | $0.35 |
+
+  fc paragraph by type: agreement 48/54, a/an 14/25, homophone 19/26.
+- Document context does not raise recall; it lowers clean flags (fc +31 %,
+  sg +40 % without it), consistent with the prompt's use of the document to
+  learn terms and names. On the 10 papers it about doubles cost; in the
+  editor the cached read is cheap. One run per paragraph config.
+
+Batch cost (A2b, E6b, A3): $2.41 (estimate given $2.10). Total spent so far
+about $6.70.

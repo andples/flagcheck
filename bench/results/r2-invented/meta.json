@@ -289,5 +289,192 @@
     "usd": 0.4661
    }
   }
+ },
+ "suggest_runs": {
+  "sg-b4": {
+   "jobs": {
+    "sg-b4-r1/injected/2608.17029.glyph": {
+     "seconds": 32.3,
+     "flags": 19,
+     "requests": 18,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2608.17029.glyph": {
+     "seconds": 33.3,
+     "flags": 10,
+     "requests": 18,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.39300.glyph": {
+     "seconds": 35.1,
+     "flags": 24,
+     "requests": 28,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.39300.glyph": {
+     "seconds": 36.2,
+     "flags": 1,
+     "requests": 28,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.39058.glyph": {
+     "seconds": 50.4,
+     "flags": 8,
+     "requests": 31,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.38411.glyph": {
+     "seconds": 53.1,
+     "flags": 33,
+     "requests": 37,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.38411.glyph": {
+     "seconds": 55.1,
+     "flags": 0,
+     "requests": 37,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.39058.glyph": {
+     "seconds": 64.1,
+     "flags": 22,
+     "requests": 31,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.28478.glyph": {
+     "seconds": 36.4,
+     "flags": 1,
+     "requests": 28,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.38119.glyph": {
+     "seconds": 42.9,
+     "flags": 1,
+     "requests": 18,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.38119.glyph": {
+     "seconds": 48.2,
+     "flags": 13,
+     "requests": 18,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.28478.glyph": {
+     "seconds": 35.2,
+     "flags": 26,
+     "requests": 28,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.39442.glyph": {
+     "seconds": 47.4,
+     "flags": 0,
+     "requests": 50,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.39442.glyph": {
+     "seconds": 55.4,
+     "flags": 36,
+     "requests": 50,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.37054.glyph": {
+     "seconds": 65.7,
+     "flags": 22,
+     "requests": 49,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.37054.glyph": {
+     "seconds": 72.9,
+     "flags": 0,
+     "requests": 49,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.39222.glyph": {
+     "seconds": 43.8,
+     "flags": 1,
+     "requests": 25,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.39222.glyph": {
+     "seconds": 41.6,
+     "flags": 21,
+     "requests": 25,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/clean/2609.39426.glyph": {
+     "seconds": 66.7,
+     "flags": 5,
+     "requests": 56,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    },
+    "sg-b4-r1/injected/2609.39426.glyph": {
+     "seconds": 65.9,
+     "flags": 47,
+     "requests": 56,
+     "errors": 0,
+     "missing_paragraphs": 0,
+     "escape_repairs": 0
+    }
+   },
+   "commit": "b5ddaa1",
+   "model": "claude-haiku-5-5",
+   "batch": 4,
+   "effort": "medium",
+   "thinking": "disabled",
+   "max_tokens": 8000,
+   "context": "document",
+   "suggest_prompt_version": 1,
+   "repeats": 1,
+   "usage": {
+    "requests": 680,
+    "tokens": {
+     "input": 725524,
+     "output": 726747,
+     "cache_read": 24507418,
+     "cache_write_5m": 682986,
+     "thinking": 0
+    },
+    "usd": 0.7664
+   },
+   "finished": "2026-12-06T17:55:22"
+  }
  }
 }
