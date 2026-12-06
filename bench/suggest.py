@@ -21,8 +21,9 @@ Writes bench/runs/<run>/<tag>-rN/{clean,injected}/<paper>.jsonl (flags),
 .../logs/<variant>/<paper>.jsonl (raw replies, usage) and
 .../rewrites/<variant>/<paper>.jsonl (original and rewrite per paragraph).
 
-Usage: bench/suggest.py RUN [--tag sg-b4] [--repeats 1]
+Usage: bench/suggest.py RUN [--tag sg-b4] [--repeats 1] [--context paragraph] [--corpus NAME]
        bench/suggest.py RUN --summary [--tag sg-b4]   (edit-rate metrics)
+       bench/suggest.py RUN --rediff [--tag sg-b4]    (re-diff saved rewrites)
 Needs ANTHROPIC_API_KEY.
 """
 
@@ -101,27 +102,22 @@ SCHEMA = {
 }
 
 
-def body(document: str, paragraphs: list[tuple[int, str]]) -> dict:
-    check = "Check these latex paragraphs:\n" + "".join(
+def body(document: str | None, paragraphs: list[tuple[int, str]], fmt: str) -> dict:
+    check = f"Check these {fmt} paragraphs:\n" + "".join(
         f'<paragraph id="{i}">\n{t}\n</paragraph>\n' for i, t in paragraphs
     )
+    content = [{"type": "text", "text": check}]
+    if document is not None:
+        content.insert(0, {
+            "type": "text",
+            "text": f'<document format="{fmt}">\n{document}\n</document>',
+            "cache_control": {"type": "ephemeral"},
+        })
     return {
         "model": MODEL,
         "max_tokens": MAX_TOKENS,
         "system": [{"type": "text", "text": SYSTEM}],
-        "messages": [
-            {
-                "role": "user",
-                "content": [
-                    {
-                        "type": "text",
-                        "text": f'<document format="latex">\n{document}\n</document>',
-                        "cache_control": {"type": "ephemeral"},
-                    },
-                    {"type": "text", "text": check},
-                ],
-            }
-        ],
+        "messages": [{"role": "user", "content": content}],
         "output_config": {"format": {"type": "json_schema", "schema": SCHEMA}, "effort": "medium"},
         "thinking": {"type": "disabled"},
     }
@@ -156,6 +152,26 @@ def call(req: dict) -> dict:
 
 TOKEN = re.compile(r"\S+")
 
+# JSON escape slips: the model writes "\ref" inside a JSON string, which
+# decodes to a carriage return + "ef". Seen in A2 run 1 (4 paragraphs).
+SLIPS = {"\r": "r", "\t": "t", "\f": "f", "\b": "b", "\n": "n"}
+
+
+def repair(orig: str, new: str) -> tuple[str, int]:
+    """Undo escape slips where the original has backslash + letter + word.
+    Returns the repaired rewrite and the number of repairs."""
+    n = 0
+
+    def fix(m: re.Match) -> str:
+        nonlocal n
+        cand = "\\" + SLIPS[m.group(1)] + m.group(2)
+        if cand in orig:
+            n += 1
+            return cand
+        return m.group(0)
+
+    return re.sub(r"([\r\t\f\b\n])([A-Za-z]+)", fix, new), n
+
 
 def regions(orig: str, new: str) -> list[dict]:
     """Word-level diff. Returns changed regions as char offsets into orig,
@@ -177,7 +193,25 @@ def regions(orig: str, new: str) -> list[dict]:
     return out
 
 
-def run_paper(src: Path, out: Path, log: Path, rew: Path) -> dict:
+def flags_from_rows(raw: bytes, rows: list[dict]) -> tuple[list[dict], int]:
+    """Diff every rewrite (after repairing escape slips) into flags."""
+    flags, repairs = [], 0
+    for row in rows:
+        orig, base = row["original"], row["start"]
+        new, n = repair(orig, row["rewrite"])
+        repairs += n
+        rs = regions(orig, new)
+        row["changed"] = bool(rs)
+        for r in rs:
+            s = base + len(orig[: r["start"]].encode())
+            e = base + len(orig[: r["end"]].encode())
+            flags.append({"start": s, "end": e, "quote": raw[s:e].decode(), "category": f"suggest-{r['op']}",
+                          "old_words": r["old"], "new_words": r["new"], "to": r["to"]})
+    flags.sort(key=lambda f: f["start"])
+    return flags, repairs
+
+
+def run_paper(src: Path, out: Path, log: Path, rew: Path, context: str = "document") -> dict:
     t0 = time.time()
     raw = src.read_bytes()
     text = raw.decode()
@@ -186,15 +220,17 @@ def run_paper(src: Path, out: Path, log: Path, rew: Path) -> dict:
     ids = list(range(len(pars)))
     ptext = {i: raw[s:e].decode() for i, (s, e) in enumerate(pars)}
     batches = [ids[k : k + BATCH] for k in range(0, len(ids), BATCH)]
+    fmt = seg["lang"]
+    doc = text if context == "document" else None
 
     def one(chunk: list[int]) -> tuple[list[int], dict]:
-        return chunk, call(body(text, [(i, ptext[i]) for i in chunk]))
+        return chunk, call(body(doc, [(i, ptext[i]) for i in chunk], fmt))
 
     results = [one(batches[0])] if batches else []
     with cf.ThreadPoolExecutor(CONCURRENCY) as ex:
         results += list(ex.map(one, batches[1:]))
 
-    flags, logs, rows = [], [], []
+    logs, rows = [], []
     for chunk, resp in results:
         reply = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
         err = None
@@ -210,23 +246,34 @@ def run_paper(src: Path, out: Path, log: Path, rew: Path) -> dict:
         for i in chunk:
             orig = ptext[i]
             new = got.get(i, orig)  # missing paragraph = unchanged (logged)
-            base = pars[i][0]
-            rs = regions(orig, new)
-            for r in rs:
-                s = base + len(orig[: r["start"]].encode())
-                e = base + len(orig[: r["end"]].encode())
-                flags.append({"start": s, "end": e, "quote": raw[s:e].decode(), "category": f"suggest-{r['op']}",
-                              "old_words": r["old"], "new_words": r["new"], "to": r["to"]})
-            rows.append({"paragraph": i, "start": base, "changed": bool(rs), "missing": i not in got,
+            rows.append({"paragraph": i, "start": pars[i][0], "missing": i not in got,
                          "original": orig, "rewrite": new})
-    flags.sort(key=lambda f: f["start"])
+    flags, repairs = flags_from_rows(raw, rows)
     write(out, flags)
     write(log, logs)
     write(rew, rows)
     errors = sum(1 for l in logs if l["error"])
     missing = sum(len(l["missing"]) for l in logs)
     return {"seconds": round(time.time() - t0, 1), "flags": len(flags), "requests": len(logs),
-            "errors": errors, "missing_paragraphs": missing}
+            "errors": errors, "missing_paragraphs": missing, "escape_repairs": repairs}
+
+
+def rediff(run_dir: Path, tag: str) -> dict:
+    """Recompute flags from saved rewrites (no API calls)."""
+    clean_dir, inj_dir, papers = corpus(run_dir)
+    out = {}
+    for tool in sorted(d for d in run_dir.glob(f"{tag}-r*") if d.is_dir()):
+        n = 0
+        for variant, d in (("clean", clean_dir), ("injected", inj_dir)):
+            for paper in papers:
+                rp = tool / "rewrites" / variant / f"{paper}.jsonl"
+                rows = load(rp)
+                flags, r = flags_from_rows((d / paper).read_bytes(), rows)
+                n += r
+                write(tool / variant / f"{paper}.jsonl", flags)
+                write(rp, rows)
+        out[tool.name] = {"escape_repairs": n}
+    return out
 
 
 # --- summary -----------------------------------------------------------------
@@ -283,8 +330,15 @@ def main() -> None:
     ap.add_argument("--repeats", type=int, default=1)
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--rediff", action="store_true", help="recompute flags from saved rewrites")
+    ap.add_argument("--context", choices=["document", "paragraph"], default="document")
+    ap.add_argument("--corpus", help="recorded in meta.json on first use (as run.py)")
     args = ap.parse_args()
     run_dir = RUNS / args.run
+
+    if args.rediff:
+        print(json.dumps(rediff(run_dir, args.tag)))
+        return
 
     if args.summary:
         s = summary(run_dir, args.tag)
@@ -295,11 +349,17 @@ def main() -> None:
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY is not set")
     meta_path = run_dir / "meta.json"
-    meta = json.loads(meta_path.read_text())
+    run_dir.mkdir(parents=True, exist_ok=True)
+    meta = json.loads(meta_path.read_text()) if meta_path.exists() else {"run": args.run}
+    if args.corpus:
+        if meta.get("corpus", args.corpus) != args.corpus:
+            sys.exit(f"run {args.run} uses corpus {meta['corpus']}")
+        meta["corpus"] = args.corpus
+        meta_path.write_text(json.dumps(meta, indent=1) + "\n")
     clean_dir, inj_dir, papers = corpus(run_dir)
     entry = meta.setdefault("suggest_runs", {}).setdefault(args.tag, {"jobs": {}})
     entry.update({"commit": commit(), "model": MODEL, "batch": BATCH, "effort": "medium", "thinking": "disabled",
-                  "max_tokens": MAX_TOKENS, "context": "document", "suggest_prompt_version": SUGGEST_PROMPT_VERSION,
+                  "max_tokens": MAX_TOKENS, "context": args.context, "suggest_prompt_version": SUGGEST_PROMPT_VERSION,
                   "repeats": args.repeats})
     jobs = []
     for r in range(1, args.repeats + 1):
@@ -313,7 +373,7 @@ def main() -> None:
                              run_dir / tool / "logs" / variant / f"{paper}.jsonl",
                              run_dir / tool / "rewrites" / variant / f"{paper}.jsonl"))
     with cf.ThreadPoolExecutor(args.jobs) as ex:
-        futs = {ex.submit(run_paper, *j[3:]): j for j in jobs}
+        futs = {ex.submit(run_paper, *j[3:], args.context): j for j in jobs}
         for fut in cf.as_completed(futs):
             tool, variant, paper, *_ = futs[fut]
             res = fut.result()
