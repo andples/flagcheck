@@ -33,6 +33,39 @@ def byte(text: str, i: int) -> int:
     return len(text[:i].encode())
 
 
+SEP = "\n\n"
+
+
+def pack(papers: list[dict]) -> None:
+    """For the local baselines (LTeX+ starts a JVM per file; Harper fails on
+    some short files): one file per level, essays joined by a blank line,
+    gold shifted. bench/unpack.py maps flags back to the essays."""
+    index = {"sep": SEP, "levels": {}}
+    for level in "ABCN":
+        mine = [p for p in papers if p["level"] == level]
+        for variant, sub in (("clean", "clean"), ("original", "original")):
+            parts, offs, gold, pos = [], [], [], 0
+            for p in mine:
+                b = (OUT / sub / p["file"]).read_bytes()
+                offs.append({"file": p["file"], "start": pos, "end": pos + len(b)})
+                if variant == "original":
+                    for line in (OUT / sub / f"{p['file']}.gold.jsonl").read_text().splitlines():
+                        g = json.loads(line)
+                        g["start"] += pos
+                        g["end"] += pos
+                        gold.append(g)
+                parts.append(b)
+                pos += len(b) + len(SEP.encode())
+            d = OUT.parent / "wi-packed" / variant
+            d.mkdir(parents=True, exist_ok=True)
+            (d / f"{level}.txt").write_bytes(SEP.encode().join(parts))
+            if variant == "original":
+                (d / f"{level}.txt.gold.jsonl").write_text("".join(json.dumps(g) + "\n" for g in gold))
+            index["levels"].setdefault(level, {})[variant] = offs
+        index["levels"][level]["prose_words"] = sum(p["prose_words"] for p in mine)
+    (MANIFEST.parent / "packed.json").write_text(json.dumps(index, indent=1) + "\n")
+
+
 def main() -> None:
     (OUT / "original").mkdir(parents=True, exist_ok=True)
     (OUT / "clean").mkdir(parents=True, exist_ok=True)
@@ -69,6 +102,7 @@ def main() -> None:
         "licence": "non-commercial research; no redistribution (see data/wi/wi+locness/licence*)",
         "edits_without_correction_skipped": skipped,
         "papers": papers}, indent=1) + "\n")
+    pack(papers)
     print(len(papers), "essays,", sum(p["prose_words"] for p in papers), "words,",
           sum(p["edits"] for p in papers), "edits,", skipped, "skipped")
 
