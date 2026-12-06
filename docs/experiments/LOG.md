@@ -859,3 +859,20 @@ about $6.70.
   rule-based tools on recall; flag-only is weak here.
 - Licence: scores only are committed (`bench/results/wi1/`); no essay
   text or raw outputs.
+
+## M0 - Local model support and handoff for the size sweep (2026-12-07, Claude)
+
+- Owner: a size sweep of one open model family (instead of Kimi, whose
+  open models are 1-2.8T parameters), run by an agent on the owner's Mac
+  that drives the RTX 5090 over ssh; latency also on the Mac (16 GB) and
+  the RTX 2060 server. Handoff: `docs/handoffs/2026-12-07-local-sweep.md`.
+- Commit 45312ac: `extra_body` setting merged into OpenAI-compatible
+  requests (to switch off thinking on local servers); `suggest.py
+  --backend openai --model --extra --concurrency`; run.py needs no
+  Anthropic key for local runs. Not yet tested against a real local
+  server: building llama.cpp on andples-oma was blocked by the session's
+  permission rules, so the smoke test is the first step of the handoff.
+- Data bundle for the 5090: `bench/data/bundle-2026-12-07.tar.gz`
+  (gitignored, 7.6 MB).
+- W&I note: a harper-cli crash dump (219 MB core file) from the first
+  per-essay attempt was found in the repo root and deleted.
