@@ -160,7 +160,7 @@ def main():
     meta["ltex"] = {"version": "ltex-ls-plus 18.7.0", "papers": {}}
     for paper in papers:
         clean, inj = clean_dir / paper, inj_dir / paper
-        lid = "latex" if paper.endswith(".tex") else "plaintext"
+        lid = {"tex": "latex", "md": "markdown", "typ": "typst"}.get(paper.rsplit(".", 1)[-1], "plaintext")
         default = diagnostics(clean, settings("en-US", []), lid)
         write(run / "ltex-default" / "clean" / f"{paper}.jsonl", default)
         write(run / "ltex-default" / "injected" / f"{paper}.jsonl", diagnostics(inj, settings("en-US", []), lid))

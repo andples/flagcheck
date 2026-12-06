@@ -27,19 +27,42 @@ DATA = ROOT / "data"
 FLAGCHECK = ROOT.parent / "target" / "release" / "flagcheck"
 
 # Corpus name -> (clean dir, injected dir, file extension). A run records
-# its corpus in meta.json; older runs without one used "latex".
+# its corpus in meta.json; older runs without one used "latex". The c2-*
+# corpora (bench/c2.py) have their own manifest, with per-format files and
+# prose word counts; a paper missing from a format is left out.
 CORPORA = {
     "latex": ("papers", "injected", ".tex"),
     "invented": ("invented/clean", "invented/injected", ".glyph"),
+    "c2-latex": ("c2/latex/clean", "c2/latex/injected", ".tex"),
+    "c2-markdown": ("c2/markdown/clean", "c2/markdown/injected", ".md"),
+    "c2-typst": ("c2/typst/clean", "c2/typst/injected", ".typ"),
 }
 
 
-def corpus(run: Path) -> tuple[Path, Path, list[str]]:
+def corpus_name(run: Path) -> str:
     meta = run / "meta.json"
-    name = json.loads(meta.read_text()).get("corpus", "latex") if meta.exists() else "latex"
-    c, i, ext = CORPORA[name]
+    return json.loads(meta.read_text()).get("corpus", "latex") if meta.exists() else "latex"
+
+
+def corpus_papers(name: str) -> list[dict]:
+    """Manifest entries with `file` and `prose_words` for this corpus."""
+    if name.startswith("c2-"):
+        fmt = name.removeprefix("c2-")
+        manifest = json.loads((ROOT / "corpus" / "c2" / "manifest.json").read_text())
+        return [
+            {**p, "file": p["formats"][fmt]["file"], "prose_words": p["formats"][fmt]["prose_words"]}
+            for p in manifest["papers"]
+            if "file" in p["formats"][fmt]
+        ]
+    ext = CORPORA[name][2]
     manifest = json.loads((ROOT / "corpus" / "manifest.json").read_text())
-    return DATA / c, DATA / i, [p["file"].replace(".tex", ext) for p in manifest["papers"]]
+    return [{**p, "file": p["file"].replace(".tex", ext)} for p in manifest["papers"]]
+
+
+def corpus(run: Path) -> tuple[Path, Path, list[str]]:
+    name = corpus_name(run)
+    c, i, _ = CORPORA[name]
+    return DATA / c, DATA / i, [p["file"] for p in corpus_papers(name)]
 
 
 def load(path: Path) -> list[dict]:
@@ -83,20 +106,21 @@ def jaccard(a: list[dict], b: list[dict]) -> float:
 
 def main() -> None:
     run = ROOT / "runs" / sys.argv[1]
-    manifest = json.loads((ROOT / "corpus" / "manifest.json").read_text())
-    clean_dir, inj_dir, files = corpus(run)
-    papers = [{**p, "file": f} for p, f in zip(manifest["papers"], files)]
+    clean_dir, inj_dir, _ = corpus(run)
+    name = corpus_name(run)
+    papers = corpus_papers(name)
     words = sum(p["prose_words"] for p in papers)
     tools = sorted(d.name for d in run.iterdir() if (d / "clean").is_dir() or (d / "injected").is_dir())
     # Injections judged still-correct English are left out of recall
     # (corpus/injection-invalid.json; same gold order in every corpus copy).
-    inv_path = ROOT / "corpus" / "injection-invalid.json"
+    # C2 has its own list, keyed by each gold line's latex_index.
+    inv_path = ROOT / "corpus" / ("c2/injection-invalid.json" if name.startswith("c2-") else "injection-invalid.json")
     invalid = {(i["paper"], i["gold_index"]) for i in json.loads(inv_path.read_text())["items"]} if inv_path.exists() else set()
     gold = {
         p["file"]: [
             g
             for k, g in enumerate(load(inj_dir / (p["file"] + ".gold.jsonl")))
-            if (p["file"].rsplit(".", 1)[0], k) not in invalid
+            if (p["file"].rsplit(".", 1)[0], g.get("latex_index", k)) not in invalid
         ]
         for p in papers
     }
