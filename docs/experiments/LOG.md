@@ -732,3 +732,89 @@ about $6.70.
   mostly agreement; asking it to think of the fix makes it worse. Neither
   comes near suggest-then-diff: the gap is not a weak flag-only prompt
   (two variants, one run each).
+
+## B1 - LTeX+ with LanguageTool's English n-gram data (2026-12-06, Claude subagent)
+
+- Commit f91ea0f: `bench/ltex.py RUN --ngrams DIR` adds ltex-ngram-default
+  and ltex-ngram-tuned: ltex-default / ltex-tuned plus
+  `ltex.additionalRules.languageModel` (setting name checked in the
+  ltex-ls-plus 18.7.0 jar; the server log shows LanguageTool reinitialised
+  with it). Tuned language and dictionary picked by the same procedure with
+  the n-grams on; they came out identical to ltex-tuned on all 20 papers.
+  Existing ltex-* outputs not rerun or changed.
+- Download: `ngrams-en-20150817.zip`, 8.96 GB (curl --limit-rate 3M,
+  ~48 min), unpacked 15.4 GB in `~/.local/opt/lt-ngrams/en`. Check: on a
+  toy text the n-gram tools add CONFUSION_RULE_SEA_SEE and
+  CONFUSION_RULE_THROUGH_THREW flags that plain LTeX+ misses.
+- Runtime: r1 17 min, r2-invented 22 min (4 LTeX+ passes per paper).
+- Results (masked, 277 gold):
+
+  | run | tool | recall | clean / 1k | injected flags off gold |
+  |---|---|---|---|---|
+  | r1 | ltex-tuned | 0.758 | 10.44 | 708 |
+  | r1 | ltex-ngram-tuned | 0.758 | 11.35 | 771 |
+  | r1 | ltex-ngram-default | 0.758 | 23.64 | 1,608 |
+  | r2-invented | ltex-tuned | 0.791 | 41.8 | 2,852 |
+  | r2-invented | ltex-ngram-tuned | 0.791 | 42.57 | 2,905 |
+  | r2-invented | ltex-ngram-default | 0.791 | 178.97 | 12,206 |
+
+  Recall by type identical to the plain tools (agreement 12/54 on r1).
+- The n-gram rules find nothing new and add ~60 clean flags on r1, mostly
+  false: CONFUSION_RULE_THINK_THIN 17, OURS_HOURS 3, POOLING_PULLING 3.
+  Of 36 n-gram flags on the injected papers, 1 overlaps an injected error
+  (already found by another rule). The homophone injections (its/it's,
+  than/then, their/there) are caught or missed by pattern rules either way.
+  `meta.json` "confusion_rule_flags" also counts COMMA_PERIOD_CONFUSION
+  (not an n-gram rule; 2 flags).
+- Conclusion: LanguageTool's n-gram data does not change the rule-based
+  baseline here; plain LTeX+ stays the representative.
+
+## B2 - GECToR, a non-LLM neural corrector (2026-12-06, Claude subagent)
+
+- Commit 3f5c7d7: `bench/gector.py`, run with
+  `~/.local/opt/gector-env/bin/python -I bench/gector.py RUN [--config bea]`.
+  Implementation gotutiyan/gector a4a342e (MIT; weights non-commercial),
+  checkpoint `gotutiyan/gector-roberta-large-5k` revision 21257fa (largest
+  that fits the RTX 2060; 1.44 GB), torch 2.14.1+cu130, transformers
+  5.19.0, Python 3.12 venv (uv).
+- Input: every `flagcheck segment` paragraph as raw source (markup kept,
+  like the LLM sees it); sentence split after . ! ? (not before a lower-case
+  word or after e.g./i.e./et al./Fig. etc.); GEC-style tokens (punctuation
+  and clitics split off); sentences over the 80-subword window cut into
+  chunks so nothing is truncated. Corrections diffed against the input
+  tokens with suggest.py's `regions` and mapped back to byte spans
+  (`repair` not needed: no JSON). A detexed variant was not run.
+- Configs: default (implementation defaults: keep_confidence 0,
+  min_error_prob 0, 5 iterations) and bea (the author's published
+  BEA-2019-dev thresholds for this checkpoint: 0.0 / 0.6). The second is
+  tuned on external learner data, not on our clean papers.
+- Workarounds: GECToR.__init__ downloads the base encoder's weights
+  (another 1.4 GB, then overwritten by the checkpoint); patched to build
+  roberta-large from its config only (config/tokenizer files, revision
+  722cf37). transformers 5 drops `max_length` from the config; restored
+  (80). The script shares its name with the package, so it imports the
+  package with bench/ hidden from sys.path.
+- Downloads: model 1.44 GB (curl --limit-rate 3M), roberta-large
+  config/tokenizer and verb-form vocab ~7 MB, wheels not already in the uv
+  cache 16 MB (torch and CUDA libraries reused from the cache). ~1.5 GB.
+- Runtime on GPU: ~2.5 min per config per run (both variants, 10 papers).
+- Results (masked, 277 gold):
+
+  | run | tool | recall | clean / 1k | injected flags off gold |
+  |---|---|---|---|---|
+  | r1 | gector default | 0.523 | 17.99 | 1,218 |
+  | r1 | gector bea | 0.401 | 2.57 | 195 |
+  | r2-invented | gector default | 0.505 | 6.51 | 443 |
+  | r2-invented | gector bea | 0.401 | 2.16 | 147 |
+
+  By type, r1 default vs bea: agreement 47/54 vs 39, a/an 23/25 vs 20,
+  homophone 24/26 vs 17, repetition 11/25 vs 8, spelling 40/147 vs 27.
+- GECToR is the best tool so far on agreement (47/54; fc-b4 45, sg 39-42,
+  LTeX+ 12) and weak on spelling (its edit vocabulary is 5k tags; the
+  original system relied on a separate spellchecker) and, surprisingly, on
+  repetition ("with with" survives even in isolation). Many default-config
+  clean flags are deletions of markup tokens (`\`, `{`, `\citep{`); on the
+  invented markup fewer flags (6.51/1k) because the markup there is less
+  tokenized into punctuation. Raw = masked on r2-invented (no mask).
+- Not done: a detexed input variant (would favour GECToR); a spellchecker
+  in front of it.

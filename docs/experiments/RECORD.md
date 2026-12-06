@@ -86,6 +86,16 @@ copies of the run outputs. Update this file whenever a result changes.
   twice in the clean paper: Harper 1-73 words, LTeX+ 8-37 per paper).
 - On the invented format: Harper falls back to plain English; LTeX+ uses
   languageId plaintext.
+- LTeX+ with LanguageTool's English n-gram data (B1): ltex-ngram-default /
+  -tuned, same settings plus `ltex.additionalRules.languageModel`
+  (ngrams-en-20150817, 15.4 GB unpacked). Same language and dictionary as
+  ltex-tuned on every paper.
+- GECToR (B2), non-LLM neural corrector: gotutiyan/gector a4a342e,
+  `gotutiyan/gector-roberta-large-5k` rev 21257fa, 5 iterations; default
+  thresholds (0/0) and the author's BEA-dev thresholds (bea: keep 0.0,
+  min error prob 0.6). Input: raw paragraph source from `flagcheck
+  segment`, sentence-split, GEC-tokenized, chunked to the 80-subword
+  window; corrections diffed into flags with suggest.py's `regions`.
 
 ## 6. Metrics
 
@@ -125,6 +135,8 @@ copies of the run outputs. Update this file whenever a result changes.
 | Suggest-then-diff on unknown markup | 0.874, 0.40/1k (fc 0.787, 7.58); one rewrite deleted markup | E6b |
 | Flag-only prompt variants do not close the gap | base-rate 0.856, 3.77/1k; fix-check 0.809, 5.15/1k; sg 0.91-0.93, 0.51-0.62 | A4 |
 | Document context lowers false flags, not recall | paragraph-only: fc 0.892, 8.93/1k; sg 0.910, 0.79/1k | A3 |
+| LanguageTool n-grams add nothing | ltex-ngram-tuned 0.758, 11.35/1k vs ltex-tuned 0.758, 10.44; invented 0.791, 42.6 vs 41.8 | B1 |
+| GECToR: strong on agreement, weak on spelling | default 0.523, 17.99/1k (invented 0.505, 6.51); bea 0.401, 2.57; agreement 47/54, spelling 40/147 | B2 |
 | Cost | full corpus pass (clean + injected): b16 $0.16, b4 $0.35, b1 $1.03 | S1 |
 
 ## 8. Threats to validity (so far)
