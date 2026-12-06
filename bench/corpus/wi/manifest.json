@@ -1,0 +1,3157 @@
+{
+ "source": "BEA-2019 W&I+LOCNESS v2.1 dev, https://www.cl.cam.ac.uk/research/nl/bea2019st/",
+ "licence": "non-commercial research; no redistribution (see data/wi/wi+locness/licence*)",
+ "edits_without_correction_skipped": 171,
+ "papers": [
+  {
+   "id": "1-352420",
+   "file": "1-352420.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 103,
+   "clean_words": 106,
+   "edits": 8
+  },
+  {
+   "id": "1-57917",
+   "file": "1-57917.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 124,
+   "clean_words": 115,
+   "edits": 23
+  },
+  {
+   "id": "1-91130",
+   "file": "1-91130.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 171,
+   "clean_words": 169,
+   "edits": 27
+  },
+  {
+   "id": "1-114700",
+   "file": "1-114700.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 68,
+   "clean_words": 67,
+   "edits": 7
+  },
+  {
+   "id": "1-194416",
+   "file": "1-194416.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 74,
+   "clean_words": 73,
+   "edits": 17
+  },
+  {
+   "id": "1-216146",
+   "file": "1-216146.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 168,
+   "clean_words": 175,
+   "edits": 24
+  },
+  {
+   "id": "1-92096",
+   "file": "1-92096.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 102,
+   "clean_words": 108,
+   "edits": 20
+  },
+  {
+   "id": "1-41334",
+   "file": "1-41334.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 189,
+   "clean_words": 194,
+   "edits": 42
+  },
+  {
+   "id": "1-103736",
+   "file": "1-103736.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 106,
+   "clean_words": 105,
+   "edits": 19
+  },
+  {
+   "id": "1-31095",
+   "file": "1-31095.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 65,
+   "clean_words": 76,
+   "edits": 22
+  },
+  {
+   "id": "1-276170",
+   "file": "1-276170.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 228,
+   "clean_words": 230,
+   "edits": 56
+  },
+  {
+   "id": "1-59585",
+   "file": "1-59585.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 183,
+   "clean_words": 191,
+   "edits": 39
+  },
+  {
+   "id": "1-122397",
+   "file": "1-122397.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 43,
+   "clean_words": 42,
+   "edits": 4
+  },
+  {
+   "id": "1-268078",
+   "file": "1-268078.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 154,
+   "clean_words": 155,
+   "edits": 20
+  },
+  {
+   "id": "1-231693",
+   "file": "1-231693.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 85,
+   "clean_words": 85,
+   "edits": 20
+  },
+  {
+   "id": "1-284771",
+   "file": "1-284771.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 174,
+   "clean_words": 175,
+   "edits": 39
+  },
+  {
+   "id": "1-168950",
+   "file": "1-168950.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 198,
+   "clean_words": 197,
+   "edits": 14
+  },
+  {
+   "id": "1-123881",
+   "file": "1-123881.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 348,
+   "clean_words": 345,
+   "edits": 99
+  },
+  {
+   "id": "1-47434",
+   "file": "1-47434.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 43,
+   "clean_words": 43,
+   "edits": 9
+  },
+  {
+   "id": "1-187328",
+   "file": "1-187328.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 172,
+   "clean_words": 173,
+   "edits": 22
+  },
+  {
+   "id": "1-166835",
+   "file": "1-166835.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 147,
+   "clean_words": 151,
+   "edits": 20
+  },
+  {
+   "id": "1-231049",
+   "file": "1-231049.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 248,
+   "clean_words": 251,
+   "edits": 51
+  },
+  {
+   "id": "1-237996",
+   "file": "1-237996.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 48,
+   "clean_words": 54,
+   "edits": 11
+  },
+  {
+   "id": "1-306232",
+   "file": "1-306232.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 35,
+   "clean_words": 36,
+   "edits": 8
+  },
+  {
+   "id": "1-309722",
+   "file": "1-309722.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 218,
+   "clean_words": 240,
+   "edits": 56
+  },
+  {
+   "id": "1-117150",
+   "file": "1-117150.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 156,
+   "clean_words": 157,
+   "edits": 27
+  },
+  {
+   "id": "1-2065",
+   "file": "1-2065.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 40,
+   "clean_words": 41,
+   "edits": 4
+  },
+  {
+   "id": "1-257482",
+   "file": "1-257482.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 206,
+   "clean_words": 202,
+   "edits": 22
+  },
+  {
+   "id": "1-121726",
+   "file": "1-121726.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 44,
+   "clean_words": 43,
+   "edits": 9
+  },
+  {
+   "id": "1-184926",
+   "file": "1-184926.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 74,
+   "clean_words": 81,
+   "edits": 25
+  },
+  {
+   "id": "1-69967",
+   "file": "1-69967.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 98,
+   "clean_words": 99,
+   "edits": 19
+  },
+  {
+   "id": "1-31815",
+   "file": "1-31815.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 86,
+   "clean_words": 88,
+   "edits": 11
+  },
+  {
+   "id": "1-195263",
+   "file": "1-195263.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 259,
+   "clean_words": 266,
+   "edits": 37
+  },
+  {
+   "id": "1-194450",
+   "file": "1-194450.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 38,
+   "clean_words": 41,
+   "edits": 4
+  },
+  {
+   "id": "1-74853",
+   "file": "1-74853.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 101,
+   "clean_words": 102,
+   "edits": 14
+  },
+  {
+   "id": "5-127330",
+   "file": "5-127330.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 67,
+   "clean_words": 66,
+   "edits": 7
+  },
+  {
+   "id": "1-189211",
+   "file": "1-189211.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 84,
+   "clean_words": 87,
+   "edits": 12
+  },
+  {
+   "id": "1-138875",
+   "file": "1-138875.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 73,
+   "clean_words": 78,
+   "edits": 32
+  },
+  {
+   "id": "1-25038",
+   "file": "1-25038.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 265,
+   "clean_words": 273,
+   "edits": 57
+  },
+  {
+   "id": "5-150714",
+   "file": "5-150714.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 43,
+   "clean_words": 48,
+   "edits": 14
+  },
+  {
+   "id": "5-53757",
+   "file": "5-53757.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 37,
+   "clean_words": 39,
+   "edits": 4
+  },
+  {
+   "id": "1-198780",
+   "file": "1-198780.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 113,
+   "clean_words": 118,
+   "edits": 13
+  },
+  {
+   "id": "1-60346",
+   "file": "1-60346.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 50,
+   "clean_words": 48,
+   "edits": 4
+  },
+  {
+   "id": "1-280761",
+   "file": "1-280761.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 92,
+   "clean_words": 80,
+   "edits": 30
+  },
+  {
+   "id": "1-233389",
+   "file": "1-233389.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 72,
+   "clean_words": 72,
+   "edits": 15
+  },
+  {
+   "id": "1-82885",
+   "file": "1-82885.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 147,
+   "clean_words": 140,
+   "edits": 23
+  },
+  {
+   "id": "1-284912",
+   "file": "1-284912.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 95,
+   "clean_words": 95,
+   "edits": 3
+  },
+  {
+   "id": "1-192375",
+   "file": "1-192375.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 80,
+   "clean_words": 80,
+   "edits": 7
+  },
+  {
+   "id": "1-232450",
+   "file": "1-232450.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 145,
+   "clean_words": 144,
+   "edits": 14
+  },
+  {
+   "id": "1-173248",
+   "file": "1-173248.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 115,
+   "clean_words": 111,
+   "edits": 24
+  },
+  {
+   "id": "1-61738",
+   "file": "1-61738.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 166,
+   "clean_words": 175,
+   "edits": 28
+  },
+  {
+   "id": "1-317472",
+   "file": "1-317472.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 114,
+   "clean_words": 117,
+   "edits": 17
+  },
+  {
+   "id": "1-148408",
+   "file": "1-148408.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 103,
+   "clean_words": 105,
+   "edits": 23
+  },
+  {
+   "id": "1-108702",
+   "file": "1-108702.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 260,
+   "clean_words": 260,
+   "edits": 35
+  },
+  {
+   "id": "1-305631",
+   "file": "1-305631.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 73,
+   "clean_words": 74,
+   "edits": 8
+  },
+  {
+   "id": "1-309093",
+   "file": "1-309093.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 77,
+   "clean_words": 76,
+   "edits": 9
+  },
+  {
+   "id": "5-152185",
+   "file": "5-152185.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 47,
+   "clean_words": 47,
+   "edits": 2
+  },
+  {
+   "id": "1-57503",
+   "file": "1-57503.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 217,
+   "clean_words": 231,
+   "edits": 52
+  },
+  {
+   "id": "1-63244",
+   "file": "1-63244.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 135,
+   "clean_words": 134,
+   "edits": 21
+  },
+  {
+   "id": "1-212533",
+   "file": "1-212533.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 128,
+   "clean_words": 127,
+   "edits": 49
+  },
+  {
+   "id": "1-300742",
+   "file": "1-300742.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 101,
+   "clean_words": 102,
+   "edits": 13
+  },
+  {
+   "id": "1-89818",
+   "file": "1-89818.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 112,
+   "clean_words": 107,
+   "edits": 22
+  },
+  {
+   "id": "1-354400",
+   "file": "1-354400.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 90,
+   "clean_words": 91,
+   "edits": 4
+  },
+  {
+   "id": "1-185259",
+   "file": "1-185259.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 103,
+   "clean_words": 105,
+   "edits": 17
+  },
+  {
+   "id": "1-302957",
+   "file": "1-302957.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 67,
+   "clean_words": 73,
+   "edits": 16
+  },
+  {
+   "id": "1-45413",
+   "file": "1-45413.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 155,
+   "clean_words": 149,
+   "edits": 35
+  },
+  {
+   "id": "1-309238",
+   "file": "1-309238.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 178,
+   "clean_words": 193,
+   "edits": 59
+  },
+  {
+   "id": "1-144902",
+   "file": "1-144902.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 73,
+   "clean_words": 73,
+   "edits": 15
+  },
+  {
+   "id": "1-101994",
+   "file": "1-101994.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 113,
+   "clean_words": 116,
+   "edits": 22
+  },
+  {
+   "id": "1-305261",
+   "file": "1-305261.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 165,
+   "clean_words": 169,
+   "edits": 23
+  },
+  {
+   "id": "1-82745",
+   "file": "1-82745.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 149,
+   "clean_words": 150,
+   "edits": 21
+  },
+  {
+   "id": "1-302089",
+   "file": "1-302089.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 60,
+   "clean_words": 68,
+   "edits": 17
+  },
+  {
+   "id": "1-146492",
+   "file": "1-146492.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 151,
+   "clean_words": 150,
+   "edits": 36
+  },
+  {
+   "id": "1-73963",
+   "file": "1-73963.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 119,
+   "clean_words": 119,
+   "edits": 23
+  },
+  {
+   "id": "1-55240",
+   "file": "1-55240.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 156,
+   "clean_words": 159,
+   "edits": 42
+  },
+  {
+   "id": "1-321475",
+   "file": "1-321475.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 188,
+   "clean_words": 197,
+   "edits": 41
+  },
+  {
+   "id": "1-287067",
+   "file": "1-287067.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 89,
+   "clean_words": 85,
+   "edits": 11
+  },
+  {
+   "id": "1-21597",
+   "file": "1-21597.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 137,
+   "clean_words": 136,
+   "edits": 18
+  },
+  {
+   "id": "1-144625",
+   "file": "1-144625.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 84,
+   "clean_words": 91,
+   "edits": 16
+  },
+  {
+   "id": "1-268298",
+   "file": "1-268298.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 80,
+   "clean_words": 76,
+   "edits": 34
+  },
+  {
+   "id": "1-159752",
+   "file": "1-159752.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 161,
+   "clean_words": 172,
+   "edits": 15
+  },
+  {
+   "id": "1-237333",
+   "file": "1-237333.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 168,
+   "clean_words": 171,
+   "edits": 25
+  },
+  {
+   "id": "1-193503",
+   "file": "1-193503.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 87,
+   "clean_words": 88,
+   "edits": 18
+  },
+  {
+   "id": "1-61534",
+   "file": "1-61534.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 63,
+   "clean_words": 58,
+   "edits": 13
+  },
+  {
+   "id": "1-169052",
+   "file": "1-169052.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 59,
+   "clean_words": 57,
+   "edits": 14
+  },
+  {
+   "id": "1-1833",
+   "file": "1-1833.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 156,
+   "clean_words": 169,
+   "edits": 40
+  },
+  {
+   "id": "1-103225",
+   "file": "1-103225.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 76,
+   "clean_words": 71,
+   "edits": 15
+  },
+  {
+   "id": "1-112328",
+   "file": "1-112328.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 296,
+   "clean_words": 288,
+   "edits": 70
+  },
+  {
+   "id": "1-293130",
+   "file": "1-293130.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 168,
+   "clean_words": 173,
+   "edits": 21
+  },
+  {
+   "id": "4-54986",
+   "file": "4-54986.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 191,
+   "clean_words": 215,
+   "edits": 51
+  },
+  {
+   "id": "1-52917",
+   "file": "1-52917.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 84,
+   "clean_words": 86,
+   "edits": 17
+  },
+  {
+   "id": "1-341927",
+   "file": "1-341927.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 100,
+   "clean_words": 103,
+   "edits": 32
+  },
+  {
+   "id": "1-27946",
+   "file": "1-27946.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 103,
+   "clean_words": 98,
+   "edits": 32
+  },
+  {
+   "id": "1-71233",
+   "file": "1-71233.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 243,
+   "clean_words": 260,
+   "edits": 62
+  },
+  {
+   "id": "1-130568",
+   "file": "1-130568.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 188,
+   "clean_words": 189,
+   "edits": 20
+  },
+  {
+   "id": "1-89653",
+   "file": "1-89653.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 93,
+   "clean_words": 91,
+   "edits": 21
+  },
+  {
+   "id": "1-50916",
+   "file": "1-50916.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 105,
+   "clean_words": 110,
+   "edits": 15
+  },
+  {
+   "id": "1-334479",
+   "file": "1-334479.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 164,
+   "clean_words": 166,
+   "edits": 14
+  },
+  {
+   "id": "1-35525",
+   "file": "1-35525.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 168,
+   "clean_words": 171,
+   "edits": 50
+  },
+  {
+   "id": "1-220707",
+   "file": "1-220707.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 293,
+   "clean_words": 279,
+   "edits": 35
+  },
+  {
+   "id": "1-27425",
+   "file": "1-27425.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 57,
+   "clean_words": 60,
+   "edits": 5
+  },
+  {
+   "id": "1-59597",
+   "file": "1-59597.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 90,
+   "clean_words": 88,
+   "edits": 14
+  },
+  {
+   "id": "1-197330",
+   "file": "1-197330.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 124,
+   "clean_words": 126,
+   "edits": 13
+  },
+  {
+   "id": "1-249673",
+   "file": "1-249673.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 110,
+   "clean_words": 120,
+   "edits": 25
+  },
+  {
+   "id": "1-192949",
+   "file": "1-192949.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 153,
+   "clean_words": 153,
+   "edits": 17
+  },
+  {
+   "id": "1-119372",
+   "file": "1-119372.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 289,
+   "clean_words": 287,
+   "edits": 57
+  },
+  {
+   "id": "1-221511",
+   "file": "1-221511.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 127,
+   "clean_words": 123,
+   "edits": 15
+  },
+  {
+   "id": "1-99634",
+   "file": "1-99634.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 224,
+   "clean_words": 251,
+   "edits": 61
+  },
+  {
+   "id": "1-109583",
+   "file": "1-109583.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 298,
+   "clean_words": 305,
+   "edits": 85
+  },
+  {
+   "id": "5-148845",
+   "file": "5-148845.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 103,
+   "clean_words": 103,
+   "edits": 14
+  },
+  {
+   "id": "1-231300",
+   "file": "1-231300.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 118,
+   "clean_words": 117,
+   "edits": 8
+  },
+  {
+   "id": "1-150589",
+   "file": "1-150589.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 90,
+   "clean_words": 86,
+   "edits": 18
+  },
+  {
+   "id": "1-156838",
+   "file": "1-156838.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 105,
+   "clean_words": 107,
+   "edits": 12
+  },
+  {
+   "id": "1-28956",
+   "file": "1-28956.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 50,
+   "clean_words": 51,
+   "edits": 9
+  },
+  {
+   "id": "1-86001",
+   "file": "1-86001.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 224,
+   "clean_words": 233,
+   "edits": 33
+  },
+  {
+   "id": "1-237308",
+   "file": "1-237308.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 47,
+   "clean_words": 46,
+   "edits": 4
+  },
+  {
+   "id": "1-152732",
+   "file": "1-152732.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 180,
+   "clean_words": 188,
+   "edits": 24
+  },
+  {
+   "id": "1-305551",
+   "file": "1-305551.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 212,
+   "clean_words": 217,
+   "edits": 44
+  },
+  {
+   "id": "1-352651",
+   "file": "1-352651.txt",
+   "level": "A",
+   "cefr": "A1.i",
+   "prose_words": 51,
+   "clean_words": 49,
+   "edits": 6
+  },
+  {
+   "id": "1-206499",
+   "file": "1-206499.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 99,
+   "clean_words": 97,
+   "edits": 9
+  },
+  {
+   "id": "1-131735",
+   "file": "1-131735.txt",
+   "level": "A",
+   "cefr": "A2.ii",
+   "prose_words": 206,
+   "clean_words": 205,
+   "edits": 63
+  },
+  {
+   "id": "5-150140",
+   "file": "5-150140.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 47,
+   "clean_words": 48,
+   "edits": 6
+  },
+  {
+   "id": "1-44929",
+   "file": "1-44929.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 88,
+   "clean_words": 83,
+   "edits": 17
+  },
+  {
+   "id": "1-85579",
+   "file": "1-85579.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 135,
+   "clean_words": 135,
+   "edits": 45
+  },
+  {
+   "id": "1-237683",
+   "file": "1-237683.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 152,
+   "clean_words": 159,
+   "edits": 30
+  },
+  {
+   "id": "5-132744",
+   "file": "5-132744.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 68,
+   "clean_words": 68,
+   "edits": 11
+  },
+  {
+   "id": "1-79070",
+   "file": "1-79070.txt",
+   "level": "A",
+   "cefr": "A2.i",
+   "prose_words": 134,
+   "clean_words": 121,
+   "edits": 26
+  },
+  {
+   "id": "1-274921",
+   "file": "1-274921.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 51,
+   "clean_words": 52,
+   "edits": 7
+  },
+  {
+   "id": "1-178486",
+   "file": "1-178486.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 133,
+   "clean_words": 131,
+   "edits": 21
+  },
+  {
+   "id": "1-159067",
+   "file": "1-159067.txt",
+   "level": "A",
+   "cefr": "A1.ii",
+   "prose_words": 46,
+   "clean_words": 47,
+   "edits": 5
+  },
+  {
+   "id": "1-2438",
+   "file": "1-2438.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 156,
+   "clean_words": 185,
+   "edits": 39
+  },
+  {
+   "id": "1-62573",
+   "file": "1-62573.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 173,
+   "clean_words": 177,
+   "edits": 30
+  },
+  {
+   "id": "5-1468742",
+   "file": "5-1468742.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 161,
+   "clean_words": 163,
+   "edits": 19
+  },
+  {
+   "id": "1-64896",
+   "file": "1-64896.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 160,
+   "clean_words": 161,
+   "edits": 12
+  },
+  {
+   "id": "1-299072",
+   "file": "1-299072.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 356,
+   "clean_words": 354,
+   "edits": 23
+  },
+  {
+   "id": "1-124255",
+   "file": "1-124255.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 176,
+   "clean_words": 173,
+   "edits": 25
+  },
+  {
+   "id": "1-229693",
+   "file": "1-229693.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 191,
+   "clean_words": 194,
+   "edits": 19
+  },
+  {
+   "id": "1-23546",
+   "file": "1-23546.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 142,
+   "clean_words": 141,
+   "edits": 17
+  },
+  {
+   "id": "1-302728",
+   "file": "1-302728.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 187,
+   "clean_words": 191,
+   "edits": 22
+  },
+  {
+   "id": "1-242348",
+   "file": "1-242348.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 194,
+   "clean_words": 197,
+   "edits": 25
+  },
+  {
+   "id": "1-86820",
+   "file": "1-86820.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 201,
+   "clean_words": 200,
+   "edits": 18
+  },
+  {
+   "id": "1-26190",
+   "file": "1-26190.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 126,
+   "clean_words": 126,
+   "edits": 27
+  },
+  {
+   "id": "4-51079",
+   "file": "4-51079.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 218,
+   "clean_words": 217,
+   "edits": 33
+  },
+  {
+   "id": "1-73073",
+   "file": "1-73073.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 196,
+   "clean_words": 204,
+   "edits": 22
+  },
+  {
+   "id": "1-85760",
+   "file": "1-85760.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 183,
+   "clean_words": 185,
+   "edits": 19
+  },
+  {
+   "id": "1-2462",
+   "file": "1-2462.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 159,
+   "clean_words": 164,
+   "edits": 22
+  },
+  {
+   "id": "1-15821",
+   "file": "1-15821.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 222,
+   "clean_words": 223,
+   "edits": 25
+  },
+  {
+   "id": "1-20668",
+   "file": "1-20668.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 112,
+   "clean_words": 115,
+   "edits": 6
+  },
+  {
+   "id": "1-340297",
+   "file": "1-340297.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 398,
+   "clean_words": 412,
+   "edits": 39
+  },
+  {
+   "id": "1-88588",
+   "file": "1-88588.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 201,
+   "clean_words": 199,
+   "edits": 22
+  },
+  {
+   "id": "1-161311",
+   "file": "1-161311.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 242,
+   "clean_words": 242,
+   "edits": 23
+  },
+  {
+   "id": "1-58916",
+   "file": "1-58916.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 326,
+   "clean_words": 320,
+   "edits": 44
+  },
+  {
+   "id": "1-231805",
+   "file": "1-231805.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 201,
+   "clean_words": 196,
+   "edits": 31
+  },
+  {
+   "id": "1-101306",
+   "file": "1-101306.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 305,
+   "clean_words": 307,
+   "edits": 50
+  },
+  {
+   "id": "1-37226",
+   "file": "1-37226.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 433,
+   "clean_words": 426,
+   "edits": 105
+  },
+  {
+   "id": "1-103750",
+   "file": "1-103750.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 320,
+   "clean_words": 328,
+   "edits": 63
+  },
+  {
+   "id": "1-64631",
+   "file": "1-64631.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 743,
+   "clean_words": 721,
+   "edits": 73
+  },
+  {
+   "id": "1-309096",
+   "file": "1-309096.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 181,
+   "clean_words": 185,
+   "edits": 15
+  },
+  {
+   "id": "1-119546",
+   "file": "1-119546.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 112,
+   "clean_words": 113,
+   "edits": 8
+  },
+  {
+   "id": "1-213384",
+   "file": "1-213384.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 228,
+   "clean_words": 224,
+   "edits": 24
+  },
+  {
+   "id": "1-28971",
+   "file": "1-28971.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 189,
+   "clean_words": 184,
+   "edits": 27
+  },
+  {
+   "id": "1-77672",
+   "file": "1-77672.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 153,
+   "clean_words": 149,
+   "edits": 20
+  },
+  {
+   "id": "1-231680",
+   "file": "1-231680.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 177,
+   "clean_words": 176,
+   "edits": 12
+  },
+  {
+   "id": "1-113960",
+   "file": "1-113960.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 260,
+   "clean_words": 263,
+   "edits": 35
+  },
+  {
+   "id": "1-206424",
+   "file": "1-206424.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 175,
+   "clean_words": 183,
+   "edits": 15
+  },
+  {
+   "id": "1-76008",
+   "file": "1-76008.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 180,
+   "clean_words": 191,
+   "edits": 27
+  },
+  {
+   "id": "1-305142",
+   "file": "1-305142.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 198,
+   "clean_words": 200,
+   "edits": 35
+  },
+  {
+   "id": "1-312965",
+   "file": "1-312965.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 193,
+   "clean_words": 197,
+   "edits": 7
+  },
+  {
+   "id": "1-63696",
+   "file": "1-63696.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 271,
+   "clean_words": 268,
+   "edits": 29
+  },
+  {
+   "id": "1-36197",
+   "file": "1-36197.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 217,
+   "clean_words": 216,
+   "edits": 21
+  },
+  {
+   "id": "5-1118018",
+   "file": "5-1118018.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 153,
+   "clean_words": 157,
+   "edits": 17
+  },
+  {
+   "id": "1-78927",
+   "file": "1-78927.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 226,
+   "clean_words": 229,
+   "edits": 31
+  },
+  {
+   "id": "5-247005",
+   "file": "5-247005.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 93,
+   "clean_words": 93,
+   "edits": 10
+  },
+  {
+   "id": "1-53411",
+   "file": "1-53411.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 135,
+   "clean_words": 138,
+   "edits": 12
+  },
+  {
+   "id": "5-133447",
+   "file": "5-133447.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 351,
+   "clean_words": 354,
+   "edits": 41
+  },
+  {
+   "id": "1-348877",
+   "file": "1-348877.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 175,
+   "clean_words": 173,
+   "edits": 13
+  },
+  {
+   "id": "1-119216",
+   "file": "1-119216.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 374,
+   "clean_words": 378,
+   "edits": 48
+  },
+  {
+   "id": "1-23699",
+   "file": "1-23699.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 151,
+   "clean_words": 150,
+   "edits": 16
+  },
+  {
+   "id": "1-38933",
+   "file": "1-38933.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 92,
+   "clean_words": 93,
+   "edits": 13
+  },
+  {
+   "id": "1-92662",
+   "file": "1-92662.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 203,
+   "clean_words": 208,
+   "edits": 28
+  },
+  {
+   "id": "1-3912",
+   "file": "1-3912.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 90,
+   "clean_words": 93,
+   "edits": 13
+  },
+  {
+   "id": "1-122354",
+   "file": "1-122354.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 161,
+   "clean_words": 163,
+   "edits": 15
+  },
+  {
+   "id": "1-2037",
+   "file": "1-2037.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 310,
+   "clean_words": 316,
+   "edits": 60
+  },
+  {
+   "id": "1-234566",
+   "file": "1-234566.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 256,
+   "clean_words": 255,
+   "edits": 29
+  },
+  {
+   "id": "1-69234",
+   "file": "1-69234.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 91,
+   "clean_words": 99,
+   "edits": 15
+  },
+  {
+   "id": "1-293592",
+   "file": "1-293592.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 155,
+   "clean_words": 150,
+   "edits": 10
+  },
+  {
+   "id": "1-86659",
+   "file": "1-86659.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 236,
+   "clean_words": 238,
+   "edits": 25
+  },
+  {
+   "id": "1-145065",
+   "file": "1-145065.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 162,
+   "clean_words": 160,
+   "edits": 11
+  },
+  {
+   "id": "1-41619",
+   "file": "1-41619.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 141,
+   "clean_words": 145,
+   "edits": 12
+  },
+  {
+   "id": "1-22881",
+   "file": "1-22881.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 151,
+   "clean_words": 150,
+   "edits": 13
+  },
+  {
+   "id": "1-87282",
+   "file": "1-87282.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 210,
+   "clean_words": 215,
+   "edits": 35
+  },
+  {
+   "id": "1-279532",
+   "file": "1-279532.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 146,
+   "clean_words": 146,
+   "edits": 16
+  },
+  {
+   "id": "1-85923",
+   "file": "1-85923.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 200,
+   "clean_words": 198,
+   "edits": 26
+  },
+  {
+   "id": "1-53947",
+   "file": "1-53947.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 201,
+   "clean_words": 210,
+   "edits": 31
+  },
+  {
+   "id": "1-339302",
+   "file": "1-339302.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 213,
+   "clean_words": 235,
+   "edits": 44
+  },
+  {
+   "id": "1-76205",
+   "file": "1-76205.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 173,
+   "clean_words": 173,
+   "edits": 20
+  },
+  {
+   "id": "1-276047",
+   "file": "1-276047.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 205,
+   "clean_words": 202,
+   "edits": 23
+  },
+  {
+   "id": "1-21108",
+   "file": "1-21108.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 190,
+   "clean_words": 187,
+   "edits": 13
+  },
+  {
+   "id": "1-103326",
+   "file": "1-103326.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 204,
+   "clean_words": 205,
+   "edits": 23
+  },
+  {
+   "id": "1-188647",
+   "file": "1-188647.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 211,
+   "clean_words": 212,
+   "edits": 9
+  },
+  {
+   "id": "1-1800",
+   "file": "1-1800.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 143,
+   "clean_words": 149,
+   "edits": 33
+  },
+  {
+   "id": "1-83803",
+   "file": "1-83803.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 250,
+   "clean_words": 241,
+   "edits": 34
+  },
+  {
+   "id": "1-137228",
+   "file": "1-137228.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 280,
+   "clean_words": 301,
+   "edits": 47
+  },
+  {
+   "id": "1-28359",
+   "file": "1-28359.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 151,
+   "clean_words": 153,
+   "edits": 20
+  },
+  {
+   "id": "1-289669",
+   "file": "1-289669.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 133,
+   "clean_words": 135,
+   "edits": 21
+  },
+  {
+   "id": "1-321131",
+   "file": "1-321131.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 107,
+   "clean_words": 102,
+   "edits": 11
+  },
+  {
+   "id": "1-113704",
+   "file": "1-113704.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 132,
+   "clean_words": 133,
+   "edits": 14
+  },
+  {
+   "id": "1-57385",
+   "file": "1-57385.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 230,
+   "clean_words": 233,
+   "edits": 38
+  },
+  {
+   "id": "1-30279",
+   "file": "1-30279.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 332,
+   "clean_words": 333,
+   "edits": 28
+  },
+  {
+   "id": "1-50091",
+   "file": "1-50091.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 225,
+   "clean_words": 223,
+   "edits": 47
+  },
+  {
+   "id": "1-49257",
+   "file": "1-49257.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 252,
+   "clean_words": 251,
+   "edits": 16
+  },
+  {
+   "id": "1-109525",
+   "file": "1-109525.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 367,
+   "clean_words": 369,
+   "edits": 54
+  },
+  {
+   "id": "1-90069",
+   "file": "1-90069.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 226,
+   "clean_words": 228,
+   "edits": 35
+  },
+  {
+   "id": "1-51056",
+   "file": "1-51056.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 330,
+   "clean_words": 318,
+   "edits": 41
+  },
+  {
+   "id": "1-95814",
+   "file": "1-95814.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 291,
+   "clean_words": 299,
+   "edits": 43
+  },
+  {
+   "id": "1-99369",
+   "file": "1-99369.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 220,
+   "clean_words": 245,
+   "edits": 50
+  },
+  {
+   "id": "1-250639",
+   "file": "1-250639.txt",
+   "level": "B",
+   "cefr": "B1.ii",
+   "prose_words": 202,
+   "clean_words": 202,
+   "edits": 25
+  },
+  {
+   "id": "1-109504",
+   "file": "1-109504.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 371,
+   "clean_words": 375,
+   "edits": 52
+  },
+  {
+   "id": "1-21193",
+   "file": "1-21193.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 150,
+   "clean_words": 150,
+   "edits": 13
+  },
+  {
+   "id": "1-1688",
+   "file": "1-1688.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 233,
+   "clean_words": 234,
+   "edits": 32
+  },
+  {
+   "id": "1-280644",
+   "file": "1-280644.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 239,
+   "clean_words": 241,
+   "edits": 16
+  },
+  {
+   "id": "1-238568",
+   "file": "1-238568.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 159,
+   "clean_words": 164,
+   "edits": 19
+  },
+  {
+   "id": "1-40600",
+   "file": "1-40600.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 110,
+   "clean_words": 109,
+   "edits": 19
+  },
+  {
+   "id": "1-29651",
+   "file": "1-29651.txt",
+   "level": "B",
+   "cefr": "B2.ii",
+   "prose_words": 159,
+   "clean_words": 162,
+   "edits": 15
+  },
+  {
+   "id": "1-49671",
+   "file": "1-49671.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 220,
+   "clean_words": 216,
+   "edits": 24
+  },
+  {
+   "id": "1-110483",
+   "file": "1-110483.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 105,
+   "clean_words": 102,
+   "edits": 19
+  },
+  {
+   "id": "1-212412",
+   "file": "1-212412.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 174,
+   "clean_words": 176,
+   "edits": 10
+  },
+  {
+   "id": "1-159921",
+   "file": "1-159921.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 168,
+   "clean_words": 169,
+   "edits": 7
+  },
+  {
+   "id": "1-18715",
+   "file": "1-18715.txt",
+   "level": "B",
+   "cefr": "B2.i",
+   "prose_words": 169,
+   "clean_words": 170,
+   "edits": 6
+  },
+  {
+   "id": "1-24236",
+   "file": "1-24236.txt",
+   "level": "B",
+   "cefr": "B1.i",
+   "prose_words": 213,
+   "clean_words": 213,
+   "edits": 33
+  },
+  {
+   "id": "1-169309",
+   "file": "1-169309.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 205,
+   "clean_words": 209,
+   "edits": 9
+  },
+  {
+   "id": "1-48996",
+   "file": "1-48996.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 216,
+   "clean_words": 214,
+   "edits": 16
+  },
+  {
+   "id": "1-26501",
+   "file": "1-26501.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 215,
+   "clean_words": 214,
+   "edits": 19
+  },
+  {
+   "id": "1-71282",
+   "file": "1-71282.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 206,
+   "clean_words": 202,
+   "edits": 10
+  },
+  {
+   "id": "1-46629",
+   "file": "1-46629.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 229,
+   "clean_words": 231,
+   "edits": 14
+  },
+  {
+   "id": "1-83764",
+   "file": "1-83764.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 219,
+   "clean_words": 218,
+   "edits": 8
+  },
+  {
+   "id": "1-25841",
+   "file": "1-25841.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 283,
+   "clean_words": 280,
+   "edits": 23
+  },
+  {
+   "id": "1-37034",
+   "file": "1-37034.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 570,
+   "clean_words": 583,
+   "edits": 57
+  },
+  {
+   "id": "1-104967",
+   "file": "1-104967.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 1163,
+   "clean_words": 1165,
+   "edits": 57
+  },
+  {
+   "id": "1-4433",
+   "file": "1-4433.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 304,
+   "clean_words": 304,
+   "edits": 13
+  },
+  {
+   "id": "1-156529",
+   "file": "1-156529.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 213,
+   "clean_words": 217,
+   "edits": 13
+  },
+  {
+   "id": "1-148113",
+   "file": "1-148113.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 213,
+   "clean_words": 216,
+   "edits": 14
+  },
+  {
+   "id": "1-45388",
+   "file": "1-45388.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 197,
+   "clean_words": 200,
+   "edits": 6
+  },
+  {
+   "id": "1-164820",
+   "file": "1-164820.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 291,
+   "clean_words": 294,
+   "edits": 9
+  },
+  {
+   "id": "1-339234",
+   "file": "1-339234.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 117,
+   "clean_words": 117,
+   "edits": 10
+  },
+  {
+   "id": "1-80653",
+   "file": "1-80653.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 222,
+   "clean_words": 222,
+   "edits": 21
+  },
+  {
+   "id": "1-64227",
+   "file": "1-64227.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 274,
+   "clean_words": 277,
+   "edits": 30
+  },
+  {
+   "id": "1-261213",
+   "file": "1-261213.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 310,
+   "clean_words": 309,
+   "edits": 7
+  },
+  {
+   "id": "1-123622",
+   "file": "1-123622.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 362,
+   "clean_words": 362,
+   "edits": 22
+  },
+  {
+   "id": "1-285845",
+   "file": "1-285845.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 182,
+   "clean_words": 182,
+   "edits": 2
+  },
+  {
+   "id": "1-3984",
+   "file": "1-3984.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 188,
+   "clean_words": 185,
+   "edits": 14
+  },
+  {
+   "id": "5-4360330",
+   "file": "5-4360330.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 312,
+   "clean_words": 317,
+   "edits": 8
+  },
+  {
+   "id": "1-352489",
+   "file": "1-352489.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 124,
+   "clean_words": 124,
+   "edits": 1
+  },
+  {
+   "id": "1-41565",
+   "file": "1-41565.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 65,
+   "clean_words": 66,
+   "edits": 4
+  },
+  {
+   "id": "1-86380",
+   "file": "1-86380.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 262,
+   "clean_words": 263,
+   "edits": 12
+  },
+  {
+   "id": "1-41802",
+   "file": "1-41802.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 205,
+   "clean_words": 207,
+   "edits": 19
+  },
+  {
+   "id": "1-161431",
+   "file": "1-161431.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 196,
+   "clean_words": 195,
+   "edits": 5
+  },
+  {
+   "id": "1-45585",
+   "file": "1-45585.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 536,
+   "clean_words": 545,
+   "edits": 27
+  },
+  {
+   "id": "1-272823",
+   "file": "1-272823.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 162,
+   "clean_words": 164,
+   "edits": 15
+  },
+  {
+   "id": "1-172812",
+   "file": "1-172812.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 280,
+   "clean_words": 286,
+   "edits": 26
+  },
+  {
+   "id": "1-55770",
+   "file": "1-55770.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 239,
+   "clean_words": 239,
+   "edits": 15
+  },
+  {
+   "id": "1-2377",
+   "file": "1-2377.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 165,
+   "clean_words": 162,
+   "edits": 8
+  },
+  {
+   "id": "1-26457",
+   "file": "1-26457.txt",
+   "level": "C",
+   "cefr": "C2+",
+   "prose_words": 184,
+   "clean_words": 185,
+   "edits": 5
+  },
+  {
+   "id": "1-91123",
+   "file": "1-91123.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 574,
+   "clean_words": 570,
+   "edits": 36
+  },
+  {
+   "id": "1-36593",
+   "file": "1-36593.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 353,
+   "clean_words": 353,
+   "edits": 15
+  },
+  {
+   "id": "1-80028",
+   "file": "1-80028.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 284,
+   "clean_words": 286,
+   "edits": 10
+  },
+  {
+   "id": "1-81239",
+   "file": "1-81239.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 171,
+   "clean_words": 172,
+   "edits": 8
+  },
+  {
+   "id": "1-146130",
+   "file": "1-146130.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 148,
+   "clean_words": 149,
+   "edits": 5
+  },
+  {
+   "id": "1-36904",
+   "file": "1-36904.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 287,
+   "clean_words": 289,
+   "edits": 20
+  },
+  {
+   "id": "1-3976",
+   "file": "1-3976.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 235,
+   "clean_words": 235,
+   "edits": 12
+  },
+  {
+   "id": "1-275697",
+   "file": "1-275697.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 168,
+   "clean_words": 169,
+   "edits": 3
+  },
+  {
+   "id": "1-78197",
+   "file": "1-78197.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 242,
+   "clean_words": 243,
+   "edits": 15
+  },
+  {
+   "id": "1-311118",
+   "file": "1-311118.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 208,
+   "clean_words": 206,
+   "edits": 17
+  },
+  {
+   "id": "1-132219",
+   "file": "1-132219.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 208,
+   "clean_words": 205,
+   "edits": 12
+  },
+  {
+   "id": "1-147392",
+   "file": "1-147392.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 186,
+   "clean_words": 188,
+   "edits": 10
+  },
+  {
+   "id": "1-70509",
+   "file": "1-70509.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 224,
+   "clean_words": 224,
+   "edits": 23
+  },
+  {
+   "id": "1-129891",
+   "file": "1-129891.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 206,
+   "clean_words": 209,
+   "edits": 7
+  },
+  {
+   "id": "1-141483",
+   "file": "1-141483.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 155,
+   "clean_words": 157,
+   "edits": 11
+  },
+  {
+   "id": "1-223307",
+   "file": "1-223307.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 331,
+   "clean_words": 326,
+   "edits": 34
+  },
+  {
+   "id": "1-335078",
+   "file": "1-335078.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 334,
+   "clean_words": 341,
+   "edits": 36
+  },
+  {
+   "id": "1-217562",
+   "file": "1-217562.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 219,
+   "clean_words": 222,
+   "edits": 10
+  },
+  {
+   "id": "1-1690",
+   "file": "1-1690.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 261,
+   "clean_words": 265,
+   "edits": 17
+  },
+  {
+   "id": "1-101302",
+   "file": "1-101302.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 312,
+   "clean_words": 312,
+   "edits": 18
+  },
+  {
+   "id": "1-30234",
+   "file": "1-30234.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 570,
+   "clean_words": 567,
+   "edits": 27
+  },
+  {
+   "id": "1-325739",
+   "file": "1-325739.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 412,
+   "clean_words": 409,
+   "edits": 20
+  },
+  {
+   "id": "1-24840",
+   "file": "1-24840.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 44,
+   "clean_words": 44,
+   "edits": 0
+  },
+  {
+   "id": "1-163881",
+   "file": "1-163881.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 359,
+   "clean_words": 360,
+   "edits": 24
+  },
+  {
+   "id": "1-33684",
+   "file": "1-33684.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 270,
+   "clean_words": 275,
+   "edits": 22
+  },
+  {
+   "id": "1-75397",
+   "file": "1-75397.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 337,
+   "clean_words": 337,
+   "edits": 19
+  },
+  {
+   "id": "1-291446",
+   "file": "1-291446.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 394,
+   "clean_words": 394,
+   "edits": 22
+  },
+  {
+   "id": "1-63983",
+   "file": "1-63983.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 267,
+   "clean_words": 268,
+   "edits": 14
+  },
+  {
+   "id": "1-22135",
+   "file": "1-22135.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 189,
+   "clean_words": 189,
+   "edits": 2
+  },
+  {
+   "id": "1-262309",
+   "file": "1-262309.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 206,
+   "clean_words": 204,
+   "edits": 8
+  },
+  {
+   "id": "1-2849",
+   "file": "1-2849.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 222,
+   "clean_words": 229,
+   "edits": 23
+  },
+  {
+   "id": "1-236958",
+   "file": "1-236958.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 319,
+   "clean_words": 322,
+   "edits": 12
+  },
+  {
+   "id": "1-81275",
+   "file": "1-81275.txt",
+   "level": "C",
+   "cefr": "C1.ii",
+   "prose_words": 372,
+   "clean_words": 374,
+   "edits": 35
+  },
+  {
+   "id": "1-2785",
+   "file": "1-2785.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 491,
+   "clean_words": 486,
+   "edits": 17
+  },
+  {
+   "id": "1-23279",
+   "file": "1-23279.txt",
+   "level": "C",
+   "cefr": "C2.i",
+   "prose_words": 176,
+   "clean_words": 176,
+   "edits": 5
+  },
+  {
+   "id": "1-114249",
+   "file": "1-114249.txt",
+   "level": "C",
+   "cefr": "C1.i",
+   "prose_words": 192,
+   "clean_words": 194,
+   "edits": 11
+  },
+  {
+   "id": "1-42655",
+   "file": "1-42655.txt",
+   "level": "C",
+   "cefr": "C2.ii",
+   "prose_words": 169,
+   "clean_words": 168,
+   "edits": 4
+  },
+  {
+   "id": "7-5819177",
+   "file": "7-5819177.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 412,
+   "clean_words": 411,
+   "edits": 34
+  },
+  {
+   "id": "7-5819215",
+   "file": "7-5819215.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 357,
+   "clean_words": 357,
+   "edits": 5
+  },
+  {
+   "id": "7-5819167",
+   "file": "7-5819167.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 517,
+   "clean_words": 518,
+   "edits": 27
+  },
+  {
+   "id": "7-5819168",
+   "file": "7-5819168.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 488,
+   "clean_words": 484,
+   "edits": 11
+  },
+  {
+   "id": "7-5819169",
+   "file": "7-5819169.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 529,
+   "clean_words": 528,
+   "edits": 14
+  },
+  {
+   "id": "7-5819170",
+   "file": "7-5819170.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 495,
+   "clean_words": 494,
+   "edits": 25
+  },
+  {
+   "id": "7-5819171",
+   "file": "7-5819171.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 475,
+   "clean_words": 473,
+   "edits": 12
+  },
+  {
+   "id": "7-5819172",
+   "file": "7-5819172.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 535,
+   "clean_words": 534,
+   "edits": 5
+  },
+  {
+   "id": "7-5819173",
+   "file": "7-5819173.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 530,
+   "clean_words": 529,
+   "edits": 11
+  },
+  {
+   "id": "7-5819174",
+   "file": "7-5819174.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 354,
+   "clean_words": 358,
+   "edits": 31
+  },
+  {
+   "id": "7-5819176",
+   "file": "7-5819176.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 216,
+   "clean_words": 217,
+   "edits": 22
+  },
+  {
+   "id": "7-5819175",
+   "file": "7-5819175.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 451,
+   "clean_words": 450,
+   "edits": 52
+  },
+  {
+   "id": "7-5819178",
+   "file": "7-5819178.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 400,
+   "clean_words": 400,
+   "edits": 12
+  },
+  {
+   "id": "7-5819180",
+   "file": "7-5819180.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 289,
+   "clean_words": 289,
+   "edits": 25
+  },
+  {
+   "id": "7-5819181",
+   "file": "7-5819181.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 353,
+   "clean_words": 355,
+   "edits": 17
+  },
+  {
+   "id": "7-5819182",
+   "file": "7-5819182.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 498,
+   "clean_words": 499,
+   "edits": 26
+  },
+  {
+   "id": "7-5819183",
+   "file": "7-5819183.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 456,
+   "clean_words": 456,
+   "edits": 6
+  },
+  {
+   "id": "7-5819203",
+   "file": "7-5819203.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 491,
+   "clean_words": 473,
+   "edits": 30
+  },
+  {
+   "id": "7-5819214",
+   "file": "7-5819214.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 415,
+   "clean_words": 416,
+   "edits": 10
+  },
+  {
+   "id": "7-5819184",
+   "file": "7-5819184.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 306,
+   "clean_words": 306,
+   "edits": 4
+  },
+  {
+   "id": "7-5819185",
+   "file": "7-5819185.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 481,
+   "clean_words": 481,
+   "edits": 25
+  },
+  {
+   "id": "7-5819186",
+   "file": "7-5819186.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 518,
+   "clean_words": 519,
+   "edits": 19
+  },
+  {
+   "id": "7-5819187",
+   "file": "7-5819187.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 179,
+   "clean_words": 186,
+   "edits": 33
+  },
+  {
+   "id": "7-5819188",
+   "file": "7-5819188.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 493,
+   "clean_words": 497,
+   "edits": 28
+  },
+  {
+   "id": "7-5819189",
+   "file": "7-5819189.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 540,
+   "clean_words": 537,
+   "edits": 36
+  },
+  {
+   "id": "7-5819191",
+   "file": "7-5819191.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 328,
+   "clean_words": 330,
+   "edits": 29
+  },
+  {
+   "id": "7-5819190",
+   "file": "7-5819190.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 491,
+   "clean_words": 492,
+   "edits": 7
+  },
+  {
+   "id": "7-5819192",
+   "file": "7-5819192.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 447,
+   "clean_words": 445,
+   "edits": 21
+  },
+  {
+   "id": "7-5819193",
+   "file": "7-5819193.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 448,
+   "clean_words": 449,
+   "edits": 9
+  },
+  {
+   "id": "7-5819194",
+   "file": "7-5819194.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 519,
+   "clean_words": 513,
+   "edits": 16
+  },
+  {
+   "id": "7-5819195",
+   "file": "7-5819195.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 407,
+   "clean_words": 407,
+   "edits": 15
+  },
+  {
+   "id": "7-5819196",
+   "file": "7-5819196.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 456,
+   "clean_words": 457,
+   "edits": 11
+  },
+  {
+   "id": "7-5819197",
+   "file": "7-5819197.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 272,
+   "clean_words": 271,
+   "edits": 16
+  },
+  {
+   "id": "7-5819199",
+   "file": "7-5819199.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 381,
+   "clean_words": 383,
+   "edits": 13
+  },
+  {
+   "id": "7-5819200",
+   "file": "7-5819200.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 320,
+   "clean_words": 320,
+   "edits": 5
+  },
+  {
+   "id": "7-5819201",
+   "file": "7-5819201.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 505,
+   "clean_words": 507,
+   "edits": 16
+  },
+  {
+   "id": "7-5819202",
+   "file": "7-5819202.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 391,
+   "clean_words": 392,
+   "edits": 38
+  },
+  {
+   "id": "7-5819204",
+   "file": "7-5819204.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 392,
+   "clean_words": 392,
+   "edits": 13
+  },
+  {
+   "id": "7-5819205",
+   "file": "7-5819205.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 304,
+   "clean_words": 299,
+   "edits": 12
+  },
+  {
+   "id": "7-5819206",
+   "file": "7-5819206.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 302,
+   "clean_words": 303,
+   "edits": 7
+  },
+  {
+   "id": "7-5819207",
+   "file": "7-5819207.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 404,
+   "clean_words": 408,
+   "edits": 25
+  },
+  {
+   "id": "7-5819208",
+   "file": "7-5819208.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 412,
+   "clean_words": 412,
+   "edits": 33
+  },
+  {
+   "id": "7-5819209",
+   "file": "7-5819209.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 376,
+   "clean_words": 379,
+   "edits": 18
+  },
+  {
+   "id": "7-5819210",
+   "file": "7-5819210.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 425,
+   "clean_words": 422,
+   "edits": 36
+  },
+  {
+   "id": "7-5819211",
+   "file": "7-5819211.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 369,
+   "clean_words": 366,
+   "edits": 19
+  },
+  {
+   "id": "7-5819213",
+   "file": "7-5819213.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 210,
+   "clean_words": 215,
+   "edits": 18
+  },
+  {
+   "id": "7-5819216",
+   "file": "7-5819216.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 501,
+   "clean_words": 500,
+   "edits": 12
+  },
+  {
+   "id": "7-5819217",
+   "file": "7-5819217.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 250,
+   "clean_words": 250,
+   "edits": 8
+  },
+  {
+   "id": "7-5819218",
+   "file": "7-5819218.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 478,
+   "clean_words": 472,
+   "edits": 21
+  },
+  {
+   "id": "7-5819219",
+   "file": "7-5819219.txt",
+   "level": "N",
+   "cefr": "N",
+   "prose_words": 448,
+   "clean_words": 445,
+   "edits": 8
+  }
+ ]
+}

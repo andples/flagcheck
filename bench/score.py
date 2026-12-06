@@ -36,6 +36,9 @@ CORPORA = {
     "c2-latex": ("c2/latex/clean", "c2/latex/injected", ".tex"),
     "c2-markdown": ("c2/markdown/clean", "c2/markdown/injected", ".md"),
     "c2-typst": ("c2/typst/clean", "c2/typst/injected", ".typ"),
+    # W&I+LOCNESS dev (bench/wi.py): real learner errors; "clean" is the
+    # corrected essay. Licence: never commit data/wi or runs on it.
+    "wi": ("wi/clean", "wi/original", ".txt"),
 }
 
 
@@ -54,6 +57,8 @@ def corpus_papers(name: str) -> list[dict]:
             for p in manifest["papers"]
             if "file" in p["formats"][fmt]
         ]
+    if name == "wi":
+        return json.loads((ROOT / "corpus" / "wi" / "manifest.json").read_text())["papers"]
     ext = CORPORA[name][2]
     manifest = json.loads((ROOT / "corpus" / "manifest.json").read_text())
     return [{**p, "file": p["file"].replace(".tex", ext)} for p in manifest["papers"]]
@@ -115,7 +120,7 @@ def main() -> None:
     # (corpus/injection-invalid.json; same gold order in every corpus copy).
     # C2 has its own list, keyed by each gold line's latex_index.
     inv_path = ROOT / "corpus" / ("c2/injection-invalid.json" if name.startswith("c2-") else "injection-invalid.json")
-    invalid = {(i["paper"], i["gold_index"]) for i in json.loads(inv_path.read_text())["items"]} if inv_path.exists() else set()
+    invalid = {(i["paper"], i["gold_index"]) for i in json.loads(inv_path.read_text())["items"]} if inv_path.exists() and name != "wi" else set()
     gold = {
         p["file"]: [
             g
