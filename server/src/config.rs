@@ -74,6 +74,10 @@ pub struct Settings {
     pub max_context_tokens: usize,
     /// Experiment only (A4): a named variant from `prompt::VARIANTS`.
     pub prompt_variant: Option<String>,
+    /// OpenAI-compatible only: extra JSON fields merged into each request,
+    /// e.g. {"chat_template_kwargs":{"enable_thinking":false}} for local
+    /// servers.
+    pub extra_body: Option<serde_json::Value>,
 }
 
 impl Default for Settings {
@@ -98,6 +102,7 @@ impl Default for Settings {
             max_tokens: 8000,
             max_context_tokens: 60_000,
             prompt_variant: None,
+            extra_body: None,
         }
     }
 }

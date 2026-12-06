@@ -191,7 +191,8 @@ def main() -> None:
     )
 
     if args.only != "harper":
-        if not os.environ.get("ANTHROPIC_API_KEY"):
+        local = '"openai"' in (args.settings or "")
+        if not local and not os.environ.get("ANTHROPIC_API_KEY"):
             sys.exit("ANTHROPIC_API_KEY is not set")
         key = args.tag
         fc = meta.setdefault("flagcheck_runs", {})

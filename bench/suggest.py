@@ -50,6 +50,9 @@ RUNS = ROOT / "runs"
 API = "https://api.anthropic.com/v1/messages"
 API_VERSION = "2026-10-21"
 MODEL = "claude-haiku-5-5"
+# Set by --backend openai: {"url", "model", "key", "extra"} for an
+# OpenAI-compatible server (llama.cpp, vLLM, ...). None = Anthropic.
+OPENAI: dict | None = None
 BATCH = 4
 CONCURRENCY = 4
 MAX_TOKENS = 8000
@@ -106,6 +109,18 @@ def body(document: str | None, paragraphs: list[tuple[int, str]], fmt: str) -> d
     check = f"Check these {fmt} paragraphs:\n" + "".join(
         f'<paragraph id="{i}">\n{t}\n</paragraph>\n' for i, t in paragraphs
     )
+    if OPENAI is not None:
+        # Same layout as flagcheck's OpenAI-compatible backend
+        # (server/src/backend/openai.rs): document block, blank line, check.
+        user = (f'<document format="{fmt}">\n{document}\n</document>\n\n' if document is not None else "") + check
+        return {
+            "model": OPENAI["model"],
+            "max_tokens": MAX_TOKENS,
+            "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}],
+            "response_format": {"type": "json_schema",
+                                "json_schema": {"name": "paragraphs", "strict": True, "schema": SCHEMA}},
+            **OPENAI["extra"],
+        }
     content = [{"type": "text", "text": check}]
     if document is not None:
         content.insert(0, {
@@ -125,18 +140,18 @@ def body(document: str | None, paragraphs: list[tuple[int, str]], fmt: str) -> d
 
 def call(req: dict) -> dict:
     data = json.dumps(req).encode()
+    if OPENAI is not None:
+        url, headers = OPENAI["url"], {"content-type": "application/json"}
+        if OPENAI["key"]:
+            headers["authorization"] = f"Bearer {OPENAI['key']}"
+    else:
+        url = API
+        headers = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": API_VERSION,
+                   "content-type": "application/json"}
     for attempt in range(6):
-        r = urllib.request.Request(
-            API,
-            data=data,
-            headers={
-                "x-api-key": os.environ["ANTHROPIC_API_KEY"],
-                "anthropic-version": API_VERSION,
-                "content-type": "application/json",
-            },
-        )
+        r = urllib.request.Request(url, data=data, headers=headers)
         try:
-            with urllib.request.urlopen(r, timeout=300) as resp:
+            with urllib.request.urlopen(r, timeout=1800) as resp:
                 return json.loads(resp.read())
         except urllib.error.HTTPError as e:
             if e.code in (429, 529) or e.code >= 500:
@@ -232,10 +247,16 @@ def run_paper(src: Path, out: Path, log: Path, rew: Path, context: str = "docume
 
     logs, rows = [], []
     for chunk, resp in results:
-        reply = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
         err = None
-        if resp.get("stop_reason") in ("max_tokens", "refusal"):
-            err = resp["stop_reason"]
+        if OPENAI is not None:
+            choice = (resp.get("choices") or [{}])[0]
+            reply = (choice.get("message") or {}).get("content") or ""
+            if choice.get("finish_reason") == "length":
+                err = "max_tokens"
+        else:
+            reply = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+            if resp.get("stop_reason") in ("max_tokens", "refusal"):
+                err = resp["stop_reason"]
         try:
             got = {p["paragraph"]: p["text"] for p in json.loads(reply)["paragraphs"]}
         except (ValueError, KeyError, TypeError):
@@ -324,6 +345,7 @@ def summary(run_dir: Path, tag: str) -> dict:
 
 
 def main() -> None:
+    global OPENAI, CONCURRENCY
     ap = argparse.ArgumentParser()
     ap.add_argument("run")
     ap.add_argument("--tag", default="sg-b4")
@@ -333,7 +355,21 @@ def main() -> None:
     ap.add_argument("--rediff", action="store_true", help="recompute flags from saved rewrites")
     ap.add_argument("--context", choices=["document", "paragraph"], default="document")
     ap.add_argument("--corpus", help="recorded in meta.json on first use (as run.py)")
+    ap.add_argument("--backend", choices=["anthropic", "openai"], default="anthropic")
+    ap.add_argument("--base-url", default="http://localhost:8080/v1", help="openai backend")
+    ap.add_argument("--model", help="openai backend: model name sent to the server")
+    ap.add_argument("--api-key-env", help="openai backend: env var holding a key (local servers need none)")
+    ap.add_argument("--extra", default="{}", help='openai backend: JSON merged into each request, '
+                    'e.g. \'{"chat_template_kwargs":{"enable_thinking":false}}\'')
+    ap.add_argument("--concurrency", type=int, default=CONCURRENCY, help="requests in flight per paper")
     args = ap.parse_args()
+    CONCURRENCY = args.concurrency
+    if args.backend == "openai":
+        if not args.model:
+            sys.exit("--model is required with --backend openai")
+        OPENAI = {"url": args.base_url.rstrip("/") + "/chat/completions", "model": args.model,
+                  "key": os.environ.get(args.api_key_env) if args.api_key_env else None,
+                  "extra": json.loads(args.extra)}
     run_dir = RUNS / args.run
 
     if args.rediff:
@@ -346,7 +382,7 @@ def main() -> None:
         print(json.dumps(s, indent=1))
         return
 
-    if not os.environ.get("ANTHROPIC_API_KEY"):
+    if OPENAI is None and not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY is not set")
     meta_path = run_dir / "meta.json"
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -358,7 +394,10 @@ def main() -> None:
         meta_path.write_text(json.dumps(meta, indent=1) + "\n")
     clean_dir, inj_dir, papers = corpus(run_dir)
     entry = meta.setdefault("suggest_runs", {}).setdefault(args.tag, {"jobs": {}})
-    entry.update({"commit": commit(), "model": MODEL, "batch": BATCH, "effort": "medium", "thinking": "disabled",
+    backend = ({"backend": "openai", "base_url": args.base_url, "model": OPENAI["model"], "extra": OPENAI["extra"],
+                "effort": None, "thinking": "via extra"} if OPENAI else
+               {"backend": "anthropic", "model": MODEL, "effort": "medium", "thinking": "disabled"})
+    entry.update({"commit": commit(), **backend, "batch": BATCH, "concurrency": CONCURRENCY,
                   "max_tokens": MAX_TOKENS, "context": args.context, "suggest_prompt_version": SUGGEST_PROMPT_VERSION,
                   "repeats": args.repeats})
     jobs = []

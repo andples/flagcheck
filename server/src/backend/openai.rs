@@ -15,6 +15,7 @@ pub struct OpenAi {
     effort: Option<String>,
     json_mode: String,
     system: String,
+    extra_body: Option<Value>,
 }
 
 impl OpenAi {
@@ -30,6 +31,7 @@ impl OpenAi {
             model: s.model(),
             effort: s.effort(),
             json_mode: s.json_mode.clone(),
+            extra_body: s.extra_body.clone(),
             // Validated in backend::build.
             system: system(s.prompt_variant.as_deref()).map(|c| c.into_owned()).unwrap_or_default(),
         }
@@ -61,6 +63,11 @@ impl OpenAi {
         }
         if let Some(e) = &self.effort {
             body["reasoning_effort"] = json!(e);
+        }
+        if let Some(Value::Object(extra)) = &self.extra_body {
+            for (k, v) in extra {
+                body[k] = v.clone();
+            }
         }
         body
     }
