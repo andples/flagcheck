@@ -9,7 +9,13 @@ Tools written into bench/runs/<run>/:
                  dictionary of every word flagged as a misspelling at least
                  twice in the clean paper
 
-Usage: bench/ltex.py RUN_NAME
+With --ngrams DIR (LanguageTool n-gram data; DIR holds en/), instead:
+  ltex-ngram-default  ltex-default plus ltex.additionalRules.languageModel
+  ltex-ngram-tuned    ltex-tuned plus the same; language and dictionary
+                      picked by the same procedure, with the n-grams on
+Those write meta.json["ltex_ngram"] once, at the end.
+
+Usage: bench/ltex.py RUN_NAME [--ngrams DIR]
 """
 
 import collections
@@ -148,11 +154,50 @@ def to_bytes(text: str, diags: list[dict]) -> list[dict]:
     return out
 
 
-def settings(lang: str, words: list[str]) -> dict:
-    return {"ltex": {"language": lang, "dictionary": {lang: words}, "checkFrequency": "edit"}}
+def settings(lang: str, words: list[str], ngrams: str | None = None) -> dict:
+    s = {"ltex": {"language": lang, "dictionary": {lang: words}, "checkFrequency": "edit"}}
+    if ngrams:
+        s["ltex"]["additionalRules"] = {"languageModel": ngrams}
+    return s
+
+
+def main_ngram(run: Path, ngrams: str):
+    """ltex-default / ltex-tuned with LanguageTool's n-gram data added."""
+    clean_dir, inj_dir, papers = corpus(run)
+    info = {"version": "ltex-ls-plus 18.7.0", "languageModel": ngrams, "papers": {}}
+    for paper in papers:
+        clean, inj = clean_dir / paper, inj_dir / paper
+        lid = {"tex": "latex", "md": "markdown", "typ": "typst"}.get(paper.rsplit(".", 1)[-1], "plaintext")
+        default = diagnostics(clean, settings("en-US", [], ngrams), lid)
+        write(run / "ltex-ngram-default" / "clean" / f"{paper}.jsonl", default)
+        write(run / "ltex-ngram-default" / "injected" / f"{paper}.jsonl",
+              diagnostics(inj, settings("en-US", [], ngrams), lid))
+        gb = diagnostics(clean, settings("en-GB", [], ngrams), lid)
+        lang, base = ("en-GB", gb) if len(gb) < len(default) else ("en-US", default)
+        spelled = collections.Counter(f["quote"] for f in base if "MORFOLOGIK" in f["category"])
+        words = sorted(w for w, n in spelled.items() if n >= 2)
+        write(run / "ltex-ngram-tuned" / "clean" / f"{paper}.jsonl", diagnostics(clean, settings(lang, words, ngrams), lid))
+        write(run / "ltex-ngram-tuned" / "injected" / f"{paper}.jsonl", diagnostics(inj, settings(lang, words, ngrams), lid))
+        ngram_rules = collections.Counter(f["category"] for f in default if "CONFUSION" in f["category"])
+        info["papers"][paper] = {"language": lang, "dictionary_words": len(words),
+                                 "counts": {"en-US": len(default), "en-GB": len(gb)},
+                                 "confusion_rule_flags_default_clean": sum(ngram_rules.values())}
+        print(f"ltex-ngram {paper}: {lang}, {len(words)} dictionary words, {len(default)} default diagnostics, "
+              f"{sum(ngram_rules.values())} confusion-rule flags", flush=True)
+    # Other processes may write meta.json: read-modify-write once, at the end.
+    meta_path = run / "meta.json"
+    meta = json.loads(meta_path.read_text())
+    meta["ltex_ngram"] = info
+    meta_path.write_text(json.dumps(meta, indent=1) + "\n")
 
 
 def main():
+    if "--ngrams" in sys.argv:
+        k = sys.argv.index("--ngrams")
+        ngrams = str(Path(sys.argv[k + 1]).expanduser().resolve())
+        if not (Path(ngrams) / "en").is_dir():
+            sys.exit(f"{ngrams} has no en/ directory")
+        return main_ngram(ROOT / "runs" / sys.argv[1], ngrams)
     run = ROOT / "runs" / sys.argv[1]
     clean_dir, inj_dir, papers = corpus(run)
     meta_path = run / "meta.json"
