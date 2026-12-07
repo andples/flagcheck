@@ -347,11 +347,11 @@ async fn run(client: Client, state: Arc<Mutex<State>>, uri: Uri) {
     for t in tasks {
         all_ok &= t.await.unwrap_or(false);
     }
-    // Paragraphs edited while we waited are still unchecked; go again.
-    // After an error, wait for the next edit instead of retrying in a loop.
-    if all_ok {
-        Box::pin(run(client, state, uri)).await;
-    }
+    // Paragraphs edited while we waited are not re-checked here: each edit
+    // scheduled its own debounced check, which runs once typing pauses.
+    // (Re-running at once skipped the debounce and checked half-typed text
+    // back to back; LOG E5.) After an error, wait for the next edit too.
+    let _ = all_ok;
 }
 
 /// One line per request for the editor's language server log, e.g.

@@ -1,0 +1,214 @@
+{
+ "typing": {
+  "minutes": 11.6,
+  "keystrokes": 1748,
+  "checks": 18,
+  "requests": 18,
+  "checks_per_hour": 93.3,
+  "requests_per_hour": 93.3,
+  "pauses_over_debounce": 19,
+  "pauses_with_check_done": 13,
+  "pauses_check_unfinished": 5,
+  "pauses_no_request": 1,
+  "delay_s": {
+   "median": 2.653,
+   "p90": 2.971,
+   "max": 3.013
+  },
+  "delay_minus_debounce_s": {
+   "median": 1.153,
+   "p90": 1.471
+  },
+  "request_latency_ms": {
+   "median": 1123.5,
+   "p90": 1464.2,
+   "max": 1509
+  },
+  "usd": 0.0038,
+  "usd_per_hour": 0.0197,
+  "usd_per_request": 0.000211,
+  "cost_share": {
+   "input": 0.063,
+   "output": 0.153,
+   "cache_read": 0.784,
+   "cache_write_5m": 0.0
+  },
+  "tokens": {
+   "input": 2440,
+   "output": 1162,
+   "cache_read": 297828,
+   "cache_write_5m": 0
+  },
+  "debounce_fired_only": {
+   "requests": 18,
+   "requests_per_hour": 93.3,
+   "usd_per_hour": 0.0197
+  }
+ },
+ "open_trimmed_in_replay": [
+  {
+   "paper": "2608.17029.tex",
+   "first_diagnostics_s": 1.25,
+   "all_diagnostics_s": 6.48,
+   "requests": 17,
+   "paragraphs_checked": 66,
+   "usd": 0.00722,
+   "share": {
+    "input": 0.174,
+    "output": 0.173,
+    "cache_read": 0.367,
+    "cache_write_5m": 0.287
+   }
+  }
+ ],
+ "open_whole_paper": [],
+ "errors": 0,
+ "total_usd": 0.011,
+ "runs": [
+  {
+   "meta": {
+    "mode": "replay",
+    "paper": "2608.17029.tex",
+    "chars": 42535,
+    "seed": 1,
+    "paragraphs": [
+     {
+      "start": 21307,
+      "chars": 514
+     },
+     {
+      "start": 29094,
+      "chars": 659
+     },
+     {
+      "start": 40820,
+      "chars": 575
+     }
+    ],
+    "planned_s": 693.7,
+    "limit_s": null
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 1.25,
+    "all_diagnostics_s": 6.48,
+    "paragraphs_checked": 66,
+    "requests": 17,
+    "usd": 0.00722,
+    "tokens": {
+     "input": 12530,
+     "output": 2494,
+     "cache_read": 264736,
+     "cache_write_5m": 16546
+    },
+    "usd_by_kind": {
+     "input": 0.00125,
+     "output": 0.00125,
+     "cache_read": 0.00265,
+     "cache_write_5m": 0.00207
+    },
+    "share": {
+     "input": 0.174,
+     "output": 0.173,
+     "cache_read": 0.367,
+     "cache_write_5m": 0.287
+    }
+   },
+   "typing": {
+    "seconds": 694.9,
+    "keystrokes": 1748,
+    "checks": 18,
+    "pauses_over_debounce": 19,
+    "pauses_with_check_done": 13,
+    "pauses_check_unfinished": 5,
+    "pauses_no_request": 1,
+    "delays_s": [
+     2.799,
+     2.703,
+     2.833,
+     2.653,
+     2.133,
+     2.972,
+     2.323,
+     2.639,
+     2.967,
+     2.596,
+     2.257,
+     3.013,
+     2.337
+    ],
+    "latency_ms": [
+     1295,
+     1201,
+     895,
+     1329,
+     1148,
+     631,
+     1112,
+     1467,
+     818,
+     1248,
+     1135,
+     1463,
+     1094,
+     751,
+     1027,
+     1509,
+     1096,
+     834
+    ],
+    "paragraphs_per_request": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "per_hour": {
+     "checks": 93.2,
+     "requests": 93.2,
+     "usd": 0.0197
+    },
+    "requests": 18,
+    "usd": 0.0038,
+    "tokens": {
+     "input": 2440,
+     "output": 1162,
+     "cache_read": 297828,
+     "cache_write_5m": 0
+    },
+    "usd_by_kind": {
+     "input": 0.00024,
+     "output": 0.00058,
+     "cache_read": 0.00298,
+     "cache_write_5m": 0.0
+    },
+    "share": {
+     "input": 0.064,
+     "output": 0.153,
+     "cache_read": 0.783,
+     "cache_write_5m": 0.0
+    },
+    "debounce_fired": {
+     "requests": 18,
+     "per_hour": 93.2,
+     "usd": 0.0038,
+     "usd_per_hour": 0.0197
+    }
+   }
+  }
+ ]
+}

@@ -1118,3 +1118,21 @@ about $6.70.
   writers; flags on half-typed words (shown mid-sentence) were not
   measured. Results `bench/results/e5/summary.json`; raw
   `bench/runs/e5/` (gitignored).
+
+## E5b - Debounce bug fixed and re-measured (2026-12-07, Claude)
+
+- E5 found that `run()` in `server/src/server.rs` re-ran itself at once
+  when a paragraph changed during a request, skipping the debounce: with
+  continuous typing, requests ran back to back on half-typed text (108 of
+  150 typing requests). Fix: no immediate re-run; each edit's own
+  debounced check covers it (in-flight paragraphs are tracked per
+  paragraph, so nothing is lost). 39 tests pass.
+- Re-measured with `replay.py` on 2608.17029 (seed 1, 11.6 min, 3
+  paragraphs, 1,748 characters): 93 requests per hour (was 336 overall in
+  E5), every request fired by the debounce; $0.020 per hour of writing
+  (was $0.083); cost 78 % cache reads, 15 % output, 6 % input, no cache
+  writes. Delay from last keystroke to underlines: median 2.65 s, p90
+  2.97 s (1.15 / 1.47 s after the 1.5 s debounce); request latency median
+  1.12 s. 5 of 19 pauses: typing resumed before the check returned.
+  Cost of this run ~$0.02. `bench/results/e5/summary-fixed.json`.
+- One paper, one seed: the per-hour numbers are indicative.
