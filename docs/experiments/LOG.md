@@ -1016,3 +1016,30 @@ about $6.70.
 - score.py: `excluded_invalid` now counts the gold lines actually
   excluded in that corpus (was the length of the list); r1 scores
   re-computed byte-identical.
+
+## E3b, E6c - Repeats of the W&I and invented-markup runs (2026-12-07, Claude)
+
+- Same settings as E3 and E6b. W&I: fc-b4-r2/r3 $0.58, sg-b4-r2/r3 $0.56
+  (810 requests each, no errors; sg-b4-r1 had 3 missing paragraphs).
+  Invented: sg-b4-r2/r3 $1.45. Total $2.59.
+- W&I (3 runs each; Wilson CIs per run in `bench/results/wi1/stats.json`,
+  too narrow because errors within an essay are not independent):
+
+  | tool | recall | flags / 1k on corrected essays |
+  |---|---|---|
+  | sg-b4 | 0.485 / 0.467 / 0.468 | 5.86 / 5.43 / 5.48 |
+  | fc-b4 | 0.294 / 0.298 / 0.304 | 15.99 / 17.08 / 16.82 |
+  | GECToR bea (in-domain) | 0.466 | 7.70 |
+
+  sg vs fc, paired by run: recall +0.16 to +0.19 (McNemar p < 0.001),
+  flags -10.1 to -11.7 per 1k (bootstrap CIs all below -9). sg vs GECToR
+  bea: recall +0.019 (r1, p = 0.006) and +0.001 (r2): about equal recall;
+  flags -1.8 per 1k (CI -2.7 to -0.9). Correction to E3: "sg beats
+  GECToR-bea on both" holds for flags; recall is a tie across runs.
+  Jaccard of flags on corrected essays between runs: sg 0.84, fc 0.43.
+  fc quotes not found in the essay: ~1 %.
+- Invented markup, sg-b4 3 runs: recall 0.874 / 0.874 / 0.866, clean
+  0.40 / 0.44 / 0.43 per 1k, Jaccard 0.55; each vs fc-b4-r1 (one run):
+  recall +0.08 to +0.09 (p <= 0.002), clean -7.1 per 1k (CI about -9.1
+  to -5.9). fc quotes not found: 6.1 % (vs ~4 % on LaTeX).
+- Results: `bench/results/{wi1,r2-invented}/{scores,stats}.json`.

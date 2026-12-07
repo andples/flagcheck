@@ -1,0 +1,250 @@
+{
+ "run": "wi1",
+ "gold": 7792,
+ "tools": {
+  "sg-b4-r1": {
+   "recall": 0.485,
+   "recall_ci95": [
+    0.474,
+    0.496
+   ],
+   "clean_per_1k": 5.86,
+   "clean_per_1k_ci95": [
+    5.08,
+    6.71
+   ]
+  },
+  "sg-b4-r2": {
+   "recall": 0.467,
+   "recall_ci95": [
+    0.455,
+    0.478
+   ],
+   "clean_per_1k": 5.43,
+   "clean_per_1k_ci95": [
+    4.68,
+    6.24
+   ]
+  },
+  "sg-b4-r3": {
+   "recall": 0.468,
+   "recall_ci95": [
+    0.457,
+    0.479
+   ],
+   "clean_per_1k": 5.48,
+   "clean_per_1k_ci95": [
+    4.71,
+    6.33
+   ]
+  },
+  "fc-b4-r1": {
+   "recall": 0.294,
+   "recall_ci95": [
+    0.284,
+    0.304
+   ],
+   "clean_per_1k": 15.99,
+   "clean_per_1k_ci95": [
+    14.91,
+    17.16
+   ]
+  },
+  "fc-b4-r2": {
+   "recall": 0.298,
+   "recall_ci95": [
+    0.288,
+    0.308
+   ],
+   "clean_per_1k": 17.08,
+   "clean_per_1k_ci95": [
+    15.99,
+    18.23
+   ]
+  },
+  "fc-b4-r3": {
+   "recall": 0.304,
+   "recall_ci95": [
+    0.294,
+    0.314
+   ],
+   "clean_per_1k": 16.82,
+   "clean_per_1k_ci95": [
+    15.8,
+    17.91
+   ]
+  },
+  "gector-roberta-large-5k": {
+   "recall": 0.604,
+   "recall_ci95": [
+    0.593,
+    0.615
+   ],
+   "clean_per_1k": 15.86,
+   "clean_per_1k_ci95": [
+    14.8,
+    16.96
+   ]
+  },
+  "gector-roberta-large-5k-bea": {
+   "recall": 0.466,
+   "recall_ci95": [
+    0.455,
+    0.477
+   ],
+   "clean_per_1k": 7.7,
+   "clean_per_1k_ci95": [
+    6.99,
+    8.45
+   ]
+  },
+  "ltex-tuned": {
+   "recall": 0.211,
+   "recall_ci95": [
+    0.202,
+    0.22
+   ],
+   "clean_per_1k": 18.96,
+   "clean_per_1k_ci95": [
+    17.22,
+    20.83
+   ]
+  },
+  "harper-tuned": {
+   "recall": 0.281,
+   "recall_ci95": [
+    0.271,
+    0.291
+   ],
+   "clean_per_1k": 23.53,
+   "clean_per_1k_ci95": [
+    21.41,
+    25.76
+   ]
+  }
+ },
+ "pairs": {
+  "sg-b4-r1:fc-b4-r1": {
+   "recall_diff": 0.191,
+   "found_only_by_a": 1963,
+   "found_only_by_b": 474,
+   "mcnemar_p": 0.0,
+   "clean_per_1k_diff": -10.13,
+   "clean_per_1k_diff_ci95": [
+    -11.28,
+    -9.04
+   ]
+  },
+  "sg-b4-r2:fc-b4-r2": {
+   "recall_diff": 0.168,
+   "found_only_by_a": 1837,
+   "found_only_by_b": 525,
+   "mcnemar_p": 0.0,
+   "clean_per_1k_diff": -11.65,
+   "clean_per_1k_diff_ci95": [
+    -12.82,
+    -10.52
+   ]
+  },
+  "sg-b4-r3:fc-b4-r3": {
+   "recall_diff": 0.164,
+   "found_only_by_a": 1803,
+   "found_only_by_b": 526,
+   "mcnemar_p": 0.0,
+   "clean_per_1k_diff": -11.34,
+   "clean_per_1k_diff_ci95": [
+    -12.45,
+    -10.25
+   ]
+  },
+  "sg-b4-r1:gector-roberta-large-5k-bea": {
+   "recall_diff": 0.019,
+   "found_only_by_a": 1502,
+   "found_only_by_b": 1354,
+   "mcnemar_p": 0.0059,
+   "clean_per_1k_diff": -1.84,
+   "clean_per_1k_diff_ci95": [
+    -2.73,
+    -0.93
+   ]
+  },
+  "sg-b4-r2:gector-roberta-large-5k-bea": {
+   "recall_diff": 0.001,
+   "found_only_by_a": 1453,
+   "found_only_by_b": 1449,
+   "mcnemar_p": 0.9556,
+   "clean_per_1k_diff": -2.27,
+   "clean_per_1k_diff_ci95": [
+    -3.14,
+    -1.38
+   ]
+  },
+  "sg-b4-r1:harper-tuned": {
+   "recall_diff": 0.204,
+   "found_only_by_a": 2417,
+   "found_only_by_b": 825,
+   "mcnemar_p": 0.0,
+   "clean_per_1k_diff": -17.67,
+   "clean_per_1k_diff_ci95": [
+    -19.91,
+    -15.5
+   ]
+  }
+ },
+ "reliability": {
+  "sg-b4-r1": {
+   "requests": 810,
+   "request_errors": 0,
+   "missing_paragraphs": 3,
+   "extra_paragraphs": 0
+  },
+  "sg-b4-r2": {
+   "requests": 810,
+   "request_errors": 0,
+   "missing_paragraphs": 0,
+   "extra_paragraphs": 0
+  },
+  "sg-b4-r3": {
+   "requests": 810,
+   "request_errors": 0,
+   "missing_paragraphs": 0,
+   "extra_paragraphs": 0
+  },
+  "fc-b4-r1": {
+   "requests": 810,
+   "quotes_returned": 4546,
+   "dropped: inside markup": 12,
+   "dropped: quote ambiguous": 105,
+   "dropped: spelling variety": 163,
+   "dropped: quote not found": 45,
+   "dropped: quote too long": 116,
+   "dropped: multi-word spelling": 131,
+   "dropped: unknown paragraph": 1,
+   "quote_not_found_share": 0.0099
+  },
+  "fc-b4-r2": {
+   "requests": 810,
+   "quotes_returned": 4651,
+   "dropped: quote too long": 123,
+   "dropped: spelling variety": 169,
+   "dropped: quote ambiguous": 117,
+   "dropped: quote not found": 46,
+   "dropped: multi-word spelling": 112,
+   "dropped: inside markup": 20,
+   "dropped: unknown paragraph": 11,
+   "quote_not_found_share": 0.0099
+  },
+  "fc-b4-r3": {
+   "requests": 810,
+   "quotes_returned": 4712,
+   "dropped: quote too long": 120,
+   "dropped: multi-word spelling": 140,
+   "dropped: spelling variety": 159,
+   "dropped: quote ambiguous": 116,
+   "dropped: inside markup": 16,
+   "dropped: quote not found": 51,
+   "dropped: unknown paragraph": 14,
+   "quote_not_found_share": 0.0108
+  }
+ }
+}
