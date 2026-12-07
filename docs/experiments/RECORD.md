@@ -26,11 +26,19 @@ copies of the run outputs. Update this file whenever a result changes.
   spelling variety; quote over 6 words); markup mask (drop flags with no
   prose letters; spelling flags touching markup); sanitise the reason so it
   cannot carry a correction.
-- Settings varied in experiments: `batch` (paragraphs per request: 16
-  default, 8, 4, 1), `votes` (independent runs; flag kept if overlapping
+- Settings varied in experiments: `batch` (paragraphs per request: 16,
+  the default until 2026-12-07, then 4; also 8 and 1), `votes` (independent runs; flag kept if overlapping
   flags occur in at least k runs), format (`unknown` = no scanner, no
   mask).
 - Determinism: none. Repeated runs differ; reported as spread over runs.
+- Rewrite baseline (suggest-then-diff, `bench/suggest.py`, A2): same
+  model, settings and request layout; the prompt keeps v2's scope rules but
+  asks for each paragraph with only its errors corrected; a word-level
+  diff (`difflib` on whitespace tokens) turns each changed region into a
+  flag on the original span (pure insertions flag the preceding token);
+  JSON escape slips (e.g. `\ref` decoded as CR + "ef") are repaired first.
+  No anchoring or shape filters (those belong to flag-only); the shared
+  markup filter applies. Benchmark only, never in the server.
 
 ## 2. Corpus (C1)
 
@@ -122,6 +130,13 @@ copies of the run outputs. Update this file whenever a result changes.
 - Voting: union of k runs' flags, keeping a flag if overlapping flags occur
   in at least m runs.
 - Stability: Jaccard overlap of clean-paper flag sets between runs.
+- Uncertainty (S2, `bench/stats.py`): recall with Wilson 95 % intervals
+  over gold errors (too narrow where errors cluster, e.g. W&I essays);
+  clean flags per 1k with a paper-level bootstrap (10,000 draws); paired
+  McNemar exact test on found/missed per gold error; paired bootstrap of
+  the clean-flag difference.
+- Output reliability: share of flag-only quotes not found in the
+  paragraph, drop reasons; rewrite request errors and missing paragraphs.
 
 ## 7. Results index (provisional where labels are involved)
 
@@ -178,7 +193,7 @@ python3 -I bench/invent.py                 # invented-markup copies
 export ANTHROPIC_API_KEY=...
 python3 -I bench/run.py r1 --only harper
 python3 -I bench/ltex.py r1
-python3 -I bench/run.py r1 --only flagcheck --repeats 3                       # b16
+python3 -I bench/run.py r1 --only flagcheck --repeats 3 --settings '{"batch":16}'   # b16 (tool name flagcheck-rN)
 python3 -I bench/run.py r1 --only flagcheck --repeats 3 --tag fc-b4 --settings '{"batch":4}'
 python3 -I bench/run.py r1 --only flagcheck --repeats 1 --tag fc-b8 --settings '{"batch":8}'
 python3 -I bench/run.py r1 --only flagcheck --repeats 1 --tag fc-b1 --settings '{"batch":1}'
@@ -189,6 +204,43 @@ python3 -I bench/run.py r2-invented --only flagcheck --repeats 1 --tag fc-b4 --s
 python3 -I bench/score.py r1; python3 -I bench/score.py r2-invented
 python3 -I bench/sheet.py r1 --per-tool 30
 python3 -I bench/precision.py r1 bench/runs/r1/labels-claude-a.csv bench/runs/r1/labels-claude-b.csv
+
+# Rewrite baseline, voting, hybrids, context, prompt variants (A2-A4)
+python3 -I bench/suggest.py r1 --tag sg-b4 --repeats 3
+python3 -I bench/suggest.py r1 --summary --tag sg-b4
+python3 -I bench/suggest.py r1 --tag sg-b4-para --context paragraph
+python3 -I bench/run.py r1 --only flagcheck --repeats 1 --tag fc-b4-para --settings '{"batch":4,"context":"paragraph"}'
+python3 -I bench/vote.py r1 fc-b4; python3 -I bench/vote.py r1 sg-b4
+python3 -I bench/hybrid.py r1 sg-b4:2 fc-b4:3@agreement fc-b4:3 fc-b4:2
+for v in base-rate fix-check; do
+  python3 -I bench/run.py r1-a4 --only flagcheck --repeats 1 --tag fc-b4-$v --settings "{\"batch\":4,\"prompt_variant\":\"$v\"}"
+done
+python3 -I bench/suggest.py r2-invented --tag sg-b4 --repeats 3
+
+# Stronger baselines (B1, B2)
+python3 -I bench/ltex.py r1 --ngrams ~/.local/opt/lt-ngrams      # and r2-invented
+~/.local/opt/gector-env/bin/python -I bench/gector.py r1          # and --config bea; r2-invented
+
+# Real errors, W&I+LOCNESS dev (E3): download wi+locness_v2.1.bea19.tar.gz to bench/data/wi/
+python3 -I bench/wi.py
+python3 -I bench/run.py wi1 --corpus wi --only flagcheck --repeats 3 --tag fc-b4 --settings '{"batch":4}'
+python3 -I bench/suggest.py wi1 --tag sg-b4 --repeats 3
+echo '{"corpus":"wi-packed"}' > bench/runs/wi1p/meta.json
+python3 -I bench/run.py wi1p --only harper; python3 -I bench/ltex.py wi1p
+python3 -I bench/unpack.py wi1p wi1 harper-us harper-tuned ltex-default ltex-tuned
+~/.local/opt/gector-env/bin/python -I bench/gector.py wi1          # and --config bea
+
+# Labels of rewrite flags (L3), statistics (S2), typing replay (E5)
+python3 -I bench/vote.py r1 sg-b4 --write 1 r1-l3; python3 -I bench/vote.py r1 fc-b4 --write 2 r1-l3
+mkdir -p bench/runs/r1-l3/ltex-tuned && cp -r bench/runs/r1/ltex-tuned/clean bench/runs/r1-l3/ltex-tuned/
+python3 -I bench/sheet.py r1-l3 --per-tool 50 --seed 3
+python3 -I bench/precision.py r1-l3 bench/runs/r1-l3/labels-claude-a.csv bench/runs/r1-l3/labels-claude-b.csv
+python3 -I bench/stats.py r1 --pairs sg-b4-r1:fc-b4-r1,sg-b4-r2:fc-b4-r2,sg-b4-r3:fc-b4-r3   # also r2-invented, wi1
+python3 -I bench/replay.py replay bench/data/papers/2608.17029.tex bench/runs/e5/OUT --minutes 9
+python3 -I bench/replay.py report bench/runs/e5/OUT
+
+# Larger corpus in three formats (C3-C5); not yet run
+python3 -I bench/c2.py select --n 40; python3 -I bench/c2.py build
 ```
 
 Each run directory's `meta.json` records the commit, tool versions,
@@ -196,8 +248,17 @@ settings, token usage and cost.
 
 ## 10. Pending
 
-- Human precision check (D1): the owner will not label. Find one person
-  with strong English to label at least the 79-item subset (labelling
-  page, or export `sheet.csv`); else add a different-model judge and state
-  the limitation. Main claims rest on label-free measures.
-- Optional: blind second labeller for the 55 injections.
+- Human precision check: none for now (D1, D4); the paper states the
+  limitation. A journal submission needs one person to label at least the
+  L1 79-item subset and the L3 sheet.
+- Final runs on c2 (40 papers x LaTeX/Markdown/Typst, 3 repeats, flag-only
+  and rewrite, plus baselines): about $35; a ~$2 pilot first. Report the 30
+  new papers as held out (all tuning used the original 10).
+- Local open-model size sweep (M1): handoff `docs/handoffs/2026-12-07-
+  local-sweep.md`; waits for the RTX 5090. The local backend path is
+  untested until its smoke test (llama.cpp build on andples-oma blocked by
+  session permissions).
+- Second API model (e.g. Sonnet 5.5): on hold (owner, D4).
+- Optional: blind second labeller for the agreement-injection checks (L2a,
+  C4); AESW (no access route); native (not converted) Markdown/Typst
+  documents.
