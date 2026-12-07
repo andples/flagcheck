@@ -876,3 +876,76 @@ about $6.70.
   (gitignored, 7.6 MB).
 - W&I note: a harper-cli crash dump (219 MB core file) from the first
   per-essay attempt was found in the repo root and deleted.
+
+## D4 - Owner decisions (2026-12-07, owner)
+
+- Framing: the motivation stays flag-only; that the best results come from
+  letting the model rewrite internally (never shown) is a discussion point,
+  probably in the conclusion. Rewrite mode is not built into the editor for
+  now (DESIGN.md marks it as a possible later option).
+- Defaults change: batch 4 (done, commit after 7e18924). Voting stays off
+  by default (votes 1).
+- No human labeller for now: the paper states the limitation; a journal
+  submission would need one.
+- Approved: S2 statistics, unmatched-output rate, L3 labels of rewrite
+  flags, C4 c2 checks, repeats of E3 and E6b (~$2.6), E5 typing replay
+  (~$0.5), local smoke test on the RTX 2060 (llama.cpp build blocked by the
+  session's permission rules, needs the owner to allow it). Second API
+  model (Sonnet) on hold.
+
+## S2 - Confidence intervals and paired tests, r1 (2026-12-07, Claude)
+
+- `bench/stats.py` (new): recall with Wilson 95 % intervals; clean flags
+  per 1k with paper-level bootstrap intervals (10,000 draws); paired
+  McNemar exact test on found/missed per gold error; paired bootstrap of
+  the clean-flag difference; output reliability from the logs.
+  `bench/results/r1/stats.json`.
+- Recall (95 % CI): sg-b4 0.910 (0.870-0.938), 0.931 (0.895-0.956) x2;
+  fc-b4 0.888 (0.846-0.920), 0.874 (0.829-0.908), 0.859 (0.813-0.895);
+  LTeX+ tuned 0.758 (0.704-0.805); Harper tuned 0.422 (0.366-0.481);
+  GECToR bea 0.401 (0.345-0.459).
+- Clean flags per 1k (95 % CI over papers): sg 0.51-0.62 (0.10-1.47);
+  fc 6.57-6.80 (5.36-8.23); LTeX+ tuned 10.44 (6.45-16.19); Harper tuned
+  15.97 (11.12-20.78); GECToR bea 2.57 (1.67-3.39).
+- Paired sg vs fc, run i vs run i: recall +0.022 (p = 0.36), +0.058
+  (p = 0.011), +0.072 (p = 0.002); clean flags -6.2, -6.1, -6.1 per 1k,
+  all CIs well below 0. So the clean-flag gap is solid; the recall gap is
+  significant in 2 of 3 pairings.
+- Against LTeX+ tuned: sg recall +0.152 (p < 0.001), clean -9.8 (CI -15.8
+  to -5.3); fc recall +0.130 (p < 0.001), but clean -3.6 with CI -9.9 to
+  +1.5: on 10 papers, single-run flag-only does not beat LTeX+ on clean
+  flags with confidence.
+- Output reliability: flag-only returned ~1,460 quotes per run; 3.7-4.1 %
+  could not be found in the paragraph (quoted text that is not there);
+  in total ~26 % of returned quotes are dropped before display (mostly
+  "quote too long" ~13 %, "multi-word spelling" ~6 %, "spelling variety"
+  ~6 %). Rewrite: 0 request errors, 0 missing paragraphs in all three runs.
+- Note: sg-b4-r2 and r3 returned word-for-word identical replies on 5 of
+  10 papers (separate requests; r3 even read r2's cache), and identical
+  totals: the rewrite contract is close to deterministic.
+
+## L3 - Blind labels of rewrite flags on clean papers (2026-12-07, Claude)
+
+- Why: E6b showed some rewrite flags on "clean" papers are real typos, so
+  flags per 1k overstates its false flags. Sheet `bench/runs/r1-l3`
+  (`sheet.py --per-tool 50 --seed 3`) pools three anonymous tools: all 50
+  rewrite flags (sg-b4 union of 3 runs, `vote.py --write 1`), 50 sampled
+  from flag-only 2-of-3 (246), 50 sampled from LTeX+ tuned (712); 144
+  items after merging. Two blind Claude labellers (A forwards, B
+  backwards), guidelines `labelling.md`, key not opened.
+- Agreement: raw 0.85, kappa 0.77 (4 labels), 0.92 (G+O vs F+M).
+- Labeller A:
+
+  | tool | n | G | O | F | M | strict (95 % CI) | lenient (95 % CI) |
+  |---|---|---|---|---|---|---|---|
+  | rewrite (sg union) | 50 | 31 | 5 | 4 | 10 | 0.62 (0.48-0.74) | 0.72 (0.58-0.83) |
+  | flag-only 2-of-3 | 50 | 7 | 6 | 37 | 0 | 0.14 (0.07-0.26) | 0.26 (0.16-0.40) |
+  | LTeX+ tuned | 50 | 0 | 16 | 25 | 9 | 0.00 (0.00-0.07) | 0.32 (0.21-0.46) |
+
+- Non-genuine flags per 1k (rate x (1 - lenient)): rewrite union ~0.20
+  (0.73 x 0.28), flag-only 2-of-3 ~2.7, LTeX+ tuned ~7.1.
+- Rewrite's 10 M items: flags on markup (escape slips and markup changes
+  that the shared filter does not catch). Most rewrite flags on published
+  papers are real errors the authors left in.
+- Limits: Claude labellers judging Claude output; n = 50 per tool; labels
+  on clean papers only. `bench/results/r1-l3/`.

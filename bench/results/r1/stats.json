@@ -1,0 +1,229 @@
+{
+ "run": "r1",
+ "gold": 277,
+ "tools": {
+  "sg-b4-r1": {
+   "recall": 0.91,
+   "recall_ci95": [
+    0.87,
+    0.938
+   ],
+   "clean_per_1k": 0.62,
+   "clean_per_1k_ci95": [
+    0.14,
+    1.47
+   ]
+  },
+  "sg-b4-r2": {
+   "recall": 0.931,
+   "recall_ci95": [
+    0.895,
+    0.956
+   ],
+   "clean_per_1k": 0.51,
+   "clean_per_1k_ci95": [
+    0.1,
+    1.24
+   ]
+  },
+  "sg-b4-r3": {
+   "recall": 0.931,
+   "recall_ci95": [
+    0.895,
+    0.956
+   ],
+   "clean_per_1k": 0.51,
+   "clean_per_1k_ci95": [
+    0.1,
+    1.24
+   ]
+  },
+  "fc-b4-r1": {
+   "recall": 0.888,
+   "recall_ci95": [
+    0.846,
+    0.92
+   ],
+   "clean_per_1k": 6.8,
+   "clean_per_1k_ci95": [
+    5.74,
+    8.23
+   ]
+  },
+  "fc-b4-r2": {
+   "recall": 0.874,
+   "recall_ci95": [
+    0.829,
+    0.908
+   ],
+   "clean_per_1k": 6.57,
+   "clean_per_1k_ci95": [
+    5.57,
+    7.83
+   ]
+  },
+  "fc-b4-r3": {
+   "recall": 0.859,
+   "recall_ci95": [
+    0.813,
+    0.895
+   ],
+   "clean_per_1k": 6.6,
+   "clean_per_1k_ci95": [
+    5.36,
+    8.15
+   ]
+  },
+  "ltex-tuned": {
+   "recall": 0.758,
+   "recall_ci95": [
+    0.704,
+    0.805
+   ],
+   "clean_per_1k": 10.44,
+   "clean_per_1k_ci95": [
+    6.45,
+    16.19
+   ]
+  },
+  "harper-tuned": {
+   "recall": 0.422,
+   "recall_ci95": [
+    0.366,
+    0.481
+   ],
+   "clean_per_1k": 15.97,
+   "clean_per_1k_ci95": [
+    11.12,
+    20.78
+   ]
+  },
+  "gector-roberta-large-5k-bea": {
+   "recall": 0.401,
+   "recall_ci95": [
+    0.345,
+    0.459
+   ],
+   "clean_per_1k": 2.57,
+   "clean_per_1k_ci95": [
+    1.67,
+    3.39
+   ]
+  }
+ },
+ "pairs": {
+  "sg-b4-r1:fc-b4-r1": {
+   "recall_diff": 0.022,
+   "found_only_by_a": 18,
+   "found_only_by_b": 12,
+   "mcnemar_p": 0.3616,
+   "clean_per_1k_diff": -6.18,
+   "clean_per_1k_diff_ci95": [
+    -7.25,
+    -5.43
+   ]
+  },
+  "sg-b4-r2:fc-b4-r2": {
+   "recall_diff": 0.058,
+   "found_only_by_a": 26,
+   "found_only_by_b": 10,
+   "mcnemar_p": 0.0113,
+   "clean_per_1k_diff": -6.06,
+   "clean_per_1k_diff_ci95": [
+    -7.2,
+    -5.2
+   ]
+  },
+  "sg-b4-r3:fc-b4-r3": {
+   "recall_diff": 0.072,
+   "found_only_by_a": 30,
+   "found_only_by_b": 10,
+   "mcnemar_p": 0.0022,
+   "clean_per_1k_diff": -6.09,
+   "clean_per_1k_diff_ci95": [
+    -7.25,
+    -5.08
+   ]
+  },
+  "sg-b4-r1:ltex-tuned": {
+   "recall_diff": 0.152,
+   "found_only_by_a": 53,
+   "found_only_by_b": 11,
+   "mcnemar_p": 0.0,
+   "clean_per_1k_diff": -9.82,
+   "clean_per_1k_diff_ci95": [
+    -15.83,
+    -5.3
+   ]
+  },
+  "fc-b4-r1:ltex-tuned": {
+   "recall_diff": 0.13,
+   "found_only_by_a": 56,
+   "found_only_by_b": 20,
+   "mcnemar_p": 0.0,
+   "clean_per_1k_diff": -3.64,
+   "clean_per_1k_diff_ci95": [
+    -9.88,
+    1.46
+   ]
+  }
+ },
+ "reliability": {
+  "sg-b4-r1": {
+   "requests": 722,
+   "request_errors": 0,
+   "missing_paragraphs": 0,
+   "extra_paragraphs": 0
+  },
+  "sg-b4-r2": {
+   "requests": 722,
+   "request_errors": 0,
+   "missing_paragraphs": 0,
+   "extra_paragraphs": 0
+  },
+  "sg-b4-r3": {
+   "requests": 722,
+   "request_errors": 0,
+   "missing_paragraphs": 0,
+   "extra_paragraphs": 0
+  },
+  "fc-b4-r1": {
+   "requests": 722,
+   "quotes_returned": 1461,
+   "dropped: quote not found": 60,
+   "dropped: spelling variety": 74,
+   "dropped: quote too long": 209,
+   "dropped: quote ambiguous": 21,
+   "dropped: multi-word spelling": 82,
+   "dropped: spelling touches markup": 1,
+   "dropped: inside markup": 12,
+   "dropped: unknown paragraph": 1,
+   "quote_not_found_share": 0.0411
+  },
+  "fc-b4-r2": {
+   "requests": 722,
+   "quotes_returned": 1454,
+   "dropped: quote not found": 57,
+   "dropped: quote ambiguous": 18,
+   "dropped: quote too long": 184,
+   "dropped: multi-word spelling": 86,
+   "dropped: spelling variety": 86,
+   "dropped: inside markup": 10,
+   "dropped: unknown paragraph": 2,
+   "quote_not_found_share": 0.0392
+  },
+  "fc-b4-r3": {
+   "requests": 722,
+   "quotes_returned": 1485,
+   "dropped: multi-word spelling": 90,
+   "dropped: quote ambiguous": 15,
+   "dropped: quote too long": 215,
+   "dropped: spelling variety": 88,
+   "dropped: inside markup": 13,
+   "dropped: quote not found": 55,
+   "dropped: spelling touches markup": 2,
+   "dropped: unknown paragraph": 2,
+   "quote_not_found_share": 0.037
+  }
+ }
+}

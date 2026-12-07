@@ -1,0 +1,145 @@
+id,label,note
+0001,F,name
+0002,G,a unbounded -> an
+0003,O,subject not visible; agreement depends on head noun outside context (unsure)
+0004,F,
+0005,F,real (coined) word
+0006,G,missing possessive: dataset's
+0007,M,
+0008,M,straight-quote markup; typesets as closing quote (unsure)
+0009,F,
+0010,O,"British spelling, consistent in paper"
+0011,O,informal abbreviation in caption
+0012,F,
+0013,F,name
+0014,O,odd hyphenation F1-performance
+0015,F,name
+0016,G,Mask -> masking
+0017,M,table key
+0018,F,
+0019,F,
+0020,F,
+0021,G,boarder -> broader
+0022,G,doubled the
+0023,F,
+0024,F,adjacent error: sentence garbled (missing which/that before make) (unsure)
+0025,F,
+0026,F,
+0027,G,"In general. -> In general,"
+0028,O,missing article (in the appendix) (unsure)
+0029,M,flag on closing brace; word correct
+0030,O,nonstandard coinage generability (unsure)
+0031,O,British spelling
+0032,G,model -> models
+0033,G,evidence reveal -> reveals
+0034,F,name
+0035,O,models+ missing space before + (unsure)
+0036,F,benchmark name
+0037,O,colon before display equation
+0038,O,British spelling
+0039,F,
+0040,F,acronym
+0041,G,a participants
+0042,O,British spelling
+0043,F,
+0044,G,a participants
+0045,G,bottleneck -> bottlenecked
+0046,M,
+0047,O,British spelling
+0048,G,missing article: the header spotting task (unsure)
+0049,F,
+0050,O,matched with -> match (unsure)
+0051,G,space before comma
+0052,F,
+0053,F,
+0054,F,
+0055,F,
+0056,G,All dataset -> datasets
+0057,O,British spelling
+0058,F,metric name
+0059,G,principle -> principal
+0060,F,
+0061,O,British spelling
+0062,F,name
+0063,M,
+0064,G,such role -> such a role
+0065,G,a ML -> an ML
+0066,M,
+0067,F,
+0068,O,"garbled coordination, unclear subject of is computed (unsure)"
+0069,G,under perform -> underperform
+0070,M,quote markup
+0071,M,quote markup
+0072,M,table cells
+0073,F,
+0074,F,
+0075,F,
+0076,O,as constant -> constant (unsure)
+0077,G,for 2 times
+0078,O,British spelling
+0079,F,library name
+0080,F,
+0081,M,
+0082,G,under performs -> underperforms
+0083,M,
+0084,F,
+0085,G,doubled of
+0086,F,
+0087,M,
+0088,F,
+0089,F,
+0090,G,dataset -> datasets
+0091,F,real word in heading
+0092,F,
+0093,F,name
+0094,F,
+0095,G,motivate -> motivates
+0096,M,
+0097,F,name
+0098,M,
+0099,F,
+0100,F,name
+0101,F,
+0102,F,
+0103,G,decay indicate -> indicates
+0104,G,"renders 28,GHz (missing backslash thin space)"
+0105,F,
+0106,G,users -> user
+0107,M,comment line
+0108,F,term
+0109,G,a growing research
+0110,F,
+0111,F,
+0112,F,
+0113,G,unsafe response -> an unsafe response / responses
+0114,O,British spelling
+0115,M,
+0116,F,
+0117,F,name
+0118,G,signals direction -> signals' / signal direction
+0119,F,
+0120,F,
+0121,G,foreclose -> forecloses
+0122,G,"renders sub-6,GHz"
+0123,F,subject is related work (singular)
+0124,F,name
+0125,M,flag likely on brace; Demerger is a real word/component name (unsure)
+0126,O,British spelling
+0127,F,name
+0128,O,British spelling
+0129,G,it -> they (plural antecedent)
+0130,F,metric name
+0131,G,that paper -> that the paper
+0132,F,term
+0133,F,
+0134,F,
+0135,F,journal name
+0136,O,proceed onto -> proceed to
+0137,O,British spelling
+0138,G,a Nash equilibria -> equilibrium
+0139,F,
+0140,F,
+0141,O,British spelling
+0142,G,can transforms
+0143,O,British spelling
+0144,M,

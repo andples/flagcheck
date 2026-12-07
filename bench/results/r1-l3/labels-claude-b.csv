@@ -1,0 +1,145 @@
+id,label,note
+0001,F,name
+0002,G,a unbounded
+0003,F,line break only
+0004,F,
+0005,F,real word
+0006,G,dataset -> dataset's
+0007,M,flag macro in table
+0008,F,"closing "" typesets as right quote"
+0009,O,tense recognised; unsure O vs F
+0010,O,British spelling
+0011,O,imgs/s informal unit; unsure O vs F
+0012,F,
+0013,F,name
+0014,O,F1-performance hyphenation
+0015,F,name
+0016,G,after Mask -> masking
+0017,M,table cell identifier
+0018,F,
+0019,F,
+0020,O,British spelling analysing
+0021,G,boarder -> broader
+0022,G,the the
+0023,F,
+0024,F,"adjacent error (missing ""that ... make""); unsure"
+0025,F,
+0026,F,
+0027,G,In general. -> comma
+0028,O,"template text ""in appendix"" missing article; unsure"
+0029,F,
+0030,O,coined term generability; unsure
+0031,O,British spelling
+0032,G,CNN model -> models
+0033,G,evidence ... reveal
+0034,F,name
+0035,O,"""models+ method"" spacing; unsure G vs O"
+0036,M,table cell identifier
+0037,O,colon before display equation
+0038,O,British spelling
+0039,F,
+0040,F,acronym
+0041,G,a participants
+0042,O,British spelling
+0043,F,
+0044,G,a participants
+0045,G,remains bottleneck -> bottlenecked
+0046,M,flag macro
+0047,O,British spelling
+0048,G,"missing ""the"" after ""for""; unsure since span is just ""for"""
+0049,F,
+0050,O,matched with -> match
+0051,G,space before comma
+0052,F,
+0053,F,
+0054,F,
+0055,F,
+0056,G,All dataset are
+0057,O,British spelling
+0058,F,metric name BMK%; unsure F vs M
+0059,G,principle -> principal
+0060,F,
+0061,O,British spelling
+0062,F,name
+0063,F,"panel labels A,B; unsure F vs M"
+0064,G,keep such role -> such a/this role
+0065,G,a ML -> an ML
+0066,F,
+0067,F,
+0068,G,"""and is computed"" lacks matching subject"
+0069,G,under perform
+0070,F,"closing "" typesets as right quote"
+0071,F,opening quote correct; unsure F vs M
+0072,M,table cells
+0073,F,adjacent error (a participants)
+0074,O,"agreement ""evidence are""; sentence awkward; unsure"
+0075,F,template text
+0076,O,holding ... as constant
+0077,G,play a game for 2 times
+0078,O,British spelling
+0079,F,library name
+0080,F,
+0081,F,product name
+0082,G,under performs -> underperforms
+0083,F,
+0084,F,term
+0085,G,of of
+0086,F,lowercase where after equation is correct
+0087,F,
+0088,F,
+0089,O,British spelling authorises
+0090,G,many existing dataset
+0091,F,real word in heading
+0092,F,
+0093,F,name
+0094,F,
+0095,G,finding motivate
+0096,F,
+0097,F,name
+0098,M,flag macro
+0099,F,
+0100,F,name
+0101,F,wherein is formal but correct
+0102,F,
+0103,G,decay ... indicate
+0104,G,"source "",GHz"" typesets as comma"
+0105,F,
+0106,G,k-th users -> user
+0107,M,comment line
+0108,F,proportional odds term
+0109,G,a growing research
+0110,F,
+0111,F,
+0112,F,
+0113,G,lead to unsafe response: missing article/plural
+0114,O,British spelling
+0115,F,
+0116,F,
+0117,F,name
+0118,G,signals direction -> signals'/signal direction
+0119,F,
+0120,F,
+0121,G,absence ... foreclose -> forecloses
+0122,G,"source "",GHz"" typesets as comma (missing backslash)"
+0123,G,compound subject: approach
+0124,F,name
+0125,F,module name
+0126,O,British spelling
+0127,F,name
+0128,O,British spelling
+0129,O,"""it"" antecedent plural/ambiguous; unsure"
+0130,F,metric name EGR%; unsure F vs M
+0131,G,"missing ""the"" (that the paper)"
+0132,F,technical term
+0133,F,
+0134,F,
+0135,F,journal name
+0136,O,proceed onto -> proceed to
+0137,O,British spelling
+0138,G,a Nash equilibria -> equilibrium
+0139,F,
+0140,F,
+0141,O,British spelling
+0142,G,can transforms
+0143,O,British spelling
+0144,F,word + caption brace; text correct; unsure F vs M

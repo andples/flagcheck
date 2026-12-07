@@ -1,0 +1,2448 @@
+{
+ "0001": {
+  "paper": "2609.39442.tex",
+  "start": 71864,
+  "end": 71870,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0002": {
+  "paper": "2609.38119.tex",
+  "start": 22190,
+  "end": 22191,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0003": {
+  "paper": "2609.38411.tex",
+  "start": 74871,
+  "end": 74883,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0004": {
+  "paper": "2609.28478.tex",
+  "start": 53677,
+  "end": 53686,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0005": {
+  "paper": "2609.39442.tex",
+  "start": 62939,
+  "end": 62955,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0006": {
+  "paper": "2609.39058.tex",
+  "start": 35871,
+  "end": 35878,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0007": {
+  "paper": "2609.37054.tex",
+  "start": 21503,
+  "end": 21514,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0008": {
+  "paper": "2609.39426.tex",
+  "start": 97295,
+  "end": 97296,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0009": {
+  "paper": "2609.39442.tex",
+  "start": 17130,
+  "end": 17159,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0010": {
+  "paper": "2609.39442.tex",
+  "start": 63110,
+  "end": 63123,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0011": {
+  "paper": "2609.39222.tex",
+  "start": 51854,
+  "end": 51858,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0012": {
+  "paper": "2609.39442.tex",
+  "start": 18337,
+  "end": 18347,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0013": {
+  "paper": "2609.39442.tex",
+  "start": 74652,
+  "end": 74658,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0014": {
+  "paper": "2609.39300.tex",
+  "start": 6698,
+  "end": 6712,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0015": {
+  "paper": "2609.39300.tex",
+  "start": 17017,
+  "end": 17035,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0016": {
+  "paper": "2609.37054.tex",
+  "start": 60709,
+  "end": 60734,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0017": {
+  "paper": "2609.38411.tex",
+  "start": 59584,
+  "end": 59607,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0018": {
+  "paper": "2609.39426.tex",
+  "start": 30654,
+  "end": 30662,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0019": {
+  "paper": "2609.37054.tex",
+  "start": 64776,
+  "end": 64793,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0020": {
+  "paper": "2609.39426.tex",
+  "start": 22401,
+  "end": 22426,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0021": {
+  "paper": "2609.39058.tex",
+  "start": 72830,
+  "end": 72837,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0022": {
+  "paper": "2609.39058.tex",
+  "start": 67909,
+  "end": 67912,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0023": {
+  "paper": "2609.37054.tex",
+  "start": 63701,
+  "end": 63718,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0024": {
+  "paper": "2609.39058.tex",
+  "start": 5691,
+  "end": 5699,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0025": {
+  "paper": "2609.38411.tex",
+  "start": 34641,
+  "end": 34644,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0026": {
+  "paper": "2609.39426.tex",
+  "start": 97567,
+  "end": 97569,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0027": {
+  "paper": "2609.39058.tex",
+  "start": 63516,
+  "end": 63524,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0028": {
+  "paper": "2609.39058.tex",
+  "start": 61893,
+  "end": 61895,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0029": {
+  "paper": "2609.37054.tex",
+  "start": 73734,
+  "end": 73745,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0030": {
+  "paper": "2609.39222.tex",
+  "start": 22009,
+  "end": 22021,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0031": {
+  "paper": "2609.39442.tex",
+  "start": 16489,
+  "end": 16503,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0032": {
+  "paper": "2609.39058.tex",
+  "start": 35756,
+  "end": 35761,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0033": {
+  "paper": "2609.39426.tex",
+  "start": 8843,
+  "end": 8849,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0034": {
+  "paper": "2609.39426.tex",
+  "start": 4193,
+  "end": 4205,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0035": {
+  "paper": "2608.17029.tex",
+  "start": 12761,
+  "end": 12768,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0036": {
+  "paper": "2609.38411.tex",
+  "start": 60488,
+  "end": 60497,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0037": {
+  "paper": "2609.39058.tex",
+  "start": 21934,
+  "end": 21942,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0038": {
+  "paper": "2609.39442.tex",
+  "start": 36951,
+  "end": 36965,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0039": {
+  "paper": "2609.28478.tex",
+  "start": 37834,
+  "end": 37860,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0040": {
+  "paper": "2609.39058.tex",
+  "start": 20437,
+  "end": 20441,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0041": {
+  "paper": "2608.17029.tex",
+  "start": 22804,
+  "end": 22805,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0042": {
+  "paper": "2609.39442.tex",
+  "start": 68569,
+  "end": 68582,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0043": {
+  "paper": "2609.39442.tex",
+  "start": 44078,
+  "end": 44092,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0044": {
+  "paper": "2608.17029.tex",
+  "start": 22806,
+  "end": 22825,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0045": {
+  "paper": "2609.39058.tex",
+  "start": 5412,
+  "end": 5422,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0046": {
+  "paper": "2609.37054.tex",
+  "start": 12301,
+  "end": 12312,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0047": {
+  "paper": "2609.39426.tex",
+  "start": 66137,
+  "end": 66147,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0048": {
+  "paper": "2609.39300.tex",
+  "start": 39658,
+  "end": 39661,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0049": {
+  "paper": "2609.39426.tex",
+  "start": 92879,
+  "end": 92900,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0050": {
+  "paper": "2609.28478.tex",
+  "start": 17147,
+  "end": 17159,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0051": {
+  "paper": "2609.39058.tex",
+  "start": 20233,
+  "end": 20241,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0052": {
+  "paper": "2609.39058.tex",
+  "start": 11277,
+  "end": 11287,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0053": {
+  "paper": "2609.38119.tex",
+  "start": 5559,
+  "end": 5595,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0054": {
+  "paper": "2609.39442.tex",
+  "start": 55585,
+  "end": 55604,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0055": {
+  "paper": "2609.37054.tex",
+  "start": 47367,
+  "end": 47379,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0056": {
+  "paper": "2609.39058.tex",
+  "start": 72005,
+  "end": 72012,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0057": {
+  "paper": "2609.39442.tex",
+  "start": 21947,
+  "end": 21955,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0058": {
+  "paper": "2609.28478.tex",
+  "start": 59165,
+  "end": 59170,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0059": {
+  "paper": "2609.39058.tex",
+  "start": 32223,
+  "end": 32232,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0060": {
+  "paper": "2609.39426.tex",
+  "start": 11288,
+  "end": 11299,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0061": {
+  "paper": "2609.39442.tex",
+  "start": 65759,
+  "end": 65767,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0062": {
+  "paper": "2609.39442.tex",
+  "start": 72449,
+  "end": 72465,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0063": {
+  "paper": "2609.39426.tex",
+  "start": 33398,
+  "end": 33400,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0064": {
+  "paper": "2609.39426.tex",
+  "start": 104289,
+  "end": 104319,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0065": {
+  "paper": "2609.39058.tex",
+  "start": 24776,
+  "end": 24777,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0066": {
+  "paper": "2609.38119.tex",
+  "start": 21708,
+  "end": 21716,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0067": {
+  "paper": "2609.28478.tex",
+  "start": 4605,
+  "end": 4629,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0068": {
+  "paper": "2609.39058.tex",
+  "start": 27456,
+  "end": 27467,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0069": {
+  "paper": "2609.39058.tex",
+  "start": 44382,
+  "end": 44396,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0070": {
+  "paper": "2609.39426.tex",
+  "start": 100156,
+  "end": 100157,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0071": {
+  "paper": "2609.39426.tex",
+  "start": 84634,
+  "end": 84636,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0072": {
+  "paper": "2609.38411.tex",
+  "start": 60076,
+  "end": 60093,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0073": {
+  "paper": "2608.17029.tex",
+  "start": 22841,
+  "end": 22846,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0074": {
+  "paper": "2609.39442.tex",
+  "start": 60126,
+  "end": 60148,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0075": {
+  "paper": "2609.39058.tex",
+  "start": 57985,
+  "end": 57986,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0076": {
+  "paper": "2608.17029.tex",
+  "start": 33802,
+  "end": 33839,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0077": {
+  "paper": "2609.39426.tex",
+  "start": 100332,
+  "end": 100339,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0078": {
+  "paper": "2609.39442.tex",
+  "start": 53752,
+  "end": 53763,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0079": {
+  "paper": "2609.39426.tex",
+  "start": 72947,
+  "end": 72953,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0080": {
+  "paper": "2608.17029.tex",
+  "start": 27280,
+  "end": 27295,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0081": {
+  "paper": "2609.38119.tex",
+  "start": 12244,
+  "end": 12251,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0082": {
+  "paper": "2609.39058.tex",
+  "start": 39567,
+  "end": 39582,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0083": {
+  "paper": "2609.39058.tex",
+  "start": 36226,
+  "end": 36233,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0084": {
+  "paper": "2608.17029.tex",
+  "start": 15256,
+  "end": 15265,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0085": {
+  "paper": "2609.39426.tex",
+  "start": 86747,
+  "end": 86749,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0086": {
+  "paper": "2609.39058.tex",
+  "start": 20151,
+  "end": 20156,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0087": {
+  "paper": "2609.38119.tex",
+  "start": 34483,
+  "end": 34492,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0088": {
+  "paper": "2609.39426.tex",
+  "start": 88042,
+  "end": 88064,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0089": {
+  "paper": "2609.39442.tex",
+  "start": 57530,
+  "end": 57557,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0090": {
+  "paper": "2609.39058.tex",
+  "start": 10323,
+  "end": 10331,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0091": {
+  "paper": "2609.38119.tex",
+  "start": 41864,
+  "end": 41878,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0092": {
+  "paper": "2609.38411.tex",
+  "start": 18741,
+  "end": 18759,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0093": {
+  "paper": "2609.39442.tex",
+  "start": 73569,
+  "end": 73575,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0094": {
+  "paper": "2609.38411.tex",
+  "start": 21580,
+  "end": 21602,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0095": {
+  "paper": "2609.39058.tex",
+  "start": 34307,
+  "end": 34328,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0096": {
+  "paper": "2609.28478.tex",
+  "start": 41931,
+  "end": 41940,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0097": {
+  "paper": "2609.39222.tex",
+  "start": 15705,
+  "end": 15711,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0098": {
+  "paper": "2609.37054.tex",
+  "start": 55070,
+  "end": 55081,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0099": {
+  "paper": "2609.39300.tex",
+  "start": 11304,
+  "end": 11316,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0100": {
+  "paper": "2609.37054.tex",
+  "start": 1013,
+  "end": 1017,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0101": {
+  "paper": "2609.39426.tex",
+  "start": 103169,
+  "end": 103176,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0102": {
+  "paper": "2609.28478.tex",
+  "start": 60865,
+  "end": 60891,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0103": {
+  "paper": "2609.39058.tex",
+  "start": 34086,
+  "end": 34094,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0104": {
+  "paper": "2609.39058.tex",
+  "start": 18687,
+  "end": 18694,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0105": {
+  "paper": "2609.39058.tex",
+  "start": 65543,
+  "end": 65565,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0106": {
+  "paper": "2609.39058.tex",
+  "start": 19959,
+  "end": 19964,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0107": {
+  "paper": "2609.39058.tex",
+  "start": 19051,
+  "end": 19121,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0108": {
+  "paper": "2609.39426.tex",
+  "start": 82477,
+  "end": 82481,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0109": {
+  "paper": "2609.39058.tex",
+  "start": 8658,
+  "end": 8659,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0110": {
+  "paper": "2609.39426.tex",
+  "start": 102418,
+  "end": 102425,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0111": {
+  "paper": "2609.39058.tex",
+  "start": 35556,
+  "end": 35581,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0112": {
+  "paper": "2609.28478.tex",
+  "start": 3265,
+  "end": 3290,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0113": {
+  "paper": "2609.37054.tex",
+  "start": 5933,
+  "end": 5956,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0114": {
+  "paper": "2609.39442.tex",
+  "start": 6898,
+  "end": 6911,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0115": {
+  "paper": "2609.39300.tex",
+  "start": 35158,
+  "end": 35170,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0116": {
+  "paper": "2609.39426.tex",
+  "start": 106343,
+  "end": 106357,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0117": {
+  "paper": "2609.39300.tex",
+  "start": 22673,
+  "end": 22681,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0118": {
+  "paper": "2609.39058.tex",
+  "start": 7671,
+  "end": 7678,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0119": {
+  "paper": "2609.28478.tex",
+  "start": 55031,
+  "end": 55062,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0120": {
+  "paper": "2609.39426.tex",
+  "start": 45712,
+  "end": 45764,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0121": {
+  "paper": "2609.39058.tex",
+  "start": 9438,
+  "end": 9447,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0122": {
+  "paper": "2609.39058.tex",
+  "start": 17823,
+  "end": 17832,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0123": {
+  "paper": "2609.28478.tex",
+  "start": 16476,
+  "end": 16503,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0124": {
+  "paper": "2609.39426.tex",
+  "start": 4183,
+  "end": 4191,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0125": {
+  "paper": "2609.39222.tex",
+  "start": 17418,
+  "end": 17427,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0126": {
+  "paper": "2609.39442.tex",
+  "start": 13111,
+  "end": 13121,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0127": {
+  "paper": "2609.39058.tex",
+  "start": 13638,
+  "end": 13647,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0128": {
+  "paper": "2609.39442.tex",
+  "start": 49177,
+  "end": 49190,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0129": {
+  "paper": "2609.39058.tex",
+  "start": 7509,
+  "end": 7511,
+  "tools": [
+   "fc-b4-vote2",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0130": {
+  "paper": "2609.28478.tex",
+  "start": 54171,
+  "end": 54176,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0131": {
+  "paper": "2609.39058.tex",
+  "start": 66039,
+  "end": 66043,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0132": {
+  "paper": "2609.37054.tex",
+  "start": 64208,
+  "end": 64213,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0133": {
+  "paper": "2609.28478.tex",
+  "start": 6171,
+  "end": 6192,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0134": {
+  "paper": "2609.37054.tex",
+  "start": 66764,
+  "end": 66777,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0135": {
+  "paper": "2609.39442.tex",
+  "start": 79809,
+  "end": 79813,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0136": {
+  "paper": "2609.39426.tex",
+  "start": 106277,
+  "end": 106293,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0137": {
+  "paper": "2609.39442.tex",
+  "start": 21242,
+  "end": 21251,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0138": {
+  "paper": "2609.39426.tex",
+  "start": 64506,
+  "end": 64517,
+  "tools": [
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0139": {
+  "paper": "2609.28478.tex",
+  "start": 4117,
+  "end": 4124,
+  "tools": [
+   "fc-b4-vote2"
+  ],
+  "sampled_by": [
+   "fc-b4-vote2"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ]
+  }
+ },
+ "0140": {
+  "paper": "2609.39222.tex",
+  "start": 20016,
+  "end": 20026,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0141": {
+  "paper": "2609.39442.tex",
+  "start": 44021,
+  "end": 44034,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0142": {
+  "paper": "2609.39058.tex",
+  "start": 7843,
+  "end": 7853,
+  "tools": [
+   "fc-b4-vote2",
+   "ltex-tuned",
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "fc-b4-vote2": [
+    "fc-b4-vote2"
+   ],
+   "ltex-tuned": [
+    "ltex-tuned"
+   ],
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ },
+ "0143": {
+  "paper": "2609.39442.tex",
+  "start": 26931,
+  "end": 26945,
+  "tools": [
+   "ltex-tuned"
+  ],
+  "sampled_by": [
+   "ltex-tuned"
+  ],
+  "runs": {
+   "ltex-tuned": [
+    "ltex-tuned"
+   ]
+  }
+ },
+ "0144": {
+  "paper": "2609.39058.tex",
+  "start": 32274,
+  "end": 32285,
+  "tools": [
+   "sg-b4-vote1"
+  ],
+  "sampled_by": [
+   "sg-b4-vote1"
+  ],
+  "runs": {
+   "sg-b4-vote1": [
+    "sg-b4-vote1"
+   ]
+  }
+ }
+}
