@@ -11,7 +11,7 @@ It points; the writer fixes.
 ```
 server/   the language server (Rust crate, binary `flagcheck`)
 zed/      Zed extension (Rust -> WASM); starts `flagcheck` from PATH
-bench/    benchmark harness for the paper experiments (later)
+bench/    benchmark harness for the paper experiments (see bench/README.md)
 ```
 
 ## Flag-only contract
@@ -30,6 +30,13 @@ the prompt.
    "ignore this flag" and "add word to word list", both of which run server
    commands that change the server's own state files.
 4. The prompt asks for detection only. The model is never asked to rewrite.
+
+   The benchmark's suggest-then-diff baseline (`bench/suggest.py`) does ask
+   the model for corrected paragraphs and diffs them into spans; it lives
+   only in the benchmark, never in the server. It found more errors with
+   fewer false flags than flag-only (LOG A2-A4, E3). Offering it in the
+   editor, as an opt-in setting whose corrections are never shown, is a
+   possible later option and not decided (LOG D2, D4).
 
 ## Pipeline
 
@@ -140,27 +147,23 @@ Passed as LSP `initializationOptions` (Zed: `lsp.flagcheck.initialization_option
 | `votes`        | `1`                 |
 | `vote_min`     | `1`                 |
 | `context`      | `"document"` (`"paragraph"`; `"sentence"` planned for E4) |
-| `batch`        | `16` paragraphs per request |
+| `batch`        | `4` paragraphs per request (was 16 before 2026-12-07; LOG S1, D4) |
 | `concurrency`  | `4` requests in flight |
 | `max_tokens`   | `8000`              |
 | `max_context_tokens` | `60000`       |
 | `json_mode`    | `"schema"` (`"object"`, `"none"`; OpenAI-compatible only) |
 | `log_path`     | unset (JSONL of requests/responses for evaluation) |
+| `extra_body`   | unset; JSON merged into OpenAI-compatible requests (e.g. to turn off a local model's thinking) |
+| `prompt_variant` | unset; experiment only (`"base-rate"`, `"fix-check"`, LOG A4) |
 
 Per-project state lives in `.flagcheck/` at the workspace root:
 `words.txt` (word list) and `ignored.txt` (ignored flags, by paragraph hash
 and quote). Opt-out per file with a `flagcheck: off` comment in the first
 lines.
 
-## Benchmark layout (later)
+## Benchmark
 
-```
-bench/
-  corpus/      manifest of source files (arXiv id, version, licence, hash)
-  inject/      rule-based error injection with gold offsets in source
-  run/         runs any tool over the corpus, writes flags as JSONL
-  score/       span overlap scoring, P/R/F0.5, bootstrap CIs, kappa
-```
-
-Raw model responses are kept so results can be re-scored after a model
-retires.
+See `bench/README.md` for the scripts, `docs/experiments/RECORD.md` for
+methods, results and reproduction commands, and `docs/experiments/LOG.md`
+for every run. Raw model responses are kept (`--log` files) so results can
+be re-scored after a model retires.

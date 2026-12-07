@@ -95,7 +95,7 @@ impl Default for Settings {
             votes: 1,
             vote_min: 1,
             context: Context::Document,
-            batch: 16,
+            batch: 4,
             concurrency: 4,
             log_path: None,
             json_mode: "schema".into(),
