@@ -1001,3 +1001,18 @@ about $6.70.
 - Limits: a Claude judgement, not human, one labeller, not blind to the
   originals (the gold shows them). Borderline calls could go either way;
   the effect on recall is at most a few items in 1,000+.
+
+## C5 - Typst label fix, c2 Typst rebuilt (2026-12-07, Claude)
+
+- C4 found 3 Typst gold errors inside pandoc's heading labels (e.g.
+  `<conflict-scores-and-mising-evidence.>`): the Typst scanner's label
+  check stopped at `.`, so such labels counted as prose. This was also a
+  tool bug (the editor could underline label text). Fix: labels may
+  contain letters, digits, `_ - : .` (`server/src/markup/typst.rs`, new
+  test; 39 tests pass).
+- `c2.py build` rerun: LaTeX and Markdown files and gold unchanged; Typst
+  injected 1,077 -> 1,074 (the 3 label items gone), prose words unchanged,
+  all 1,074 gold spans verified, none on a label line. No runs used c2 yet.
+- score.py: `excluded_invalid` now counts the gold lines actually
+  excluded in that corpus (was the length of the list); r1 scores
+  re-computed byte-identical.

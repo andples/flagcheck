@@ -244,8 +244,10 @@ fn ident_len(s: &str) -> usize {
     n
 }
 
+/// Typst label names: letters, digits, `_`, `-`, `:` and `.` (pandoc's
+/// heading labels often end in `.`, which `ident_len` stops at).
 fn is_label(s: &str) -> bool {
-    !s.is_empty() && !s.contains(char::is_whitespace) && ident_len(s) == s.len()
+    !s.is_empty() && s.chars().all(|c| c.is_alphanumeric() || matches!(c, '_' | '-' | ':' | '.'))
 }
 
 fn find_unescaped(text: &str, from: usize, c: u8) -> Option<usize> {
@@ -270,6 +272,17 @@ mod tests {
 
     fn p(text: &str) -> Vec<String> {
         prose(text, &segment(Lang::Typst, text))
+    }
+
+    #[test]
+    fn labels_with_dots_and_colons() {
+        let text = "Some text here.\n\n<conflict-scores-and-mising-evidence.>\n\n<fig:a.b> More words.\n";
+        let seg = crate::markup::segment(crate::markup::Lang::Typst, text);
+        let label = text.find("<conflict").unwrap();
+        assert!(seg.mask.iter().any(|r| r.start <= label && r.end > label + 10));
+        assert!(seg.no_prose_in(text, label..label + 38));
+        let fig = text.find("<fig").unwrap();
+        assert!(seg.mask.iter().any(|r| r.start <= fig && r.end >= fig + 9));
     }
 
     #[test]

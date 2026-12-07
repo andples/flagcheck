@@ -634,9 +634,9 @@
     "typst": {
      "file": "2609.38762.typ",
      "prose_words": 10092,
-     "injected": 40,
+     "injected": 38,
      "not_found": 0,
-     "masked": 0,
+     "masked": 2,
      "stray_diffs": 3
     }
    }
@@ -671,9 +671,9 @@
     "typst": {
      "file": "2609.38392.typ",
      "prose_words": 7810,
-     "injected": 29,
+     "injected": 28,
      "not_found": 3,
-     "masked": 1,
+     "masked": 2,
      "stray_diffs": 4
     }
    }
@@ -1553,7 +1553,7 @@
   "typst": {
    "papers": 39,
    "prose_words": 270523,
-   "injected": 1077
+   "injected": 1074
   }
  }
 }

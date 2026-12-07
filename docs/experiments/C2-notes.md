@@ -100,8 +100,9 @@ c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8).
 - `bench/corpus/c2/injection-invalid.json` carries over the one c1 item
   judged still-correct English (2609.39426, index 26, is -> are; present
   in all three formats). The validity check of the agreement injections in
-  the 30 new papers (187 in LaTeX) is still open; the scorer
-  already reads this file, keyed by `latex_index`.
+  the 30 new papers (187 in LaTeX) was done 2026-12-07 (LOG C4): 6 judged
+  acceptable English and added; 7 items in all. The scorer reads this
+  file, keyed by `latex_index`.
 
 ## Script changes
 
@@ -135,10 +136,14 @@ python3 -I bench/score.py c2m-r1
 
 ## Open points
 
-- Agreement validity for the 30 new papers (see above).
-- flagcheck binary used for segmentation: target/release `flagcheck 0.1.0`
-  built from the tree at 2c7948c (server/). A change to the scanners
+- Agreement validity for the 30 new papers: done (LOG C4).
+- flagcheck binary used for segmentation: rebuilt 2026-12-07 after the
+  Typst label fix (LOG C5); LaTeX and Markdown unchanged, Typst 1,077 ->
+  1,074 injected errors. A change to the scanners
   changes prose counts and which injections count as prose.
 - Markdown and Typst are converted LaTeX, not documents written in those
   formats; their markup is pandoc's style (e.g. `{reference-type="ref"}`
   attributes, `#emph[...]`). Say so when reporting format results.
+- Typst files do not compile (LOG C4: missing images, citations without a
+  bibliography, references to labels pandoc dropped). They are valid as
+  text to check, not as documents.

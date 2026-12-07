@@ -136,7 +136,8 @@ def main() -> None:
     n_gold = sum(len(g) for g in gold.values())
 
     scores: dict = {"run": run.name, "papers": len(papers), "prose_words": words, "injected": n_gold,
-                    "excluded_invalid": len(invalid), "tools": {}}
+                    "excluded_invalid": sum(len(load(inj_dir / (p["file"] + ".gold.jsonl"))) for p in papers) - n_gold,
+                    "tools": {}}
     for tool in tools:
         t: dict = {}
         for filt in ("raw", "masked"):
