@@ -1,0 +1,88 @@
+{
+ "corpus": "wi-packed",
+ "ltex": {
+  "version": "ltex-ls-plus 18.7.0",
+  "papers": {
+   "A.txt": {
+    "language": "en-GB",
+    "dictionary_words": 10,
+    "counts": {
+     "en-US": 477,
+     "en-GB": 471
+    }
+   },
+   "B.txt": {
+    "language": "en-GB",
+    "dictionary_words": 15,
+    "counts": {
+     "en-US": 571,
+     "en-GB": 563
+    }
+   },
+   "C.txt": {
+    "language": "en-GB",
+    "dictionary_words": 20,
+    "counts": {
+     "en-US": 402,
+     "en-GB": 388
+    }
+   },
+   "N.txt": {
+    "language": "en-US",
+    "dictionary_words": 16,
+    "counts": {
+     "en-US": 219,
+     "en-GB": 221
+    }
+   }
+  }
+ },
+ "run": "wi1p",
+ "started": "2026-12-06T23:23:29",
+ "commit": "aaf69de",
+ "papers": [
+  "A.txt",
+  "B.txt",
+  "C.txt",
+  "N.txt"
+ ],
+ "injection_version": 2,
+ "harper": {
+  "version": "harper-cli 3.2.0",
+  "papers": {
+   "A.txt": {
+    "dialect": "british",
+    "dictionary_words": 18,
+    "lint_counts": {
+     "us": 492,
+     "british": 448
+    }
+   },
+   "B.txt": {
+    "dialect": "british",
+    "dictionary_words": 17,
+    "lint_counts": {
+     "us": 593,
+     "british": 545
+    }
+   },
+   "C.txt": {
+    "dialect": "british",
+    "dictionary_words": 31,
+    "lint_counts": {
+     "us": 452,
+     "british": 410
+    }
+   },
+   "N.txt": {
+    "dialect": "british",
+    "dictionary_words": 18,
+    "lint_counts": {
+     "us": 625,
+     "british": 606
+    }
+   }
+  }
+ },
+ "finished": "2026-12-06T23:27:00"
+}

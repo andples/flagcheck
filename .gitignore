@@ -7,3 +7,4 @@
 /bench/data/
 /bench/runs/
 /.flagcheck/
+__pycache__/
