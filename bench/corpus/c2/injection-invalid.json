@@ -1,13 +1,49 @@
 {
- "source": "corpus/injection-invalid.json (c1 paper; its LaTeX injection is identical in c2)",
+ "source": "first item: corpus/injection-invalid.json (c1 paper; its LaTeX injection is identical in c2); others: agreement check of the 30 new papers (LOG C4)",
  "key": "gold_index = latex_index of the gold line, the same in every format",
- "open": "the agreement injections of the 30 new papers are not yet judged",
  "items": [
   {
    "paper": "2609.39426",
    "gold_index": 26,
    "reason": "still correct English (owner + Claude, 2026-12-02)",
    "text": "is -> are"
+  },
+  {
+   "paper": "2608.20671",
+   "gold_index": 12,
+   "reason": "still correct English (Claude subagent, 2026-12-07): 'qualifying data are a digest': data as plural",
+   "text": "is -> are"
+  },
+  {
+   "paper": "2609.38194",
+   "gold_index": 22,
+   "reason": "still correct English (Claude subagent, 2026-12-07): 'which are further analyzed' refers to 'techniques'",
+   "text": "is -> are"
+  },
+  {
+   "paper": "2609.38392",
+   "gold_index": 24,
+   "reason": "still correct English (Claude subagent, 2026-12-07): caption, elided plural subject: '[values] closest to ground truth within each model are shown in bold'",
+   "text": "is -> are"
+  },
+  {
+   "paper": "2609.38995",
+   "gold_index": 18,
+   "reason": "still correct English (Claude subagent, 2026-12-07): 'since $p_j$ are fixed': indexed family as plural, usual math style",
+   "text": "is -> are"
+  },
+  {
+   "paper": "2609.38995",
+   "gold_index": 19,
+   "reason": "still correct English (Claude subagent, 2026-12-07): compound subject ('the direction field, null-cline, contour ... and the diagonal are shown'); the original 'is' was the error",
+   "text": "is -> are"
+  },
+  {
+   "paper": "2609.39422",
+   "gold_index": 18,
+   "reason": "still correct English (Claude subagent, 2026-12-07): 'machine slots or power is unavailable': with 'or' the verb agrees with the nearer subject",
+   "text": "are -> is"
   }
- ]
+ ],
+ "checked": "all 187 agreement injections of the 30 new papers judged by one Claude subagent, 2026-12-07 (bench/runs/c2-validity/agreement-claude.csv, gitignored)"
 }

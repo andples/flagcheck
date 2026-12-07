@@ -949,3 +949,55 @@ about $6.70.
   papers are real errors the authors left in.
 - Limits: Claude labellers judging Claude output; n = 50 per tool; labels
   on clean papers only. `bench/results/r1-l3/`.
+
+## C4 - c2 validity checks (2026-12-07, Claude subagent)
+
+- Agreement injections in the 30 new c2 papers (the c1 ten were judged in
+  L2a): all 187 in the LaTeX gold, each read in its full sentence in the
+  injected paper, labelled E (still an error) or C (acceptable English as
+  injected), strict about C. Result: 181 E, 6 C. Agreement attraction
+  ("the differences between 9B and 27B is", "post-training quantization
+  of the ... states have") counted as errors, as in L2a.
+- The 6 C (paper, latex_index): 2608.20671 #12 "whose qualifying data are
+  a digest" (data plural); 2609.38194 #22 "which are further analyzed"
+  (antecedent "techniques"); 2609.38392 #24 caption "Closest to ground
+  truth within each model are shown in bold" (elided plural subject);
+  2609.38995 #18 "since $p_j$ are fixed" (indexed family, math style);
+  2609.38995 #19 "The direction field, null-cline, contour ... and the
+  diagonal are shown" (compound subject; the paper's "is" was the error);
+  2609.39422 #18 "machine slots or power is unavailable" (with "or" the
+  verb agrees with the nearer subject). Borderline but kept E: "the KV
+  residing in the page is accessed", "Here, $\Pi$ are programs in Python",
+  "what remains are the available maneuvering margin".
+- `bench/corpus/c2/injection-invalid.json`: the 6 added next to the c1
+  item (7 in all; 2609.38392 #24 is LaTeX only, so 6 apply to Markdown and
+  Typst). Checked with score.py's own `corpus_papers`/`load` and its
+  (paper, latex_index) key: gold after exclusion LaTeX 1,154 / Markdown
+  1,058 / Typst 1,071; agreement denominators 235 / 217 / 220. score.py's
+  `excluded_invalid` field prints the list length (7) for every format.
+- Typst compile: official static typst 0.15.1 (x86_64-unknown-linux-musl,
+  17.5 MB, sha256 a6d077d0...118c, matches the GitHub release digest) in
+  `~/.local/opt/typst-0.15.1/`. `typst compile` on every c2 .typ: clean
+  0/39, injected 0/39. First error: missing figure file for 36 papers
+  (images are not in the data dirs; pandoc keeps the paths), a missing
+  label for the other 3. Diagnostic copies only (data untouched): with
+  `image` stubbed, all still fail except 2609.39442; errors are references
+  pandoc's body-only output cannot resolve: citations with no bibliography
+  (`@key`, `#cite`), `@label` refs to unnumbered headings/equations/text,
+  `#link(<label>)` to labels pandoc dropped, duplicate labels. With
+  `image`, `cite` and `ref` also stubbed, 32/39 compile; the other 7 fail
+  on `#link(<label>)` targets that do not exist or duplicate labels. So
+  the files are fine as text for linting, not as compilable documents.
+  Injected vs clean give the same errors except 2609.38762, where an
+  injection lands inside a label and breaks it ("unclosed label").
+- Side finding: 3 Typst gold items sit inside pandoc's auto heading labels
+  (`<...>` lines), not in prose: 2609.38392 #25 "realsm", 2609.38762 #16
+  "mising" and #25 "a a". flagcheck's Typst scanner treats label text as
+  prose. Not fixed here. Markdown `{#id}` attributes: none touched.
+- Files: `bench/runs/c2-validity/agreement-claude.csv` (187 rows: paper,
+  latex_index, original, injected, sentence, label, note),
+  `typst-results.txt`, `typst-pdf/` (per-file .err), `typst-diag/` (stub
+  passes). All gitignored.
+- Limits: a Claude judgement, not human, one labeller, not blind to the
+  originals (the gold shows them). Borderline calls could go either way;
+  the effect on recall is at most a few items in 1,000+.

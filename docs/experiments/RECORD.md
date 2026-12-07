@@ -48,6 +48,10 @@ copies of the run outputs. Update this file whenever a result changes.
 - Larger corpus c2 (C3 in LOG.md): 40 papers, LaTeX + pandoc-converted
   Markdown and Typst (39 each), 1,062 identical injected errors across
   formats. Not yet run.
+- c2 Typst does not compile (C4 in LOG.md): typst 0.15.1 fails on all 39
+  clean and 39 injected files (missing figure files; references and
+  citations to labels pandoc's body-only output does not define). Text
+  only; render-level claims would need fixing the files.
 
 ## 3. Injected errors (C2)
 
@@ -64,6 +68,10 @@ copies of the run outputs. Update this file whenever a result changes.
   population of players are"), 54 are errors. The invalid item is listed
   in `bench/corpus/injection-invalid.json` and left out of recall: 277
   gold errors. Other operators produce errors by construction.
+- c2 (C4): the 187 agreement swaps in the 30 new papers, judged by one
+  Claude subagent: 181 errors, 6 still correct English (data are; a
+  compound subject; "X or Y is"; others). All 7 c2 invalid items are in
+  `bench/corpus/c2/injection-invalid.json` and left out of recall.
 - Bias: errors are placed only where flagcheck's own scanner sees prose.
 
 ## 4. Invented markup (E6a)
@@ -144,7 +152,10 @@ copies of the run outputs. Update this file whenever a result changes.
 
 - Injected errors are synthetic and mostly easy; 1 of 55 agreement
   injections was valid English (excluded); the validity check was settled
-  by discussion, not two blind labellers.
+  by discussion, not two blind labellers. c2: 6 of 187 invalid, judged by
+  one Claude labeller only (no human, no second labeller).
+- c2 Markdown/Typst are pandoc conversions; the Typst files do not compile,
+  and 3 Typst injections sit inside pandoc's heading labels, not prose.
 - 10 papers, one domain (cs), LaTeX only.
 - Precision labels are from LLM labellers judging an LLM tool; no human
   labels yet (owner declined, D1). n = 30 per tool gives wide intervals.
