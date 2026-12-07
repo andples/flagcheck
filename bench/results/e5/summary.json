@@ -1,0 +1,898 @@
+{
+ "experiment": "E5 typing replay",
+ "date": "2026-12-07",
+ "setup": {
+  "server_binary": "target/release/flagcheck built 2026-12-07 19:51 (tree of 0cd8492; LaTeX path as 4e1f27a)",
+  "settings": "defaults: anthropic claude-haiku-5-5, effort medium, thinking off, batch 4, votes 1, debounce 1500 ms, context document, concurrency 4",
+  "sync": "incremental didChange, one character per change, UTF-16 positions",
+  "typing": "key every U(0.15,0.45) s; sentence end U(2,8) s; 5% of word boundaries U(1,3) s; paragraph end U(20,60) s; seed 1",
+  "papers": [
+   "2608.17029",
+   "2609.39300",
+   "2609.39442"
+  ],
+  "prices_usd_per_mtok": {
+   "input": 0.1,
+   "output": 0.5,
+   "cache_read": 0.01,
+   "cache_write_5m": 0.125
+  }
+ },
+ "typing": {
+  "minutes": 26.8,
+  "keystrokes": 4035,
+  "checks": 150,
+  "requests": 150,
+  "checks_per_hour": 336.2,
+  "requests_per_hour": 336.2,
+  "pauses_over_debounce": 47,
+  "pauses_with_check_done": 39,
+  "pauses_check_unfinished": 6,
+  "pauses_no_request": 2,
+  "delay_s": {
+   "median": 2.166,
+   "p90": 2.461,
+   "max": 3.559
+  },
+  "delay_minus_debounce_s": {
+   "median": 0.666,
+   "p90": 0.961
+  },
+  "request_latency_ms": {
+   "median": 755.0,
+   "p90": 1254.4,
+   "max": 2885
+  },
+  "usd": 0.03723,
+  "usd_per_hour": 0.0834,
+  "usd_per_request": 0.000248,
+  "cost_share": {
+   "input": 0.06,
+   "output": 0.101,
+   "cache_read": 0.839,
+   "cache_write_5m": 0.0
+  },
+  "tokens": {
+   "input": 22297,
+   "output": 7500,
+   "cache_read": 3124836,
+   "cache_write_5m": 0
+  },
+  "debounce_fired_only": {
+   "requests": 42,
+   "requests_per_hour": 94.1,
+   "usd_per_hour": 0.0235
+  }
+ },
+ "open_trimmed_in_replay": [
+  {
+   "paper": "2608.17029.tex",
+   "first_diagnostics_s": 0.78,
+   "all_diagnostics_s": 6.52,
+   "requests": 17,
+   "paragraphs_checked": 67,
+   "usd": 0.00764,
+   "share": {
+    "input": 0.166,
+    "output": 0.21,
+    "cache_read": 0.35,
+    "cache_write_5m": 0.273
+   }
+  },
+  {
+   "paper": "2609.39300.tex",
+   "first_diagnostics_s": 0.88,
+   "all_diagnostics_s": 8.69,
+   "requests": 27,
+   "paragraphs_checked": 105,
+   "usd": 0.01121,
+   "share": {
+    "input": 0.162,
+    "output": 0.139,
+    "cache_read": 0.473,
+    "cache_write_5m": 0.227
+   }
+  },
+  {
+   "paper": "2609.39442.tex",
+   "first_diagnostics_s": 1.24,
+   "all_diagnostics_s": 12.7,
+   "requests": 44,
+   "paragraphs_checked": 176,
+   "usd": 0.01955,
+   "share": {
+    "input": 0.136,
+    "output": 0.116,
+    "cache_read": 0.579,
+    "cache_write_5m": 0.168
+   }
+  }
+ ],
+ "open_whole_paper": [
+  {
+   "paper": "2608.17029.tex",
+   "chars": 42535,
+   "first_diagnostics_s": 1.19,
+   "all_diagnostics_s": 6.91,
+   "requests": 18,
+   "paragraphs_checked": 69,
+   "usd": 0.00767,
+   "share": {
+    "input": 0.172,
+    "output": 0.169,
+    "cache_read": 0.38,
+    "cache_write_5m": 0.279
+   },
+   "tokens": {
+    "input": 13180,
+    "output": 2599,
+    "cache_read": 291210,
+    "cache_write_5m": 17130
+   }
+  },
+  {
+   "paper": "2609.39300.tex",
+   "chars": 52718,
+   "first_diagnostics_s": 0.84,
+   "all_diagnostics_s": 9.0,
+   "requests": 27,
+   "paragraphs_checked": 107,
+   "usd": 0.01165,
+   "share": {
+    "input": 0.159,
+    "output": 0.153,
+    "cache_read": 0.464,
+    "cache_write_5m": 0.223
+   },
+   "tokens": {
+    "input": 18567,
+    "output": 3573,
+    "cache_read": 540566,
+    "cache_write_5m": 20791
+   }
+  },
+  {
+   "paper": "2609.39442.tex",
+   "chars": 79904,
+   "first_diagnostics_s": 1.53,
+   "all_diagnostics_s": 14.26,
+   "requests": 45,
+   "paragraphs_checked": 179,
+   "usd": 0.02059,
+   "share": {
+    "input": 0.132,
+    "output": 0.133,
+    "cache_read": 0.572,
+    "cache_write_5m": 0.163
+   },
+   "tokens": {
+    "input": 27201,
+    "output": 5472,
+    "cache_read": 1178540,
+    "cache_write_5m": 26785
+   }
+  }
+ ],
+ "errors": 0,
+ "total_usd": 0.1155,
+ "runs": [
+  {
+   "meta": {
+    "mode": "open",
+    "paper": "2608.17029.tex",
+    "chars": 42535
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 1.19,
+    "all_diagnostics_s": 6.91,
+    "paragraphs_checked": 69,
+    "requests": 18,
+    "usd": 0.00767,
+    "tokens": {
+     "input": 13180,
+     "output": 2599,
+     "cache_read": 291210,
+     "cache_write_5m": 17130
+    },
+    "usd_by_kind": {
+     "input": 0.00132,
+     "output": 0.0013,
+     "cache_read": 0.00291,
+     "cache_write_5m": 0.00214
+    },
+    "share": {
+     "input": 0.172,
+     "output": 0.169,
+     "cache_read": 0.38,
+     "cache_write_5m": 0.279
+    }
+   }
+  },
+  {
+   "meta": {
+    "mode": "open",
+    "paper": "2609.39300.tex",
+    "chars": 52718
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 0.84,
+    "all_diagnostics_s": 9.0,
+    "paragraphs_checked": 107,
+    "requests": 27,
+    "usd": 0.01165,
+    "tokens": {
+     "input": 18567,
+     "output": 3573,
+     "cache_read": 540566,
+     "cache_write_5m": 20791
+    },
+    "usd_by_kind": {
+     "input": 0.00186,
+     "output": 0.00179,
+     "cache_read": 0.00541,
+     "cache_write_5m": 0.0026
+    },
+    "share": {
+     "input": 0.159,
+     "output": 0.153,
+     "cache_read": 0.464,
+     "cache_write_5m": 0.223
+    }
+   }
+  },
+  {
+   "meta": {
+    "mode": "open",
+    "paper": "2609.39442.tex",
+    "chars": 79904
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 1.53,
+    "all_diagnostics_s": 14.26,
+    "paragraphs_checked": 179,
+    "requests": 45,
+    "usd": 0.02059,
+    "tokens": {
+     "input": 27201,
+     "output": 5472,
+     "cache_read": 1178540,
+     "cache_write_5m": 26785
+    },
+    "usd_by_kind": {
+     "input": 0.00272,
+     "output": 0.00274,
+     "cache_read": 0.01179,
+     "cache_write_5m": 0.00335
+    },
+    "share": {
+     "input": 0.132,
+     "output": 0.133,
+     "cache_read": 0.572,
+     "cache_write_5m": 0.163
+    }
+   }
+  },
+  {
+   "meta": {
+    "mode": "replay",
+    "paper": "2608.17029.tex",
+    "chars": 42535,
+    "seed": 1,
+    "paragraphs": [
+     {
+      "start": 21307,
+      "chars": 514
+     },
+     {
+      "start": 29094,
+      "chars": 659
+     }
+    ],
+    "planned_s": 474.7,
+    "limit_s": null
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 0.78,
+    "all_diagnostics_s": 6.52,
+    "paragraphs_checked": 67,
+    "requests": 17,
+    "usd": 0.00764,
+    "tokens": {
+     "input": 12714,
+     "output": 3210,
+     "cache_read": 267408,
+     "cache_write_5m": 16713
+    },
+    "usd_by_kind": {
+     "input": 0.00127,
+     "output": 0.00161,
+     "cache_read": 0.00267,
+     "cache_write_5m": 0.00209
+    },
+    "share": {
+     "input": 0.166,
+     "output": 0.21,
+     "cache_read": 0.35,
+     "cache_write_5m": 0.273
+    }
+   },
+   "typing": {
+    "seconds": 476.6,
+    "keystrokes": 1173,
+    "checks": 56,
+    "pauses_over_debounce": 11,
+    "pauses_with_check_done": 9,
+    "pauses_check_unfinished": 2,
+    "pauses_no_request": 0,
+    "delays_s": [
+     2.149,
+     2.139,
+     2.304,
+     2.144,
+     2.122,
+     2.124,
+     2.478,
+     2.729,
+     3.223
+    ],
+    "latency_ms": [
+     647,
+     638,
+     884,
+     646,
+     841,
+     1103,
+     835,
+     891,
+     1748,
+     1019,
+     819,
+     1178,
+     806,
+     1079,
+     888,
+     1418,
+     1269,
+     779,
+     756,
+     834,
+     872,
+     992,
+     760,
+     886,
+     984,
+     817,
+     769,
+     918,
+     1022,
+     1145,
+     843,
+     909,
+     901,
+     791,
+     784,
+     855,
+     1159,
+     801,
+     1718,
+     1454,
+     856,
+     782,
+     1723,
+     1063,
+     1102,
+     813,
+     797,
+     1194,
+     1366,
+     639,
+     619,
+     621,
+     974,
+     1227,
+     1267,
+     1719
+    ],
+    "paragraphs_per_request": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "per_hour": {
+     "checks": 423.0,
+     "requests": 423.0,
+     "usd": 0.0972
+    },
+    "requests": 56,
+    "usd": 0.01287,
+    "tokens": {
+     "input": 10791,
+     "output": 4871,
+     "cache_read": 935928,
+     "cache_write_5m": 0
+    },
+    "usd_by_kind": {
+     "input": 0.00108,
+     "output": 0.00244,
+     "cache_read": 0.00936,
+     "cache_write_5m": 0.0
+    },
+    "share": {
+     "input": 0.084,
+     "output": 0.189,
+     "cache_read": 0.727,
+     "cache_write_5m": 0.0
+    },
+    "debounce_fired": {
+     "requests": 10,
+     "per_hour": 75.5,
+     "usd": 0.00211,
+     "usd_per_hour": 0.0159
+    }
+   }
+  },
+  {
+   "meta": {
+    "mode": "replay",
+    "paper": "2609.39300.tex",
+    "chars": 52718,
+    "seed": 1,
+    "paragraphs": [
+     {
+      "start": 14811,
+      "chars": 463
+     },
+     {
+      "start": 40911,
+      "chars": 841
+     }
+    ],
+    "planned_s": 502.4,
+    "limit_s": null
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 0.88,
+    "all_diagnostics_s": 8.69,
+    "paragraphs_checked": 105,
+    "requests": 27,
+    "usd": 0.01121,
+    "tokens": {
+     "input": 18119,
+     "output": 3107,
+     "cache_read": 529802,
+     "cache_write_5m": 20377
+    },
+    "usd_by_kind": {
+     "input": 0.00181,
+     "output": 0.00155,
+     "cache_read": 0.0053,
+     "cache_write_5m": 0.00255
+    },
+    "share": {
+     "input": 0.162,
+     "output": 0.139,
+     "cache_read": 0.473,
+     "cache_write_5m": 0.227
+    }
+   },
+   "typing": {
+    "seconds": 503.1,
+    "keystrokes": 1304,
+    "checks": 48,
+    "pauses_over_debounce": 18,
+    "pauses_with_check_done": 15,
+    "pauses_check_unfinished": 2,
+    "pauses_no_request": 1,
+    "delays_s": [
+     2.163,
+     2.117,
+     2.137,
+     2.132,
+     2.166,
+     2.284,
+     2.128,
+     2.149,
+     2.175,
+     2.428,
+     2.143,
+     2.244,
+     2.443,
+     2.401,
+     2.457
+    ],
+    "latency_ms": [
+     659,
+     605,
+     601,
+     625,
+     650,
+     727,
+     631,
+     652,
+     665,
+     991,
+     652,
+     702,
+     674,
+     704,
+     616,
+     601,
+     577,
+     607,
+     614,
+     610,
+     669,
+     668,
+     629,
+     695,
+     620,
+     603,
+     792,
+     662,
+     608,
+     666,
+     649,
+     612,
+     632,
+     628,
+     663,
+     781,
+     624,
+     646,
+     672,
+     925,
+     639,
+     740,
+     936,
+     998,
+     796,
+     2057,
+     898,
+     954
+    ],
+    "paragraphs_per_request": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "per_hour": {
+     "checks": 343.5,
+     "requests": 343.5,
+     "usd": 0.0774
+    },
+    "requests": 48,
+    "usd": 0.01082,
+    "tokens": {
+     "input": 5263,
+     "output": 1020,
+     "cache_read": 978096,
+     "cache_write_5m": 0
+    },
+    "usd_by_kind": {
+     "input": 0.00053,
+     "output": 0.00051,
+     "cache_read": 0.00978,
+     "cache_write_5m": 0.0
+    },
+    "share": {
+     "input": 0.049,
+     "output": 0.047,
+     "cache_read": 0.904,
+     "cache_write_5m": 0.0
+    },
+    "debounce_fired": {
+     "requests": 17,
+     "per_hour": 121.7,
+     "usd": 0.00399,
+     "usd_per_hour": 0.0286
+    }
+   }
+  },
+  {
+   "meta": {
+    "mode": "replay",
+    "paper": "2609.39442.tex",
+    "chars": 79904,
+    "seed": 1,
+    "paragraphs": [
+     {
+      "start": 16184,
+      "chars": 541
+     },
+     {
+      "start": 35119,
+      "chars": 575
+     },
+     {
+      "start": 51351,
+      "chars": 442
+     }
+    ],
+    "planned_s": 623.8,
+    "limit_s": null
+   },
+   "errors": 0,
+   "open": {
+    "first_diagnostics_s": 1.24,
+    "all_diagnostics_s": 12.7,
+    "paragraphs_checked": 176,
+    "requests": 44,
+    "usd": 0.01955,
+    "tokens": {
+     "input": 26672,
+     "output": 4545,
+     "cache_read": 1131846,
+     "cache_write_5m": 26322
+    },
+    "usd_by_kind": {
+     "input": 0.00267,
+     "output": 0.00227,
+     "cache_read": 0.01132,
+     "cache_write_5m": 0.00329
+    },
+    "share": {
+     "input": 0.136,
+     "output": 0.116,
+     "cache_read": 0.579,
+     "cache_write_5m": 0.168
+    }
+   },
+   "typing": {
+    "seconds": 626.4,
+    "keystrokes": 1558,
+    "checks": 46,
+    "pauses_over_debounce": 18,
+    "pauses_with_check_done": 15,
+    "pauses_check_unfinished": 2,
+    "pauses_no_request": 1,
+    "delays_s": [
+     2.231,
+     2.126,
+     0.757,
+     2.194,
+     2.453,
+     2.144,
+     2.119,
+     2.093,
+     2.36,
+     2.106,
+     3.559,
+     2.216,
+     2.108,
+     2.227,
+     2.348
+    ],
+    "latency_ms": [
+     726,
+     623,
+     667,
+     989,
+     611,
+     599,
+     569,
+     598,
+     1225,
+     592,
+     854,
+     568,
+     923,
+     666,
+     615,
+     597,
+     593,
+     620,
+     568,
+     744,
+     610,
+     593,
+     602,
+     1704,
+     650,
+     1343,
+     631,
+     1253,
+     582,
+     575,
+     690,
+     948,
+     639,
+     614,
+     588,
+     851,
+     1447,
+     1062,
+     754,
+     2885,
+     959,
+     2054,
+     713,
+     604,
+     723,
+     842
+    ],
+    "paragraphs_per_request": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "per_hour": {
+     "checks": 264.4,
+     "requests": 264.4,
+     "usd": 0.0778
+    },
+    "requests": 46,
+    "usd": 0.01354,
+    "tokens": {
+     "input": 6243,
+     "output": 1609,
+     "cache_read": 1210812,
+     "cache_write_5m": 0
+    },
+    "usd_by_kind": {
+     "input": 0.00062,
+     "output": 0.0008,
+     "cache_read": 0.01211,
+     "cache_write_5m": 0.0
+    },
+    "share": {
+     "input": 0.046,
+     "output": 0.059,
+     "cache_read": 0.894,
+     "cache_write_5m": 0.0
+    },
+    "debounce_fired": {
+     "requests": 15,
+     "per_hour": 86.2,
+     "usd": 0.00439,
+     "usd_per_hour": 0.0252
+    }
+   }
+  }
+ ]
+}

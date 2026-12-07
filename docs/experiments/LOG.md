@@ -1043,3 +1043,78 @@ about $6.70.
   recall +0.08 to +0.09 (p <= 0.002), clean -7.1 per 1k (CI about -9.1
   to -5.9). fc quotes not found: 6.1 % (vs ~4 % on LaTeX).
 - Results: `bench/results/{wi1,r2-invented}/{scores,stats}.json`.
+
+## E5 - Typing replay (2026-12-07, Claude subagent)
+
+- `bench/replay.py` (new, stdlib only) drives the real server over LSP
+  stdio. Binary `target/release/flagcheck` built 19:51 from the tree of
+  0cd8492 (LaTeX path as 4e1f27a). Default settings: Haiku 5.5, effort
+  medium, thinking off, batch 4, votes 1, debounce 1500 ms, document
+  context, concurrency 4. Incremental sync (the server advertises
+  INCREMENTAL), one character per didChange, UTF-16 positions.
+- Method: 3 clean papers (2608.17029 42k chars, 2609.39300 53k,
+  2609.39442 80k). Per paper two fresh server processes (empty in-memory
+  cache): `open` = didOpen of the whole paper; `replay` = didOpen of the
+  paper with 2-3 prose paragraphs removed (300-900 chars, no command
+  lines, chosen with seed 1), wait until the open check is done, then
+  re-type them at their places in real time. Replay checks that the final
+  text equals the paper.
+- Typing model (assumptions): a key every U(0.15, 0.45) s (40 wpm at 5
+  chars/word); U(2, 8) s after a sentence end; U(1, 3) s hesitation at 5 %
+  of word boundaries; U(20, 60) s after each paragraph. No typos, no
+  deletions, no cursor moves; the writer waits for the open check before
+  typing. 26.8 min of typing in total, 4,035 keystrokes (7 paragraphs),
+  ~30 wpm including pauses. Papers run one after another, not in parallel.
+- Measurement: client-side monotonic clock. Request start = arrival of
+  the server's INFO logMessage minus `latency_ms` from the JSONL log
+  (joined in order, checked by the latency value). Delay = last keystroke
+  -> the publishDiagnostics after the last request that started in the
+  pause, counted only if it arrived before the next keystroke.
+- Server finding (not fixed, no server change): after a check, `run()`
+  calls itself at once if paragraphs changed while the request was in
+  flight (server.rs "Paragraphs edited while we waited ... go again"). This
+  skips the debounce: once typing resumes during a request, requests run
+  back to back (~0.8 s apart) for as long as the writer keeps typing, until
+  one finishes with no keystroke during it. 108 of 150 typing requests
+  were such chained re-runs, started 0-0.4 s after a keystroke on
+  half-typed text. Fix idea: after the loop, `schedule()` (debounced)
+  instead of recursing.
+- Results, typing (all 3 replays):
+
+  | measure | as built | debounce-fired requests only |
+  |---|---|---|
+  | requests per hour of typing | 336 (150) | 94 (42) |
+  | cost per hour | $0.083 | $0.024 |
+  | cost per request | $0.00025 | |
+
+  Each check was one request of one paragraph. Pauses over 1.5 s: 47
+  (105/h); with a fixed server one check per pause is ~105 requests/h,
+  ~$0.026/h. Cost share while typing: cache reads 84 %, output 10 %,
+  input 6 %, cache writes 0 % (no snapshot rewrite in 8-10 min per paper;
+  pauses are well inside the 5 min cache TTL).
+- Delay from last keystroke to underlines (39 pauses with a finished
+  check): median 2.17 s, p90 2.46 s, max 3.56 s; without the 1.5 s
+  debounce median 0.67 s, p90 0.96 s. Request latency median 755 ms, p90
+  1,254 ms, max 2,885 ms (P2 had 1.6-3.2 s at effort low, batch up to 16).
+  6 pauses (short sentence pauses) ended before the check returned; 2 had
+  no request (probably a pause after a space: the paragraph text was
+  already cached).
+- Results, open (fresh server, whole paper; trimmed in replay within 5 %):
+
+  | paper | chars | requests | first diagnostics | all diagnostics | cost |
+  |---|---|---|---|---|---|
+  | 2608.17029 | 42k | 18 | 1.2 s | 6.9 s | $0.0077 |
+  | 2609.39300 | 53k | 27 | 0.8 s | 9.0 s | $0.0117 |
+  | 2609.39442 | 80k | 45 | 1.5 s | 14.3 s | $0.0206 |
+
+  Share: cache reads 38-57 %, cache writes 16-28 %, input 13-17 %,
+  output 13-17 %. About $0.25 per 1M chars of paper. The full check runs
+  once per document per server start (the flag cache is in memory only),
+  i.e. every editor restart costs one open check per file opened.
+- Cost: pilot (2 min) $0.0075, full run $0.1155, total $0.123 (budget
+  $0.75; pilot estimate was ~$0.1).
+- Doubts: one seed, 7 paragraphs, 3 papers; no typos or deletions, so the
+  chain bug and partial-word checks may behave differently for real
+  writers; flags on half-typed words (shown mid-sentence) were not
+  measured. Results `bench/results/e5/summary.json`; raw
+  `bench/runs/e5/` (gitignored).

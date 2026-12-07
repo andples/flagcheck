@@ -137,6 +137,7 @@ copies of the run outputs. Update this file whenever a result changes.
 | Mask matters little on LaTeX | no-mask b4: recall 0.84, 6.55 flags/1k vs 0.89, 6.8 | A1 |
 | Labeller agreement (two Claude labellers) | kappa 0.77 (4 labels), 0.82 (binary), 79 items | L1 |
 | Editor latency | 1.6-3.2 s per check without thinking; 4-9 s with | P2 |
+| Typing replay (LSP, real time) | keystroke to underline median 2.17 s, p90 2.46 s (0.67/0.96 s past debounce); 336 requests/h, $0.083/h as built (chained re-runs skip debounce), ~94-105/h, ~$0.025/h debounce only; open check $0.008-0.021, all underlines 7-14 s | E5 |
 | Suggest-then-diff beats flag-only | sg-b4 3 runs: recall 0.91-0.93, 0.51-0.62 clean flags/1k; 2-of-3: 0.928, 0.51; fc-b4 0.86-0.89, 6.6-6.8; flag-only better on agreement (45 vs 41/54) | A2, A2b |
 | Rewrites are repeatable | clean-flag Jaccard sg 0.57 vs fc 0.16 | A2b |
 | Hybrid: rewrite + flag-only voting | sg 2-of-3 + fc 3-of-3: 0.957, 1.26/1k (6 calls) | A2b |
