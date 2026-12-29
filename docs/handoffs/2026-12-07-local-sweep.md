@@ -57,10 +57,10 @@ GECToR 0.52 with 18. On real learner errors (W&I dev): rewrite 0.485 /
 
 1. Repo: `git clone https://github.com/andples/flagcheck` (public), check
    out `main` at commit 45312ac or later. Install Rust with rustup;
-   `cargo build --release`; `cargo test --release` (38 tests). Python 3.11+
+   `cargo build --release`; `cargo test --release` (39 tests). Python 3.11+
    (standard library only for bench scripts).
 2. Data (not in git): copy `andples-oma:~/Projects/flagcheck/bench/data/
-   bundle-2026-12-07.tar.gz` (7.6 MB, sha256 starts cd40375fa2d2d500) and
+   bundle-2026-12-29.tar.gz` (7.3M, sha256 starts f4474c35b91791f9; rebuilt after the Typst fix, LOG C5) and
    unpack it inside `bench/data/`. It holds the 10-paper corpus
    (`papers`, `injected`), `invented`, W&I (`wi/original`, `wi/clean`,
    `wi-packed`) and the 40-paper `c2/*` corpora (not needed now).
